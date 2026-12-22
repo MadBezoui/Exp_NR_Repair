@@ -1,0 +1,21 @@
+{
+ "scenario": "lis32-III8_32_k0_L0_s0",
+ "family": "C-lisbon32",
+ "base": "lis32-III8_32",
+ "n_nurses": 32,
+ "t0": 13,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "13-27",
+ "absent_nurses": "13 ana_cristina vitoria antonieta cristina hirondina mmmmm nnnnn uuuuuu i",
+ "voided_worked": 25,
+ "P": 437,
+ "T": 0,
+ "WT": 765,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

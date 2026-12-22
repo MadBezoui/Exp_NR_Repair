@@ -1,0 +1,21 @@
+{
+ "scenario": "lis19-III2_19_k0_L0_s0",
+ "family": "C-lisbon19",
+ "base": "lis19-III2_19",
+ "n_nurses": 19,
+ "t0": 11,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "11-12",
+ "absent_nurses": "mabilde joaquina otilia cristina",
+ "voided_worked": 5,
+ "P": 317,
+ "T": 0,
+ "WT": 536,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

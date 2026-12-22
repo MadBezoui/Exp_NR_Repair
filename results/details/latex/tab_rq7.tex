@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Families B and C, the rerostering benchmark of \citet{wickert2019} and the Lisbon instances of \citet{moz2004,moz2007}, with the methods of that literature run on the model of Section~\ref{sec:model} on the same machine. Opt.\ is the share of instances solved to proven optimality, on their own objective for IP-MP and FAIR. A restricted horizon of IP-W proves optimality only on the days it frees, so Opt.\ is not given for it. Best is the share of instances where the repair reaches the best known cost under the weights of Section~\ref{sec:model}, and Time the median time to the proven optimum for the exact methods and to the final repair for the heuristics. Every time, and every share or ratio computed from times, comes from the timing run on its 142 scenarios (Section~\ref{sec:exp-setup}).}
+\label{tab:rq7}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Family B, 120 instances} & \multicolumn{3}{c}{Family C (Lisbon), 68 instances} \\ \cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & Opt.\ (\%) & Best (\%) & Time (s) & Opt.\ (\%) & Best (\%) & Time (s) \\
+\midrule
+CG (proposed) & 75.0 & 75.0 & 5.95 & \textbf{100.0} & \textbf{100.0} & 0.19 \\
+\midrule
+IP-W, complete horizon (HiGHS) & \textbf{100.0} & \textbf{100.0} & 1.04 & \textbf{100.0} & \textbf{100.0} & 0.09 \\
+IP-W, absent days only (HiGHS) & n/a & 71.7 & 0.72 & n/a & \textbf{100.0} & 0.06 \\
+IP-W, first to last absence (HiGHS) & n/a & 98.3 & 0.97 & n/a & \textbf{100.0} & 0.07 \\
+IP-W, first absence to the end (HiGHS) & n/a & \textbf{100.0} & 1.01 & n/a & \textbf{100.0} & 0.07 \\
+IP-MP (HiGHS) & \textbf{100.0} & 15.0 & 0.95 & \textbf{100.0} & 85.3 & 0.07 \\
+FAIR (HiGHS) & 54.2 & 16.7 & 9.73 & \textbf{100.0} & 88.2 & 0.32 \\
+\midrule
+VND & n/a & 77.5 & 5.45 & n/a & \textbf{100.0} & 0.17 \\
+LNS & n/a & 98.3 & 4.64 & n/a & \textbf{100.0} & 0.14 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

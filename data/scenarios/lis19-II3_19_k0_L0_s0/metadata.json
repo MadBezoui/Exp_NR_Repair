@@ -1,0 +1,21 @@
+{
+ "scenario": "lis19-II3_19_k0_L0_s0",
+ "family": "C-lisbon19",
+ "base": "lis19-II3_19",
+ "n_nurses": 19,
+ "t0": 18,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "18-20",
+ "absent_nurses": "joaquina",
+ "voided_worked": 3,
+ "P": 187,
+ "T": 0,
+ "WT": 326,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

@@ -1,0 +1,733 @@
+group,instance,horizon,method_pub,published,time_pub,status_pub,source,objective
+lisbon,lis19-I1_19,full,MIP-CPLEX,3.0,0.31,optimal,wickert2019,changes
+lisbon,lis19-I1_19,abs,MIP-CPLEX,3.0,0.07,optimal,wickert2019,changes
+lisbon,lis19-I1_19,f2l,MIP-CPLEX,3.0,0.08,optimal,wickert2019,changes
+lisbon,lis19-I1_19,f2e,MIP-CPLEX,3.0,0.1,optimal,wickert2019,changes
+lisbon,lis19-I2_19,full,MIP-CPLEX,2.0,0.25,optimal,wickert2019,changes
+lisbon,lis19-I2_19,abs,MIP-CPLEX,2.0,0.1,optimal,wickert2019,changes
+lisbon,lis19-I2_19,f2l,MIP-CPLEX,2.0,0.1,optimal,wickert2019,changes
+lisbon,lis19-I2_19,f2e,MIP-CPLEX,2.0,0.11,optimal,wickert2019,changes
+lisbon,lis19-I3_19,full,MIP-CPLEX,9.0,0.79,optimal,wickert2019,changes
+lisbon,lis19-I3_19,abs,MIP-CPLEX,9.0,0.14,optimal,wickert2019,changes
+lisbon,lis19-I3_19,f2l,MIP-CPLEX,9.0,0.12,optimal,wickert2019,changes
+lisbon,lis19-I3_19,f2e,MIP-CPLEX,9.0,0.14,optimal,wickert2019,changes
+lisbon,lis19-I4_19,full,MIP-CPLEX,2.0,0.26,optimal,wickert2019,changes
+lisbon,lis19-I4_19,abs,MIP-CPLEX,2.0,0.07,optimal,wickert2019,changes
+lisbon,lis19-I4_19,f2l,MIP-CPLEX,2.0,0.08,optimal,wickert2019,changes
+lisbon,lis19-I4_19,f2e,MIP-CPLEX,2.0,0.18,optimal,wickert2019,changes
+lisbon,lis19-I5_19,full,MIP-CPLEX,15.0,0.59,optimal,wickert2019,changes
+lisbon,lis19-I5_19,abs,MIP-CPLEX,17.0,0.13,optimal,wickert2019,changes
+lisbon,lis19-I5_19,f2l,MIP-CPLEX,17.0,0.16,optimal,wickert2019,changes
+lisbon,lis19-I5_19,f2e,MIP-CPLEX,17.0,0.13,optimal,wickert2019,changes
+lisbon,lis19-I6_19,full,MIP-CPLEX,8.0,0.46,optimal,wickert2019,changes
+lisbon,lis19-I6_19,abs,MIP-CPLEX,8.0,0.2,optimal,wickert2019,changes
+lisbon,lis19-I6_19,f2l,MIP-CPLEX,8.0,0.19,optimal,wickert2019,changes
+lisbon,lis19-I6_19,f2e,MIP-CPLEX,8.0,0.18,optimal,wickert2019,changes
+lisbon,lis19-I7_19,full,MIP-CPLEX,19.0,0.71,optimal,wickert2019,changes
+lisbon,lis19-I7_19,abs,MIP-CPLEX,20.0,0.35,optimal,wickert2019,changes
+lisbon,lis19-I7_19,f2l,MIP-CPLEX,20.0,0.32,optimal,wickert2019,changes
+lisbon,lis19-I7_19,f2e,MIP-CPLEX,20.0,0.33,optimal,wickert2019,changes
+lisbon,lis19-I8_19,full,MIP-CPLEX,2.0,0.22,optimal,wickert2019,changes
+lisbon,lis19-I8_19,abs,MIP-CPLEX,2.0,0.04,optimal,wickert2019,changes
+lisbon,lis19-I8_19,f2l,MIP-CPLEX,2.0,0.03,optimal,wickert2019,changes
+lisbon,lis19-I8_19,f2e,MIP-CPLEX,2.0,0.15,optimal,wickert2019,changes
+lisbon,lis19-II1_19,full,MIP-CPLEX,1.0,0.19,optimal,wickert2019,changes
+lisbon,lis19-II1_19,abs,MIP-CPLEX,1.0,0.03,optimal,wickert2019,changes
+lisbon,lis19-II1_19,f2l,MIP-CPLEX,1.0,0.03,optimal,wickert2019,changes
+lisbon,lis19-II1_19,f2e,MIP-CPLEX,1.0,0.08,optimal,wickert2019,changes
+lisbon,lis19-II2_19,full,MIP-CPLEX,0.0,0.1,optimal,wickert2019,changes
+lisbon,lis19-II2_19,abs,MIP-CPLEX,0.0,0.04,optimal,wickert2019,changes
+lisbon,lis19-II2_19,f2l,MIP-CPLEX,0.0,0.03,optimal,wickert2019,changes
+lisbon,lis19-II2_19,f2e,MIP-CPLEX,0.0,0.05,optimal,wickert2019,changes
+lisbon,lis19-II3_19,full,MIP-CPLEX,5.0,0.32,optimal,wickert2019,changes
+lisbon,lis19-II3_19,abs,MIP-CPLEX,5.0,0.14,optimal,wickert2019,changes
+lisbon,lis19-II3_19,f2l,MIP-CPLEX,5.0,0.18,optimal,wickert2019,changes
+lisbon,lis19-II3_19,f2e,MIP-CPLEX,5.0,0.16,optimal,wickert2019,changes
+lisbon,lis19-II4_19,full,MIP-CPLEX,10.0,0.67,optimal,wickert2019,changes
+lisbon,lis19-II4_19,abs,MIP-CPLEX,,0.21,infeasible,wickert2019,changes
+lisbon,lis19-II4_19,f2l,MIP-CPLEX,12.0,0.31,optimal,wickert2019,changes
+lisbon,lis19-II4_19,f2e,MIP-CPLEX,12.0,0.3,optimal,wickert2019,changes
+lisbon,lis19-II5_19,full,MIP-CPLEX,6.0,0.37,optimal,wickert2019,changes
+lisbon,lis19-II5_19,abs,MIP-CPLEX,6.0,0.13,optimal,wickert2019,changes
+lisbon,lis19-II5_19,f2l,MIP-CPLEX,6.0,0.12,optimal,wickert2019,changes
+lisbon,lis19-II5_19,f2e,MIP-CPLEX,6.0,0.19,optimal,wickert2019,changes
+lisbon,lis19-II6_19,full,MIP-CPLEX,16.0,0.47,optimal,wickert2019,changes
+lisbon,lis19-II6_19,abs,MIP-CPLEX,16.0,0.31,optimal,wickert2019,changes
+lisbon,lis19-II6_19,f2l,MIP-CPLEX,16.0,0.29,optimal,wickert2019,changes
+lisbon,lis19-II6_19,f2e,MIP-CPLEX,16.0,0.29,optimal,wickert2019,changes
+lisbon,lis19-II7_19,full,MIP-CPLEX,,0.79,infeasible,wickert2019,changes
+lisbon,lis19-II7_19,abs,MIP-CPLEX,,0.22,infeasible,wickert2019,changes
+lisbon,lis19-II7_19,f2l,MIP-CPLEX,,0.24,infeasible,wickert2019,changes
+lisbon,lis19-II7_19,f2e,MIP-CPLEX,,0.24,infeasible,wickert2019,changes
+lisbon,lis19-II8_19,full,MIP-CPLEX,3.0,0.26,optimal,wickert2019,changes
+lisbon,lis19-II8_19,abs,MIP-CPLEX,6.0,0.2,optimal,wickert2019,changes
+lisbon,lis19-II8_19,f2l,MIP-CPLEX,6.0,0.16,optimal,wickert2019,changes
+lisbon,lis19-II8_19,f2e,MIP-CPLEX,5.0,0.27,optimal,wickert2019,changes
+lisbon,lis19-III1_19,full,MIP-CPLEX,7.0,0.31,optimal,wickert2019,changes
+lisbon,lis19-III1_19,abs,MIP-CPLEX,7.0,0.12,optimal,wickert2019,changes
+lisbon,lis19-III1_19,f2l,MIP-CPLEX,7.0,0.1,optimal,wickert2019,changes
+lisbon,lis19-III1_19,f2e,MIP-CPLEX,7.0,0.2,optimal,wickert2019,changes
+lisbon,lis19-III2_19,full,MIP-CPLEX,9.0,0.56,optimal,wickert2019,changes
+lisbon,lis19-III2_19,abs,MIP-CPLEX,,0.1,infeasible,wickert2019,changes
+lisbon,lis19-III2_19,f2l,MIP-CPLEX,,0.06,infeasible,wickert2019,changes
+lisbon,lis19-III2_19,f2e,MIP-CPLEX,12.0,0.46,optimal,wickert2019,changes
+lisbon,lis19-III3_19,full,MIP-CPLEX,10.0,0.45,optimal,wickert2019,changes
+lisbon,lis19-III3_19,abs,MIP-CPLEX,,0.09,infeasible,wickert2019,changes
+lisbon,lis19-III3_19,f2l,MIP-CPLEX,,0.08,infeasible,wickert2019,changes
+lisbon,lis19-III3_19,f2e,MIP-CPLEX,13.0,0.46,optimal,wickert2019,changes
+lisbon,lis19-III4_19,full,MIP-CPLEX,7.0,0.38,optimal,wickert2019,changes
+lisbon,lis19-III4_19,abs,MIP-CPLEX,7.0,0.16,optimal,wickert2019,changes
+lisbon,lis19-III4_19,f2l,MIP-CPLEX,7.0,0.15,optimal,wickert2019,changes
+lisbon,lis19-III4_19,f2e,MIP-CPLEX,7.0,0.25,optimal,wickert2019,changes
+lisbon,lis19-III5_19,full,MIP-CPLEX,27.0,1.1,optimal,wickert2019,changes
+lisbon,lis19-III5_19,abs,MIP-CPLEX,27.0,0.55,optimal,wickert2019,changes
+lisbon,lis19-III5_19,f2l,MIP-CPLEX,27.0,0.53,optimal,wickert2019,changes
+lisbon,lis19-III5_19,f2e,MIP-CPLEX,27.0,0.79,optimal,wickert2019,changes
+lisbon,lis19-III6_19,full,MIP-CPLEX,26.0,0.82,optimal,wickert2019,changes
+lisbon,lis19-III6_19,abs,MIP-CPLEX,28.0,0.46,optimal,wickert2019,changes
+lisbon,lis19-III6_19,f2l,MIP-CPLEX,26.0,0.59,optimal,wickert2019,changes
+lisbon,lis19-III6_19,f2e,MIP-CPLEX,26.0,0.61,optimal,wickert2019,changes
+lisbon,lis19-III7_19,full,MIP-CPLEX,18.0,0.94,optimal,wickert2019,changes
+lisbon,lis19-III7_19,abs,MIP-CPLEX,23.0,0.39,optimal,wickert2019,changes
+lisbon,lis19-III7_19,f2l,MIP-CPLEX,19.0,0.75,optimal,wickert2019,changes
+lisbon,lis19-III7_19,f2e,MIP-CPLEX,19.0,0.73,optimal,wickert2019,changes
+lisbon,lis19-III8_19,full,MIP-CPLEX,10.0,0.73,optimal,wickert2019,changes
+lisbon,lis19-III8_19,abs,MIP-CPLEX,10.0,0.26,optimal,wickert2019,changes
+lisbon,lis19-III8_19,f2l,MIP-CPLEX,10.0,0.25,optimal,wickert2019,changes
+lisbon,lis19-III8_19,f2e,MIP-CPLEX,10.0,0.32,optimal,wickert2019,changes
+lisbon,lis19-IV1_19,full,MIP-CPLEX,8.0,0.68,optimal,wickert2019,changes
+lisbon,lis19-IV1_19,abs,MIP-CPLEX,,0.1,infeasible,wickert2019,changes
+lisbon,lis19-IV1_19,f2l,MIP-CPLEX,,0.06,infeasible,wickert2019,changes
+lisbon,lis19-IV1_19,f2e,MIP-CPLEX,9.0,0.37,optimal,wickert2019,changes
+lisbon,lis19-IV2_19,full,MIP-CPLEX,11.0,0.78,optimal,wickert2019,changes
+lisbon,lis19-IV2_19,abs,MIP-CPLEX,,0.11,infeasible,wickert2019,changes
+lisbon,lis19-IV2_19,f2l,MIP-CPLEX,,0.16,infeasible,wickert2019,changes
+lisbon,lis19-IV2_19,f2e,MIP-CPLEX,12.0,0.38,optimal,wickert2019,changes
+lisbon,lis19-IV3_19,full,MIP-CPLEX,10.0,0.61,optimal,wickert2019,changes
+lisbon,lis19-IV3_19,abs,MIP-CPLEX,,0.13,infeasible,wickert2019,changes
+lisbon,lis19-IV3_19,f2l,MIP-CPLEX,,0.09,infeasible,wickert2019,changes
+lisbon,lis19-IV3_19,f2e,MIP-CPLEX,10.0,0.33,optimal,wickert2019,changes
+lisbon,lis19-IV4_19,full,MIP-CPLEX,26.0,0.48,optimal,wickert2019,changes
+lisbon,lis19-IV4_19,abs,MIP-CPLEX,,0.14,infeasible,wickert2019,changes
+lisbon,lis19-IV4_19,f2l,MIP-CPLEX,,0.15,infeasible,wickert2019,changes
+lisbon,lis19-IV4_19,f2e,MIP-CPLEX,26.0,0.48,optimal,wickert2019,changes
+lisbon,lis19-IV5_19,full,MIP-CPLEX,17.0,0.9,optimal,wickert2019,changes
+lisbon,lis19-IV5_19,abs,MIP-CPLEX,19.0,0.61,optimal,wickert2019,changes
+lisbon,lis19-IV5_19,f2l,MIP-CPLEX,19.0,0.98,optimal,wickert2019,changes
+lisbon,lis19-IV5_19,f2e,MIP-CPLEX,17.0,0.62,optimal,wickert2019,changes
+lisbon,lis19-IV6_19,full,MIP-CPLEX,21.0,1.08,optimal,wickert2019,changes
+lisbon,lis19-IV6_19,abs,MIP-CPLEX,25.0,0.32,optimal,wickert2019,changes
+lisbon,lis19-IV6_19,f2l,MIP-CPLEX,23.0,0.38,optimal,wickert2019,changes
+lisbon,lis19-IV6_19,f2e,MIP-CPLEX,23.0,0.61,optimal,wickert2019,changes
+lisbon,lis19-IV7_19,full,MIP-CPLEX,9.0,0.58,optimal,wickert2019,changes
+lisbon,lis19-IV7_19,abs,MIP-CPLEX,9.0,0.24,optimal,wickert2019,changes
+lisbon,lis19-IV7_19,f2l,MIP-CPLEX,9.0,0.6,optimal,wickert2019,changes
+lisbon,lis19-IV7_19,f2e,MIP-CPLEX,9.0,0.64,optimal,wickert2019,changes
+lisbon,lis19-IV8_19,full,MIP-CPLEX,9.0,0.53,optimal,wickert2019,changes
+lisbon,lis19-IV8_19,abs,MIP-CPLEX,9.0,0.27,optimal,wickert2019,changes
+lisbon,lis19-IV8_19,f2l,MIP-CPLEX,9.0,0.36,optimal,wickert2019,changes
+lisbon,lis19-IV8_19,f2e,MIP-CPLEX,9.0,0.49,optimal,wickert2019,changes
+lisbon,lis32-I1_32,full,MIP-CPLEX,3.0,0.47,optimal,wickert2019,changes
+lisbon,lis32-I1_32,abs,MIP-CPLEX,3.0,0.32,optimal,wickert2019,changes
+lisbon,lis32-I1_32,f2l,MIP-CPLEX,3.0,0.35,optimal,wickert2019,changes
+lisbon,lis32-I1_32,f2e,MIP-CPLEX,3.0,0.31,optimal,wickert2019,changes
+lisbon,lis32-I2_32,full,MIP-CPLEX,3.0,0.44,optimal,wickert2019,changes
+lisbon,lis32-I2_32,abs,MIP-CPLEX,3.0,0.16,optimal,wickert2019,changes
+lisbon,lis32-I2_32,f2l,MIP-CPLEX,3.0,0.15,optimal,wickert2019,changes
+lisbon,lis32-I2_32,f2e,MIP-CPLEX,3.0,0.14,optimal,wickert2019,changes
+lisbon,lis32-I3_32,full,MIP-CPLEX,6.0,0.48,optimal,wickert2019,changes
+lisbon,lis32-I3_32,abs,MIP-CPLEX,6.0,0.35,optimal,wickert2019,changes
+lisbon,lis32-I3_32,f2l,MIP-CPLEX,6.0,0.38,optimal,wickert2019,changes
+lisbon,lis32-I3_32,f2e,MIP-CPLEX,6.0,0.38,optimal,wickert2019,changes
+lisbon,lis32-I4_32,full,MIP-CPLEX,1.0,0.34,optimal,wickert2019,changes
+lisbon,lis32-I4_32,abs,MIP-CPLEX,1.0,0.05,optimal,wickert2019,changes
+lisbon,lis32-I4_32,f2l,MIP-CPLEX,1.0,0.06,optimal,wickert2019,changes
+lisbon,lis32-I4_32,f2e,MIP-CPLEX,1.0,0.1,optimal,wickert2019,changes
+lisbon,lis32-I5_32,full,MIP-CPLEX,8.0,0.91,optimal,wickert2019,changes
+lisbon,lis32-I5_32,abs,MIP-CPLEX,8.0,0.28,optimal,wickert2019,changes
+lisbon,lis32-I5_32,f2l,MIP-CPLEX,8.0,0.3,optimal,wickert2019,changes
+lisbon,lis32-I5_32,f2e,MIP-CPLEX,8.0,0.29,optimal,wickert2019,changes
+lisbon,lis32-I6_32,full,MIP-CPLEX,12.0,0.5,optimal,wickert2019,changes
+lisbon,lis32-I6_32,abs,MIP-CPLEX,12.0,0.19,optimal,wickert2019,changes
+lisbon,lis32-I6_32,f2l,MIP-CPLEX,12.0,0.2,optimal,wickert2019,changes
+lisbon,lis32-I6_32,f2e,MIP-CPLEX,12.0,0.19,optimal,wickert2019,changes
+lisbon,lis32-I7_32,full,MIP-CPLEX,7.0,0.63,optimal,wickert2019,changes
+lisbon,lis32-I7_32,abs,MIP-CPLEX,7.0,0.17,optimal,wickert2019,changes
+lisbon,lis32-I7_32,f2l,MIP-CPLEX,7.0,0.17,optimal,wickert2019,changes
+lisbon,lis32-I7_32,f2e,MIP-CPLEX,7.0,0.14,optimal,wickert2019,changes
+lisbon,lis32-I8_32,full,MIP-CPLEX,8.0,0.62,optimal,wickert2019,changes
+lisbon,lis32-I8_32,abs,MIP-CPLEX,8.0,0.15,optimal,wickert2019,changes
+lisbon,lis32-I8_32,f2l,MIP-CPLEX,8.0,0.13,optimal,wickert2019,changes
+lisbon,lis32-I8_32,f2e,MIP-CPLEX,8.0,0.16,optimal,wickert2019,changes
+lisbon,lis32-II1_32,full,MIP-CPLEX,1.0,0.35,optimal,wickert2019,changes
+lisbon,lis32-II1_32,abs,MIP-CPLEX,1.0,0.05,optimal,wickert2019,changes
+lisbon,lis32-II1_32,f2l,MIP-CPLEX,1.0,0.06,optimal,wickert2019,changes
+lisbon,lis32-II1_32,f2e,MIP-CPLEX,1.0,0.13,optimal,wickert2019,changes
+lisbon,lis32-II2_32,full,MIP-CPLEX,1.0,0.33,optimal,wickert2019,changes
+lisbon,lis32-II2_32,abs,MIP-CPLEX,1.0,0.12,optimal,wickert2019,changes
+lisbon,lis32-II2_32,f2l,MIP-CPLEX,1.0,0.13,optimal,wickert2019,changes
+lisbon,lis32-II2_32,f2e,MIP-CPLEX,1.0,0.12,optimal,wickert2019,changes
+lisbon,lis32-II3_32,full,MIP-CPLEX,3.0,0.41,optimal,wickert2019,changes
+lisbon,lis32-II3_32,abs,MIP-CPLEX,3.0,0.16,optimal,wickert2019,changes
+lisbon,lis32-II3_32,f2l,MIP-CPLEX,3.0,0.15,optimal,wickert2019,changes
+lisbon,lis32-II3_32,f2e,MIP-CPLEX,3.0,0.23,optimal,wickert2019,changes
+lisbon,lis32-II4_32,full,MIP-CPLEX,7.0,0.65,optimal,wickert2019,changes
+lisbon,lis32-II4_32,abs,MIP-CPLEX,7.0,0.34,optimal,wickert2019,changes
+lisbon,lis32-II4_32,f2l,MIP-CPLEX,7.0,0.41,optimal,wickert2019,changes
+lisbon,lis32-II4_32,f2e,MIP-CPLEX,7.0,0.61,optimal,wickert2019,changes
+lisbon,lis32-II5_32,full,MIP-CPLEX,16.0,0.59,optimal,wickert2019,changes
+lisbon,lis32-II5_32,abs,MIP-CPLEX,16.0,0.37,optimal,wickert2019,changes
+lisbon,lis32-II5_32,f2l,MIP-CPLEX,16.0,0.34,optimal,wickert2019,changes
+lisbon,lis32-II5_32,f2e,MIP-CPLEX,16.0,0.34,optimal,wickert2019,changes
+lisbon,lis32-II6_32,full,MIP-CPLEX,20.0,0.67,optimal,wickert2019,changes
+lisbon,lis32-II6_32,abs,MIP-CPLEX,20.0,0.37,optimal,wickert2019,changes
+lisbon,lis32-II6_32,f2l,MIP-CPLEX,20.0,0.4,optimal,wickert2019,changes
+lisbon,lis32-II6_32,f2e,MIP-CPLEX,20.0,0.39,optimal,wickert2019,changes
+lisbon,lis32-II7_32,full,MIP-CPLEX,6.0,0.45,optimal,wickert2019,changes
+lisbon,lis32-II7_32,abs,MIP-CPLEX,6.0,0.22,optimal,wickert2019,changes
+lisbon,lis32-II7_32,f2l,MIP-CPLEX,6.0,0.23,optimal,wickert2019,changes
+lisbon,lis32-II7_32,f2e,MIP-CPLEX,6.0,0.23,optimal,wickert2019,changes
+lisbon,lis32-II8_32,full,MIP-CPLEX,5.0,0.46,optimal,wickert2019,changes
+lisbon,lis32-II8_32,abs,MIP-CPLEX,5.0,0.23,optimal,wickert2019,changes
+lisbon,lis32-II8_32,f2l,MIP-CPLEX,5.0,0.3,optimal,wickert2019,changes
+lisbon,lis32-II8_32,f2e,MIP-CPLEX,5.0,0.33,optimal,wickert2019,changes
+lisbon,lis32-III1_32,full,MIP-CPLEX,7.0,0.59,optimal,wickert2019,changes
+lisbon,lis32-III1_32,abs,MIP-CPLEX,7.0,0.16,optimal,wickert2019,changes
+lisbon,lis32-III1_32,f2l,MIP-CPLEX,7.0,0.15,optimal,wickert2019,changes
+lisbon,lis32-III1_32,f2e,MIP-CPLEX,7.0,0.44,optimal,wickert2019,changes
+lisbon,lis32-III2_32,full,MIP-CPLEX,5.0,0.39,optimal,wickert2019,changes
+lisbon,lis32-III2_32,abs,MIP-CPLEX,5.0,0.14,optimal,wickert2019,changes
+lisbon,lis32-III2_32,f2l,MIP-CPLEX,5.0,0.14,optimal,wickert2019,changes
+lisbon,lis32-III2_32,f2e,MIP-CPLEX,5.0,0.25,optimal,wickert2019,changes
+lisbon,lis32-III3_32,full,MIP-CPLEX,7.0,0.54,optimal,wickert2019,changes
+lisbon,lis32-III3_32,abs,MIP-CPLEX,7.0,0.17,optimal,wickert2019,changes
+lisbon,lis32-III3_32,f2l,MIP-CPLEX,7.0,0.19,optimal,wickert2019,changes
+lisbon,lis32-III3_32,f2e,MIP-CPLEX,7.0,0.39,optimal,wickert2019,changes
+lisbon,lis32-III4_32,full,MIP-CPLEX,6.0,0.53,optimal,wickert2019,changes
+lisbon,lis32-III4_32,abs,MIP-CPLEX,6.0,0.19,optimal,wickert2019,changes
+lisbon,lis32-III4_32,f2l,MIP-CPLEX,6.0,0.24,optimal,wickert2019,changes
+lisbon,lis32-III4_32,f2e,MIP-CPLEX,6.0,0.37,optimal,wickert2019,changes
+lisbon,lis32-III5_32,full,MIP-CPLEX,19.0,1.23,optimal,wickert2019,changes
+lisbon,lis32-III5_32,abs,MIP-CPLEX,19.0,0.61,optimal,wickert2019,changes
+lisbon,lis32-III5_32,f2l,MIP-CPLEX,19.0,0.82,optimal,wickert2019,changes
+lisbon,lis32-III5_32,f2e,MIP-CPLEX,19.0,0.83,optimal,wickert2019,changes
+lisbon,lis32-III6_32,full,MIP-CPLEX,36.0,1.41,optimal,wickert2019,changes
+lisbon,lis32-III6_32,abs,MIP-CPLEX,36.0,1.19,optimal,wickert2019,changes
+lisbon,lis32-III6_32,f2l,MIP-CPLEX,36.0,1.33,optimal,wickert2019,changes
+lisbon,lis32-III6_32,f2e,MIP-CPLEX,36.0,1.48,optimal,wickert2019,changes
+lisbon,lis32-III7_32,full,MIP-CPLEX,22.0,0.99,optimal,wickert2019,changes
+lisbon,lis32-III7_32,abs,MIP-CPLEX,22.0,1.16,optimal,wickert2019,changes
+lisbon,lis32-III7_32,f2l,MIP-CPLEX,22.0,1.07,optimal,wickert2019,changes
+lisbon,lis32-III7_32,f2e,MIP-CPLEX,22.0,1.11,optimal,wickert2019,changes
+lisbon,lis32-III8_32,full,MIP-CPLEX,25.0,0.95,optimal,wickert2019,changes
+lisbon,lis32-III8_32,abs,MIP-CPLEX,25.0,0.96,optimal,wickert2019,changes
+lisbon,lis32-III8_32,f2l,MIP-CPLEX,25.0,1.1,optimal,wickert2019,changes
+lisbon,lis32-III8_32,f2e,MIP-CPLEX,25.0,1.12,optimal,wickert2019,changes
+lisbon,lis32-IV1_32,full,MIP-CPLEX,4.0,0.55,optimal,wickert2019,changes
+lisbon,lis32-IV1_32,abs,MIP-CPLEX,4.0,0.22,optimal,wickert2019,changes
+lisbon,lis32-IV1_32,f2l,MIP-CPLEX,4.0,0.29,optimal,wickert2019,changes
+lisbon,lis32-IV1_32,f2e,MIP-CPLEX,4.0,0.41,optimal,wickert2019,changes
+lisbon,lis32-IV2_32,full,MIP-CPLEX,5.0,0.58,optimal,wickert2019,changes
+lisbon,lis32-IV2_32,abs,MIP-CPLEX,5.0,0.33,optimal,wickert2019,changes
+lisbon,lis32-IV2_32,f2l,MIP-CPLEX,5.0,0.24,optimal,wickert2019,changes
+lisbon,lis32-IV2_32,f2e,MIP-CPLEX,5.0,0.46,optimal,wickert2019,changes
+lisbon,lis32-IV3_32,full,MIP-CPLEX,4.0,0.52,optimal,wickert2019,changes
+lisbon,lis32-IV3_32,abs,MIP-CPLEX,4.0,0.12,optimal,wickert2019,changes
+lisbon,lis32-IV3_32,f2l,MIP-CPLEX,4.0,0.15,optimal,wickert2019,changes
+lisbon,lis32-IV3_32,f2e,MIP-CPLEX,4.0,0.47,optimal,wickert2019,changes
+lisbon,lis32-IV4_32,full,MIP-CPLEX,12.0,0.51,optimal,wickert2019,changes
+lisbon,lis32-IV4_32,abs,MIP-CPLEX,12.0,0.17,optimal,wickert2019,changes
+lisbon,lis32-IV4_32,f2l,MIP-CPLEX,12.0,0.22,optimal,wickert2019,changes
+lisbon,lis32-IV4_32,f2e,MIP-CPLEX,12.0,0.53,optimal,wickert2019,changes
+lisbon,lis32-IV5_32,full,MIP-CPLEX,11.0,0.94,optimal,wickert2019,changes
+lisbon,lis32-IV5_32,abs,MIP-CPLEX,11.0,1.06,optimal,wickert2019,changes
+lisbon,lis32-IV5_32,f2l,MIP-CPLEX,11.0,0.97,optimal,wickert2019,changes
+lisbon,lis32-IV5_32,f2e,MIP-CPLEX,11.0,0.89,optimal,wickert2019,changes
+lisbon,lis32-IV6_32,full,MIP-CPLEX,1.0,0.31,optimal,wickert2019,changes
+lisbon,lis32-IV6_32,abs,MIP-CPLEX,1.0,0.06,optimal,wickert2019,changes
+lisbon,lis32-IV6_32,f2l,MIP-CPLEX,1.0,0.06,optimal,wickert2019,changes
+lisbon,lis32-IV6_32,f2e,MIP-CPLEX,1.0,0.28,optimal,wickert2019,changes
+lisbon,lis32-IV7_32,full,MIP-CPLEX,10.0,1.08,optimal,wickert2019,changes
+lisbon,lis32-IV7_32,abs,MIP-CPLEX,10.0,0.76,optimal,wickert2019,changes
+lisbon,lis32-IV7_32,f2l,MIP-CPLEX,10.0,0.74,optimal,wickert2019,changes
+lisbon,lis32-IV7_32,f2e,MIP-CPLEX,10.0,0.87,optimal,wickert2019,changes
+lisbon,lis32-IV8_32,full,MIP-CPLEX,22.0,1.75,optimal,wickert2019,changes
+lisbon,lis32-IV8_32,abs,MIP-CPLEX,22.0,1.29,optimal,wickert2019,changes
+lisbon,lis32-IV8_32,f2l,MIP-CPLEX,22.0,1.26,optimal,wickert2019,changes
+lisbon,lis32-IV8_32,f2e,MIP-CPLEX,22.0,1.36,optimal,wickert2019,changes
+lisbon,lis32-V1_32,full,MIP-CPLEX,7.0,0.5,optimal,wickert2019,changes
+lisbon,lis32-V1_32,abs,MIP-CPLEX,7.0,0.49,optimal,wickert2019,changes
+lisbon,lis32-V1_32,f2l,MIP-CPLEX,7.0,0.52,optimal,wickert2019,changes
+lisbon,lis32-V1_32,f2e,MIP-CPLEX,7.0,0.5,optimal,wickert2019,changes
+lisbon,lis32-V2_32,full,MIP-CPLEX,19.0,1.7,optimal,wickert2019,changes
+lisbon,lis32-V2_32,abs,MIP-CPLEX,19.0,1.75,optimal,wickert2019,changes
+lisbon,lis32-V2_32,f2l,MIP-CPLEX,19.0,1.69,optimal,wickert2019,changes
+lisbon,lis32-V2_32,f2e,MIP-CPLEX,19.0,1.69,optimal,wickert2019,changes
+lisbon,lis32-V3_32,full,MIP-CPLEX,19.0,0.95,optimal,wickert2019,changes
+lisbon,lis32-V3_32,abs,MIP-CPLEX,19.0,1.0,optimal,wickert2019,changes
+lisbon,lis32-V3_32,f2l,MIP-CPLEX,19.0,1.06,optimal,wickert2019,changes
+lisbon,lis32-V3_32,f2e,MIP-CPLEX,19.0,0.93,optimal,wickert2019,changes
+lisbon,lis32-V4_32,full,MIP-CPLEX,87.0,2.36,optimal,wickert2019,changes
+lisbon,lis32-V4_32,abs,MIP-CPLEX,87.0,2.44,optimal,wickert2019,changes
+lisbon,lis32-V4_32,f2l,MIP-CPLEX,87.0,2.36,optimal,wickert2019,changes
+lisbon,lis32-V4_32,f2e,MIP-CPLEX,87.0,2.38,optimal,wickert2019,changes
+lisbon,lis19-I1_19,full,VND,3.0,0.22,heuristic,wickert2019,changes
+lisbon,lis19-I1_19,abs,VND,3.0,0.1,heuristic,wickert2019,changes
+lisbon,lis19-I1_19,f2l,VND,3.0,0.1,heuristic,wickert2019,changes
+lisbon,lis19-I1_19,f2e,VND,3.0,0.11,heuristic,wickert2019,changes
+lisbon,lis19-I2_19,full,VND,2.0,0.22,heuristic,wickert2019,changes
+lisbon,lis19-I2_19,abs,VND,2.0,0.1,heuristic,wickert2019,changes
+lisbon,lis19-I2_19,f2l,VND,2.0,0.1,heuristic,wickert2019,changes
+lisbon,lis19-I2_19,f2e,VND,2.0,0.12,heuristic,wickert2019,changes
+lisbon,lis19-I3_19,full,VND,9.8,0.53,heuristic,wickert2019,changes
+lisbon,lis19-I3_19,abs,VND,9.6,0.13,heuristic,wickert2019,changes
+lisbon,lis19-I3_19,f2l,VND,9.6,0.21,heuristic,wickert2019,changes
+lisbon,lis19-I3_19,f2e,VND,9.6,0.18,heuristic,wickert2019,changes
+lisbon,lis19-I4_19,full,VND,2.0,0.21,heuristic,wickert2019,changes
+lisbon,lis19-I4_19,abs,VND,2.0,0.1,heuristic,wickert2019,changes
+lisbon,lis19-I4_19,f2l,VND,2.0,0.04,heuristic,wickert2019,changes
+lisbon,lis19-I4_19,f2e,VND,2.0,0.2,heuristic,wickert2019,changes
+lisbon,lis19-I5_19,full,VND,19.5,0.54,heuristic,wickert2019,changes
+lisbon,lis19-I5_19,abs,VND,19.5,0.15,heuristic,wickert2019,changes
+lisbon,lis19-I5_19,f2l,VND,19.0,0.21,heuristic,wickert2019,changes
+lisbon,lis19-I5_19,f2e,VND,19.5,0.19,heuristic,wickert2019,changes
+lisbon,lis19-I6_19,full,VND,9.5,0.55,heuristic,wickert2019,changes
+lisbon,lis19-I6_19,abs,VND,9.5,0.2,heuristic,wickert2019,changes
+lisbon,lis19-I6_19,f2l,VND,9.5,0.28,heuristic,wickert2019,changes
+lisbon,lis19-I6_19,f2e,VND,9.5,0.1,heuristic,wickert2019,changes
+lisbon,lis19-I7_19,full,VND,27.9,10.93,heuristic,wickert2019,changes
+lisbon,lis19-I7_19,abs,VND,27.0,10.49,heuristic,wickert2019,changes
+lisbon,lis19-I7_19,f2l,VND,27.0,2.05,heuristic,wickert2019,changes
+lisbon,lis19-I7_19,f2e,VND,27.0,0.1,heuristic,wickert2019,changes
+lisbon,lis19-I8_19,full,VND,2.0,0.22,heuristic,wickert2019,changes
+lisbon,lis19-I8_19,abs,VND,2.0,0.1,heuristic,wickert2019,changes
+lisbon,lis19-I8_19,f2l,VND,2.0,0.05,heuristic,wickert2019,changes
+lisbon,lis19-I8_19,f2e,VND,2.0,0.11,heuristic,wickert2019,changes
+lisbon,lis19-II1_19,full,VND,1.0,0.23,heuristic,wickert2019,changes
+lisbon,lis19-II1_19,abs,VND,1.0,0.1,heuristic,wickert2019,changes
+lisbon,lis19-II1_19,f2l,VND,1.0,0.03,heuristic,wickert2019,changes
+lisbon,lis19-II1_19,f2e,VND,1.0,0.22,heuristic,wickert2019,changes
+lisbon,lis19-II2_19,full,VND,0.0,0.21,heuristic,wickert2019,changes
+lisbon,lis19-II2_19,abs,VND,0.0,0.1,heuristic,wickert2019,changes
+lisbon,lis19-II2_19,f2l,VND,0.0,0.0,heuristic,wickert2019,changes
+lisbon,lis19-II2_19,f2e,VND,0.0,0.2,heuristic,wickert2019,changes
+lisbon,lis19-II3_19,full,VND,6.5,0.5,heuristic,wickert2019,changes
+lisbon,lis19-II3_19,abs,VND,5.5,0.88,heuristic,wickert2019,changes
+lisbon,lis19-II3_19,f2l,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-II3_19,f2e,VND,6.5,0.23,heuristic,wickert2019,changes
+lisbon,lis19-II4_19,full,VND,16.5,0.83,heuristic,wickert2019,changes
+lisbon,lis19-II4_19,abs,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-II4_19,f2l,VND,17.0,0.56,heuristic,wickert2019,changes
+lisbon,lis19-II4_19,f2e,VND,16.5,0.33,heuristic,wickert2019,changes
+lisbon,lis19-II5_19,full,VND,12.0,0.8,heuristic,wickert2019,changes
+lisbon,lis19-II5_19,abs,VND,9.0,2.61,heuristic,wickert2019,changes
+lisbon,lis19-II5_19,f2l,VND,11.0,1.59,heuristic,wickert2019,changes
+lisbon,lis19-II5_19,f2e,VND,12.0,0.28,heuristic,wickert2019,changes
+lisbon,lis19-II6_19,full,VND,25.6,0.9,heuristic,wickert2019,changes
+lisbon,lis19-II6_19,abs,VND,25.6,0.44,heuristic,wickert2019,changes
+lisbon,lis19-II6_19,f2l,VND,25.7,0.57,heuristic,wickert2019,changes
+lisbon,lis19-II6_19,f2e,VND,25.6,0.22,heuristic,wickert2019,changes
+lisbon,lis19-II7_19,full,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-II7_19,abs,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-II7_19,f2l,VND,,,heuristic,wickert2019,changes
+lisbon,lis19-II7_19,f2e,VND,,,heuristic,wickert2019,changes
+lisbon,lis19-II8_19,full,VND,7.1,0.72,heuristic,wickert2019,changes
+lisbon,lis19-II8_19,abs,VND,7.1,0.17,heuristic,wickert2019,changes
+lisbon,lis19-II8_19,f2l,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-II8_19,f2e,VND,7.1,0.26,heuristic,wickert2019,changes
+lisbon,lis19-III1_19,full,VND,7.0,0.23,heuristic,wickert2019,changes
+lisbon,lis19-III1_19,abs,VND,7.0,0.1,heuristic,wickert2019,changes
+lisbon,lis19-III1_19,f2l,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-III1_19,f2e,VND,7.0,0.32,heuristic,wickert2019,changes
+lisbon,lis19-III2_19,full,VND,12.2,23.74,heuristic,wickert2019,changes
+lisbon,lis19-III2_19,abs,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-III2_19,f2l,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-III2_19,f2e,VND,14.0,0.35,heuristic,wickert2019,changes
+lisbon,lis19-III3_19,full,VND,14.3,24.27,heuristic,wickert2019,changes
+lisbon,lis19-III3_19,abs,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-III3_19,f2l,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-III3_19,f2e,VND,14.8,0.34,heuristic,wickert2019,changes
+lisbon,lis19-III4_19,full,VND,9.8,0.59,heuristic,wickert2019,changes
+lisbon,lis19-III4_19,abs,VND,9.8,0.14,heuristic,wickert2019,changes
+lisbon,lis19-III4_19,f2l,VND,7.9,0.2,heuristic,wickert2019,changes
+lisbon,lis19-III4_19,f2e,VND,9.8,0.36,heuristic,wickert2019,changes
+lisbon,lis19-III5_19,full,VND,34.9,35.28,heuristic,wickert2019,changes
+lisbon,lis19-III5_19,abs,VND,33.7,11.21,heuristic,wickert2019,changes
+lisbon,lis19-III5_19,f2l,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-III5_19,f2e,VND,33.0,0.38,heuristic,wickert2019,changes
+lisbon,lis19-III6_19,full,VND,33.2,34.49,heuristic,wickert2019,changes
+lisbon,lis19-III6_19,abs,VND,32.4,66.22,heuristic,wickert2019,changes
+lisbon,lis19-III6_19,f2l,VND,32.3,5.67,heuristic,wickert2019,changes
+lisbon,lis19-III6_19,f2e,VND,33.5,0.32,heuristic,wickert2019,changes
+lisbon,lis19-III7_19,full,VND,25.0,1.56,heuristic,wickert2019,changes
+lisbon,lis19-III7_19,abs,VND,24.66666667,329.62,heuristic,wickert2019,changes
+lisbon,lis19-III7_19,f2l,VND,25.7,1.43,heuristic,wickert2019,changes
+lisbon,lis19-III7_19,f2e,VND,25.2,10.1,heuristic,wickert2019,changes
+lisbon,lis19-III8_19,full,VND,15.3,0.68,heuristic,wickert2019,changes
+lisbon,lis19-III8_19,abs,VND,12.1,6.98,heuristic,wickert2019,changes
+lisbon,lis19-III8_19,f2l,VND,13.6,1.82,heuristic,wickert2019,changes
+lisbon,lis19-III8_19,f2e,VND,15.3,0.34,heuristic,wickert2019,changes
+lisbon,lis19-IV1_19,full,VND,11.9,0.74,heuristic,wickert2019,changes
+lisbon,lis19-IV1_19,abs,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-IV1_19,f2l,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-IV1_19,f2e,VND,11.9,0.59,heuristic,wickert2019,changes
+lisbon,lis19-IV2_19,full,VND,14.7,0.79,heuristic,wickert2019,changes
+lisbon,lis19-IV2_19,abs,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-IV2_19,f2l,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-IV2_19,f2e,VND,15.6,0.41,heuristic,wickert2019,changes
+lisbon,lis19-IV3_19,full,VND,13.9,0.8,heuristic,wickert2019,changes
+lisbon,lis19-IV3_19,abs,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-IV3_19,f2l,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-IV3_19,f2e,VND,14.1,0.4,heuristic,wickert2019,changes
+lisbon,lis19-IV4_19,full,VND,39.2,6.85,heuristic,wickert2019,changes
+lisbon,lis19-IV4_19,abs,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-IV4_19,f2l,VND,,,infeasible,wickert2019,changes
+lisbon,lis19-IV4_19,f2e,VND,39.2,0.41,heuristic,wickert2019,changes
+lisbon,lis19-IV5_19,full,VND,30.6,0.83,heuristic,wickert2019,changes
+lisbon,lis19-IV5_19,abs,VND,23.8,9.51,heuristic,wickert2019,changes
+lisbon,lis19-IV5_19,f2l,VND,21.8,4.91,heuristic,wickert2019,changes
+lisbon,lis19-IV5_19,f2e,VND,30.6,0.49,heuristic,wickert2019,changes
+lisbon,lis19-IV6_19,full,VND,34.9,8.12,heuristic,wickert2019,changes
+lisbon,lis19-IV6_19,abs,VND,27.9,75.67,heuristic,wickert2019,changes
+lisbon,lis19-IV6_19,f2l,VND,35.6,2.04,heuristic,wickert2019,changes
+lisbon,lis19-IV6_19,f2e,VND,34.9,0.44,heuristic,wickert2019,changes
+lisbon,lis19-IV7_19,full,VND,10.2,0.62,heuristic,wickert2019,changes
+lisbon,lis19-IV7_19,abs,VND,10.2,0.29,heuristic,wickert2019,changes
+lisbon,lis19-IV7_19,f2l,VND,10.2,0.79,heuristic,wickert2019,changes
+lisbon,lis19-IV7_19,f2e,VND,10.2,0.42,heuristic,wickert2019,changes
+lisbon,lis19-IV8_19,full,VND,10.2,0.61,heuristic,wickert2019,changes
+lisbon,lis19-IV8_19,abs,VND,10.2,0.31,heuristic,wickert2019,changes
+lisbon,lis19-IV8_19,f2l,VND,10.0,0.73,heuristic,wickert2019,changes
+lisbon,lis19-IV8_19,f2e,VND,10.2,0.44,heuristic,wickert2019,changes
+lisbon,lis32-I1_32,full,VND,3.0,0.5,heuristic,wickert2019,changes
+lisbon,lis32-I1_32,abs,VND,3.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-I1_32,f2l,VND,3.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-I1_32,f2e,VND,3.0,0.11,heuristic,wickert2019,changes
+lisbon,lis32-I2_32,full,VND,3.0,0.48,heuristic,wickert2019,changes
+lisbon,lis32-I2_32,abs,VND,3.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-I2_32,f2l,VND,3.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-I2_32,f2e,VND,3.0,0.12,heuristic,wickert2019,changes
+lisbon,lis32-I3_32,full,VND,6.0,0.57,heuristic,wickert2019,changes
+lisbon,lis32-I3_32,abs,VND,6.0,0.2,heuristic,wickert2019,changes
+lisbon,lis32-I3_32,f2l,VND,6.0,0.2,heuristic,wickert2019,changes
+lisbon,lis32-I3_32,f2e,VND,6.0,0.18,heuristic,wickert2019,changes
+lisbon,lis32-I4_32,full,VND,1.0,0.53,heuristic,wickert2019,changes
+lisbon,lis32-I4_32,abs,VND,1.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-I4_32,f2l,VND,1.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-I4_32,f2e,VND,1.0,0.2,heuristic,wickert2019,changes
+lisbon,lis32-I5_32,full,VND,8.0,0.52,heuristic,wickert2019,changes
+lisbon,lis32-I5_32,abs,VND,8.0,0.2,heuristic,wickert2019,changes
+lisbon,lis32-I5_32,f2l,VND,8.0,0.2,heuristic,wickert2019,changes
+lisbon,lis32-I5_32,f2e,VND,8.0,0.19,heuristic,wickert2019,changes
+lisbon,lis32-I6_32,full,VND,12.0,0.47,heuristic,wickert2019,changes
+lisbon,lis32-I6_32,abs,VND,12.0,0.11,heuristic,wickert2019,changes
+lisbon,lis32-I6_32,f2l,VND,12.0,0.26,heuristic,wickert2019,changes
+lisbon,lis32-I6_32,f2e,VND,12.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-I7_32,full,VND,7.0,0.51,heuristic,wickert2019,changes
+lisbon,lis32-I7_32,abs,VND,7.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-I7_32,f2l,VND,7.0,0.2,heuristic,wickert2019,changes
+lisbon,lis32-I7_32,f2e,VND,7.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-I8_32,full,VND,8.0,0.49,heuristic,wickert2019,changes
+lisbon,lis32-I8_32,abs,VND,8.0,0.11,heuristic,wickert2019,changes
+lisbon,lis32-I8_32,f2l,VND,8.0,0.14,heuristic,wickert2019,changes
+lisbon,lis32-I8_32,f2e,VND,8.0,0.11,heuristic,wickert2019,changes
+lisbon,lis32-II1_32,full,VND,1.0,0.52,heuristic,wickert2019,changes
+lisbon,lis32-II1_32,abs,VND,1.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-II1_32,f2l,VND,1.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-II1_32,f2e,VND,1.0,0.22,heuristic,wickert2019,changes
+lisbon,lis32-II2_32,full,VND,1.0,0.49,heuristic,wickert2019,changes
+lisbon,lis32-II2_32,abs,VND,1.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-II2_32,f2l,VND,1.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-II2_32,f2e,VND,1.0,0.2,heuristic,wickert2019,changes
+lisbon,lis32-II3_32,full,VND,3.0,0.52,heuristic,wickert2019,changes
+lisbon,lis32-II3_32,abs,VND,3.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-II3_32,f2l,VND,3.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-II3_32,f2e,VND,3.0,0.23,heuristic,wickert2019,changes
+lisbon,lis32-II4_32,full,VND,7.0,0.47,heuristic,wickert2019,changes
+lisbon,lis32-II4_32,abs,VND,7.0,0.2,heuristic,wickert2019,changes
+lisbon,lis32-II4_32,f2l,VND,7.0,0.3,heuristic,wickert2019,changes
+lisbon,lis32-II4_32,f2e,VND,7.0,0.33,heuristic,wickert2019,changes
+lisbon,lis32-II5_32,full,VND,16.0,0.46,heuristic,wickert2019,changes
+lisbon,lis32-II5_32,abs,VND,16.0,0.28,heuristic,wickert2019,changes
+lisbon,lis32-II5_32,f2l,VND,16.0,0.51,heuristic,wickert2019,changes
+lisbon,lis32-II5_32,f2e,VND,16.0,0.28,heuristic,wickert2019,changes
+lisbon,lis32-II6_32,full,VND,20.0,0.47,heuristic,wickert2019,changes
+lisbon,lis32-II6_32,abs,VND,20.0,0.2,heuristic,wickert2019,changes
+lisbon,lis32-II6_32,f2l,VND,20.0,0.33,heuristic,wickert2019,changes
+lisbon,lis32-II6_32,f2e,VND,20.0,0.22,heuristic,wickert2019,changes
+lisbon,lis32-II7_32,full,VND,6.0,0.49,heuristic,wickert2019,changes
+lisbon,lis32-II7_32,abs,VND,6.0,0.2,heuristic,wickert2019,changes
+lisbon,lis32-II7_32,f2l,VND,6.0,0.22,heuristic,wickert2019,changes
+lisbon,lis32-II7_32,f2e,VND,6.0,0.26,heuristic,wickert2019,changes
+lisbon,lis32-II8_32,full,VND,5.0,0.49,heuristic,wickert2019,changes
+lisbon,lis32-II8_32,abs,VND,5.0,0.21,heuristic,wickert2019,changes
+lisbon,lis32-II8_32,f2l,VND,5.0,0.3,heuristic,wickert2019,changes
+lisbon,lis32-II8_32,f2e,VND,5.0,0.32,heuristic,wickert2019,changes
+lisbon,lis32-III1_32,full,VND,7.0,0.5,heuristic,wickert2019,changes
+lisbon,lis32-III1_32,abs,VND,7.0,0.11,heuristic,wickert2019,changes
+lisbon,lis32-III1_32,f2l,VND,7.0,0.19,heuristic,wickert2019,changes
+lisbon,lis32-III1_32,f2e,VND,7.0,0.35,heuristic,wickert2019,changes
+lisbon,lis32-III2_32,full,VND,5.0,0.51,heuristic,wickert2019,changes
+lisbon,lis32-III2_32,abs,VND,5.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-III2_32,f2l,VND,5.0,557.09,heuristic,wickert2019,changes
+lisbon,lis32-III2_32,f2e,VND,5.0,0.34,heuristic,wickert2019,changes
+lisbon,lis32-III3_32,full,VND,7.0,0.5,heuristic,wickert2019,changes
+lisbon,lis32-III3_32,abs,VND,7.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-III3_32,f2l,VND,7.0,0.18,heuristic,wickert2019,changes
+lisbon,lis32-III3_32,f2e,VND,7.0,0.36,heuristic,wickert2019,changes
+lisbon,lis32-III4_32,full,VND,6.0,0.48,heuristic,wickert2019,changes
+lisbon,lis32-III4_32,abs,VND,6.0,0.12,heuristic,wickert2019,changes
+lisbon,lis32-III4_32,f2l,VND,6.0,0.18,heuristic,wickert2019,changes
+lisbon,lis32-III4_32,f2e,VND,6.0,0.38,heuristic,wickert2019,changes
+lisbon,lis32-III5_32,full,VND,19.0,0.45,heuristic,wickert2019,changes
+lisbon,lis32-III5_32,abs,VND,19.0,0.3,heuristic,wickert2019,changes
+lisbon,lis32-III5_32,f2l,VND,19.0,0.41,heuristic,wickert2019,changes
+lisbon,lis32-III5_32,f2e,VND,19.0,0.32,heuristic,wickert2019,changes
+lisbon,lis32-III6_32,full,VND,36.9,14.44,heuristic,wickert2019,changes
+lisbon,lis32-III6_32,abs,VND,37.5,10.05,heuristic,wickert2019,changes
+lisbon,lis32-III6_32,f2l,VND,36.6,9.25,heuristic,wickert2019,changes
+lisbon,lis32-III6_32,f2e,VND,37.5,10.1,heuristic,wickert2019,changes
+lisbon,lis32-III7_32,full,VND,22.0,0.47,heuristic,wickert2019,changes
+lisbon,lis32-III7_32,abs,VND,22.0,0.36,heuristic,wickert2019,changes
+lisbon,lis32-III7_32,f2l,VND,22.0,0.32,heuristic,wickert2019,changes
+lisbon,lis32-III7_32,f2e,VND,22.0,0.34,heuristic,wickert2019,changes
+lisbon,lis32-III8_32,full,VND,27.0,0.91,heuristic,wickert2019,changes
+lisbon,lis32-III8_32,abs,VND,27.0,0.6,heuristic,wickert2019,changes
+lisbon,lis32-III8_32,f2l,VND,27.0,0.54,heuristic,wickert2019,changes
+lisbon,lis32-III8_32,f2e,VND,27.0,0.59,heuristic,wickert2019,changes
+lisbon,lis32-IV1_32,full,VND,4.0,0.5,heuristic,wickert2019,changes
+lisbon,lis32-IV1_32,abs,VND,4.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-IV1_32,f2l,VND,4.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-IV1_32,f2e,VND,4.0,0.41,heuristic,wickert2019,changes
+lisbon,lis32-IV2_32,full,VND,5.0,0.49,heuristic,wickert2019,changes
+lisbon,lis32-IV2_32,abs,VND,5.0,0.11,heuristic,wickert2019,changes
+lisbon,lis32-IV2_32,f2l,VND,5.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-IV2_32,f2e,VND,5.0,0.4,heuristic,wickert2019,changes
+lisbon,lis32-IV3_32,full,VND,4.0,0.49,heuristic,wickert2019,changes
+lisbon,lis32-IV3_32,abs,VND,4.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-IV3_32,f2l,VND,4.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-IV3_32,f2e,VND,4.0,0.41,heuristic,wickert2019,changes
+lisbon,lis32-IV4_32,full,VND,12.0,0.48,heuristic,wickert2019,changes
+lisbon,lis32-IV4_32,abs,VND,12.0,0.11,heuristic,wickert2019,changes
+lisbon,lis32-IV4_32,f2l,VND,12.0,0.2,heuristic,wickert2019,changes
+lisbon,lis32-IV4_32,f2e,VND,12.0,0.49,heuristic,wickert2019,changes
+lisbon,lis32-IV5_32,full,VND,11.0,0.46,heuristic,wickert2019,changes
+lisbon,lis32-IV5_32,abs,VND,11.0,0.3,heuristic,wickert2019,changes
+lisbon,lis32-IV5_32,f2l,VND,11.0,0.41,heuristic,wickert2019,changes
+lisbon,lis32-IV5_32,f2e,VND,11.0,0.44,heuristic,wickert2019,changes
+lisbon,lis32-IV6_32,full,VND,1.0,0.52,heuristic,wickert2019,changes
+lisbon,lis32-IV6_32,abs,VND,1.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-IV6_32,f2l,VND,1.0,0.1,heuristic,wickert2019,changes
+lisbon,lis32-IV6_32,f2e,VND,1.0,0.42,heuristic,wickert2019,changes
+lisbon,lis32-IV7_32,full,VND,10.0,0.46,heuristic,wickert2019,changes
+lisbon,lis32-IV7_32,abs,VND,10.0,0.3,heuristic,wickert2019,changes
+lisbon,lis32-IV7_32,f2l,VND,10.0,0.4,heuristic,wickert2019,changes
+lisbon,lis32-IV7_32,f2e,VND,10.0,0.44,heuristic,wickert2019,changes
+lisbon,lis32-IV8_32,full,VND,22.0,0.47,heuristic,wickert2019,changes
+lisbon,lis32-IV8_32,abs,VND,22.0,0.42,heuristic,wickert2019,changes
+lisbon,lis32-IV8_32,f2l,VND,22.0,0.4,heuristic,wickert2019,changes
+lisbon,lis32-IV8_32,f2e,VND,22.0,0.41,heuristic,wickert2019,changes
+lisbon,lis32-V1_32,full,VND,7.0,0.44,heuristic,wickert2019,changes
+lisbon,lis32-V1_32,abs,VND,7.0,0.4,heuristic,wickert2019,changes
+lisbon,lis32-V1_32,f2l,VND,7.0,0.4,heuristic,wickert2019,changes
+lisbon,lis32-V1_32,f2e,VND,7.0,0.39,heuristic,wickert2019,changes
+lisbon,lis32-V2_32,full,VND,20.0,12.45,heuristic,wickert2019,changes
+lisbon,lis32-V2_32,abs,VND,20.0,12.06,heuristic,wickert2019,changes
+lisbon,lis32-V2_32,f2l,VND,21.0,11.01,heuristic,wickert2019,changes
+lisbon,lis32-V2_32,f2e,VND,20.0,11.63,heuristic,wickert2019,changes
+lisbon,lis32-V3_32,full,VND,19.7,9.27,heuristic,wickert2019,changes
+lisbon,lis32-V3_32,abs,VND,19.7,9.58,heuristic,wickert2019,changes
+lisbon,lis32-V3_32,f2l,VND,19.9,8.65,heuristic,wickert2019,changes
+lisbon,lis32-V3_32,f2e,VND,19.7,9.06,heuristic,wickert2019,changes
+lisbon,lis32-V4_32,full,VND,102.0,126.27,heuristic,wickert2019,changes
+lisbon,lis32-V4_32,abs,VND,102.0,119.66,heuristic,wickert2019,changes
+lisbon,lis32-V4_32,f2l,VND,102.0,67.43,heuristic,wickert2019,changes
+lisbon,lis32-V4_32,f2e,VND,102.0,120.51,heuristic,wickert2019,changes
+lisbon,lis19-I1_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-I2_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-I3_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-I4_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-I5_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-I6_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-I7_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-I8_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-II1_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-II2_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-II3_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-II4_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-II5_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-II6_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-II7_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-II8_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-III1_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-III2_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-III3_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-III4_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-III5_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-III6_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-III7_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-III8_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-IV1_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-IV2_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-IV3_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-IV4_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-IV5_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-IV6_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-IV7_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis19-IV8_19,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-I1_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-I2_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-I3_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-I4_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-I5_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-I6_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-I7_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-I8_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-II1_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-II2_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-II3_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-II4_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-II5_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-II6_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-II7_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-II8_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-III1_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-III2_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-III3_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-III4_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-III5_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-III6_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-III7_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-III8_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-IV1_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-IV2_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-IV3_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-IV4_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-IV5_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-IV6_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-IV7_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-IV8_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-V1_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-V2_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-V3_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+lisbon,lis32-V4_32,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w4_0_1-7-1-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w4_0_4-2-1-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w4_0_5-9-5-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w4_0_9-8-7-7,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w4_1_0-6-9-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w4_2_8-6-7-1,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w4_2_8-8-7-5,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w4_2_9-2-2-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w4_2_9-7-2-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w4_2_9-9-2-1,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w8_0_6-2-9-8-7-7-9-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w8_1_0-8-1-6-1-7-2-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w8_1_0-8-4-0-9-1-3-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w8_1_1-4-4-9-3-5-3-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w8_1_7-0-6-2-1-1-1-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w8_2_2-1-7-1-8-7-4-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w8_2_7-1-4-9-2-2-6-7,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w8_2_8-8-7-5-0-0-6-9,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w8_2_9-5-6-3-9-9-2-1,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n035w8_2_9-7-2-2-5-7-4-3,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w4_0_3-6-5-1,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w4_0_4-9-6-7,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w4_0_4-9-7-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w4_0_8-6-0-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w4_0_9-1-7-5,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w4_1_1-3-8-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w4_2_0-5-6-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w4_2_3-5-8-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w4_2_5-8-2-5,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w4_2_9-5-6-5,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w8_0_3-3-9-2-3-7-5-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w8_0_9-3-0-7-2-1-1-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w8_1_5-6-8-5-7-8-5-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w8_1_9-8-9-9-2-8-1-4,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w8_2_4-9-2-0-2-7-0-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w8_2_5-1-3-0-8-0-5-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w8_2_5-7-4-8-7-2-9-9,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w8_2_6-3-0-1-8-1-5-9,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w8_2_8-6-0-1-6-4-7-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n070w8_2_9-3-5-2-2-9-2-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w4_0_1-4-2-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w4_0_1-9-3-5,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w4_1_0-1-6-4,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w4_1_0-5-8-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w4_1_2-9-2-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w4_1_4-8-7-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w4_2_0-2-7-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w4_2_5-1-3-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w4_2_8-9-9-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w4_2_9-8-4-9,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w8_0_2-1-1-7-2-6-4-7,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w8_0_3-2-4-9-4-1-3-7,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w8_0_5-5-2-2-5-3-4-7,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w8_0_7-8-7-5-9-7-8-1,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w8_0_8-8-0-2-3-4-6-3,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w8_0_8-8-2-2-3-2-0-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w8_1_0-6-1-0-3-2-9-1,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w8_1_4-1-3-6-8-8-1-3,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w8_2_2-9-5-5-1-8-4-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+consecutive,wk-c-n110w8_2_8-5-7-3-9-8-8-5,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w4_0_1-7-1-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w4_0_4-2-1-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w4_0_5-9-5-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w4_0_9-8-7-7,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w4_1_0-6-9-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w4_2_8-6-7-1,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w4_2_8-8-7-5,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w4_2_9-2-2-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w4_2_9-7-2-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w4_2_9-9-2-1,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w8_0_6-2-9-8-7-7-9-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w8_1_0-8-1-6-1-7-2-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w8_1_0-8-4-0-9-1-3-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w8_1_1-4-4-9-3-5-3-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w8_1_7-0-6-2-1-1-1-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w8_2_2-1-7-1-8-7-4-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w8_2_7-1-4-9-2-2-6-7,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w8_2_8-8-7-5-0-0-6-9,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w8_2_9-5-6-3-9-9-2-1,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n035w8_2_9-7-2-2-5-7-4-3,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w4_0_3-6-5-1,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w4_0_4-9-6-7,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w4_0_4-9-7-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w4_0_8-6-0-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w4_0_9-1-7-5,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w4_1_1-3-8-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w4_2_0-5-6-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w4_2_3-5-8-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w4_2_5-8-2-5,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w4_2_9-5-6-5,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w8_0_3-3-9-2-3-7-5-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w8_0_9-3-0-7-2-1-1-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w8_1_5-6-8-5-7-8-5-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w8_1_9-8-9-9-2-8-1-4,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w8_2_4-9-2-0-2-7-0-6,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w8_2_5-1-3-0-8-0-5-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w8_2_5-7-4-8-7-2-9-9,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w8_2_6-3-0-1-8-1-5-9,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w8_2_8-6-0-1-6-4-7-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n070w8_2_9-3-5-2-2-9-2-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w4_0_1-4-2-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w4_0_1-9-3-5,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w4_1_0-1-6-4,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w4_1_0-5-8-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w4_1_2-9-2-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w4_1_4-8-7-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w4_2_0-2-7-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w4_2_5-1-3-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w4_2_8-9-9-2,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w4_2_9-8-4-9,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w8_0_2-1-1-7-2-6-4-7,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w8_0_3-2-4-9-4-1-3-7,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w8_0_5-5-2-2-5-3-4-7,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w8_0_7-8-7-5-9-7-8-1,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w8_0_8-8-0-2-3-4-6-3,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w8_0_8-8-2-2-3-2-0-8,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w8_1_0-6-1-0-3-2-9-1,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w8_1_4-1-3-6-8-8-1-3,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w8_2_2-9-5-5-1-8-4-0,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,
+single,wk-r-n110w8_2_8-5-7-3-9-8-8-5,,,sol-week*.txt,,,github.com/toniwickert/thesis download/2017/reroster/instances.zip,

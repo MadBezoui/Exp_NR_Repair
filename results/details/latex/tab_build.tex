@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Construction times of the models in seconds, median and maximum over the 142 scenarios of the timing run (median of three constructions, one process on the idle machine). The SAT encoding serves CG and the solvers for maximum satisfiability, the CP-SAT model serves CP-SAT alone and REOPT, and the integer program is that of the repair.}
+\label{tab:build}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & & \multicolumn{2}{c}{SAT encoding} & \multicolumn{2}{c}{CP-SAT model} & \multicolumn{2}{c}{Integer program} \\ \cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(l){7-8}
+Family & Scen. & median & max & median & max & median & max \\
+\midrule
+A & 69 & 0.17 & 0.47 & 0.33 & 0.61 & 0.17 & 0.32 \\
+B & 30 & 0.25 & 0.88 & 0.38 & 1.11 & 0.21 & 0.65 \\
+C & 20 & 0.02 & 0.05 & 0.06 & 0.10 & 0.03 & 0.06 \\
+D & 23 & 0.12 & 21.9 & 0.22 & 48.7 & 0.12 & 26.7 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

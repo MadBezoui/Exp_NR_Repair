@@ -1,0 +1,99 @@
+12-14 23:36:30 pipeline (re)start
+12-14 23:36:30 S1_BC: ext pass 1
+12-14 23:36:30 S1_mip: mipall pass 1
+campaign done mipall 716
+12-15 07:06:19 S1_mip: mipall retry pass
+12-15 13:25:10 pipeline (re)start
+12-15 13:25:10 S1_BC: ext pass 1
+12-15 13:25:10 S1_mip: mipall pass 1
+campaign done ext 188
+6
+ool (1 cp process) started by hand
+12-15 15:41:11 S1_mip: mipall retry pass
+campaign done mipall 716
+retry pass
+campaign done ext 188
+S1_BC failed parts after retry: 7
+S1_mip failed parts after retry: 29
+<HOME>\AppData\Roaming\Python\Python313\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+{'runs': 16095, 'expl': 7205, 'trace': 20557, 'forced': 8694, 'scenarios': 1184}
+12-16 04:21:04 drive synced after BC
+12-16 04:21:05 stage S1_BC_mip done
+rerun 71 MIP-SEQ records differing: 2
+status changed in 0
+expl_complete changed in 0
+forced_undecided changed in 0
+n_alt changed in 0
+S2_mip1thread failed parts after retry: 30
+12-16 04:42:59 stage S2_mip1thread done
+12-16 04:42:59 S3_Aadd: add pass 1
+campaign done add 240
+12-16 18:20:52 S3_Aadd: add retry pass
+campaign done add 240
+S3_Aadd failed parts after retry: 20
+<HOME>\AppData\Roaming\Python\Python313\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+{'runs': 19779, 'expl': 8774, 'trace': 24032, 'forced': 8694, 'scenarios': 1184}
+12-17 05:33:08 drive synced after Aadd
+12-17 05:33:08 stage S3_Aadd done
+12-17 05:33:08 S4_P2: disrupt pass 1
+campaign done disrupt 360
+get 1500 s (remaining blocks skipped, listed in 'skipped'); extra P2 pool (1 cp process)
+12-18 09:36:33 S4_P2: disrupt retry pass
+campaign done disrupt 360
+started: P2 add x2, D 4 sat/exp + 1 cp/add
+12-18 11:52:23 extra pools wave 2: D 6 sat/exp + 3 cp/add, P2 add x1
+12-18 11:58:24 extra pools wave 3: D 2 sat/exp + 2 cp/add
+S4_P2 failed parts after retry: 1
+<HOME>\AppData\Roaming\Python\Python313\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+{'runs': 27448, 'expl': 13319, 'trace': 33660, 'forced': 18974, 'scenarios': 1544}
+12-18 13:43:10 drive synced after P2
+12-18 13:43:10 stage S4_P2 done
+12-18 13:43:11 S5_D: curtois pass 1
+campaign done curtois 288
+12-18 19:45:08 S5_D: curtois retry pass
+12-18 21:59:25 final_rerun: waiting for S7_final
+12-19 11:48:29 S5_D retry pass stopped on purpose: 10 remaining tries on cur-Instance24 skipped (retried in final_rerun)
+S5_D failed parts after retry: 71
+Traceback (most recent call last):
+  File "<ROOT>\code\nrrepair.py", line 113, in <module>
+    main()
+    ~~~~^^
+  File "<ROOT>\code\nrrepair.py", line 56, in main
+    shutil.rmtree(OUT)
+    ~~~~~~~~~~~~~^^^^^
+  File "C:\Python313\Lib\shutil.py", line 790, in rmtree
+    return _rmtree_unsafe(path, onexc)
+  File "C:\Python313\Lib\shutil.py", line 621, in _rmtree_unsafe
+    onexc(os.rmdir, fullname, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\shutil.py", line 617, in _rmtree_unsafe
+    os.rmdir(fullname)
+    ~~~~~~~~^^^^^^^^^^
+PermissionError: [WinError 5] Acc�s refus�: '<ROOT>\\results\\NR-Repair\\bases\\n030w4_h0\\inrc2_solution'
+<HOME>\AppData\Roaming\Python\Python313\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+{'runs': 29078, 'expl': 14240, 'trace': 34984, 'forced': 18999, 'scenarios': 1551}
+12-19 11:51:13 drive synced after D
+12-19 11:51:13 stage S5_D done
+timing done
+12-20 08:28:20 stage S6_timing done
+<HOME>\AppData\Roaming\Python\Python313\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+{'runs': 3930, 'expl': 1749, 'trace': 11429, 'forced': 1958, 'scenarios': 142}
+<HOME>\AppData\Roaming\Python\Python313\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+{'runs': 29078, 'expl': 14240, 'trace': 34984, 'forced': 18999, 'scenarios': 1551}
+12-20 08:31:12 drive synced after final
+12-20 08:31:12 stage S7_final done
+12-20 08:31:12 PIPELINE DONE
+timing parts done: 772/780
+12-20 08:31:30 final_rerun: start
+final rerun: 32 parts recovered, 66 still missing, 5.7 h
+<HOME>\AppData\Roaming\Python\Python313\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+{'runs': 29247, 'expl': 14364, 'trace': 35154, 'forced': 18999, 'scenarios': 1551}
+12-20 14:14:20 final_rerun: drive updated
+12-20 14:14:20 final_rerun: done

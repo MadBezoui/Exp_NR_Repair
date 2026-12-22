@@ -1,0 +1,88 @@
+STATION NOTES: how the experiments were run, and what is missing
+=================================================================
+
+1. Machine and software
+-----------------------
+Intel Core i7-14700 (20 cores, 28 logical CPUs), 32 GB RAM, Windows 11 Pro (build 26300).
+Python 3.13.7
+OR-Tools 9.14.6206     (CP-SAT; HiGHS 1.11.0 through its linear solver wrapper)
+python-sat (PySAT) 1.9.dev27, with its bundled CaDiCaL 1.9.5 (solver name "cd195")
+PySCIPOpt 6.3.0        (SCIP 10.0, used for the IIS-S infeasible subsystems)
+numpy 2.3.5, pandas 2.3.3, scipy 1.16.3, matplotlib 3.10.7, psutil 7.2.2, openpyxl 3.1.5
+Install: pip install -r code/requirements.txt
+The .sh files need bash (Git Bash on Windows); memguard.ps1, watchdog.sh and launch_detached.ps1 are Windows only.
+
+2. Content
+----------
+code/         programs (all paths are relative to the folder that contains code/)
+data/         NR-Repair benchmark, scenarios and base references; check with: cd data && sha256sum -c SHA256SUMS.txt
+results/s0/   published rosters of family A, read by code/scen.py. Keep them: they come from a 300 s parallel
+              CP-SAT run, so recomputing them (code/publish.py) can give other rosters and other scenarios.
+exp/logs/     run logs (personal paths replaced by <ROOT>, <HOME>, <EXPORT>), failed_parts.txt, missing_parts.csv
+
+3. Data to download first
+-------------------------
+Families B, C, D:   python data/fetch_third_party.py       (tested 21 Dec 2026, about 10 s)
+Family A (INRC-II): https://mobiz.vives.be/inrc2/ , to unpack by hand as
+    data/inrc2/datasets_json/<n030w4, ...>/     and     data/inrc2/hidden-JSON/hidden-JSON/
+Not downloaded by the script: the result files of Wickert et al. that lisbon_check.py and published_wickert.py read
+(data/downloads/wickert_res/ and data/downloads/wickert/tables_rerostering.xlsx).
+
+4. Commands (from the folder that contains code/)
+-------------------------------------------------
+One part of one scenario:  python code/run_scenario.py BASE K L SEED PART 60
+    python code/run_scenario.py n030w4_h0 1 1 0 sat 60          family A, k=1 L=1 seed 0
+    python code/run_scenario.py n030w4_h0 demand 5 0 exp 60     other disruptions (P2)
+    python code/run_scenario.py lis19-I1_19 0 0 0 sat 60        families B and C: K=L=SEED=0
+    python code/run_scenario.py cur-Instance1 1 1 0 cp 60       family D
+  PART: sat (CG, RC2), exp (explanations), cp (CP-SAT, LNS), add (SEQ, ablations, alternatives, why-not),
+  lit (literature methods), mip (HiGHS / SCIP). Output: results/raw/<scenario>/<part>.json.
+
+One family (resumable, finished parts are skipped):
+    A        python code/campaign.py full 60 3        with PARTS_SAT=sat,exp PARTS_CP=cp
+    A        python code/campaign.py add 60           with PARTS_SAT= PARTS_CP=add,lit
+    B, C     python code/campaign.py ext 60           with PARTS_SAT=sat,exp PARTS_CP=cp,add,lit
+    P2       python code/campaign.py disrupt 60 1     with PARTS_SAT=sat,exp PARTS_CP=cp,add
+    D        python code/campaign.py curtois 60 1     with PARTS_SAT=sat,exp PARTS_CP=cp,add
+    MIP      python code/campaign.py mipall 60 1      with PARTS_SAT=mip PARTS_CP=
+  POOL_SAT and POOL_CP set the number of parallel processes (example: POOL_SAT=6 POOL_CP=2).
+  Example: POOL_SAT=6 POOL_CP=2 PARTS_SAT=sat,exp PARTS_CP=cp,add python code/campaign.py curtois 60 1
+
+Dedicated timing run (machine otherwise idle; it refuses to start beside a campaign):
+    python code/timing.py run 2 pcores                       sample: results/timing_sample.csv, to create first with
+                                                             python code/timing.py sample   (fixed seed 20261211)
+    RESULTS_DIR=results/timing python code/export.py
+Tables:  python code/export.py   then   python code/analysis.py
+Everything after family A, unattended: bash code/pipeline.sh
+
+5. Approximate duration on this machine
+---------------------------------------
+One part: seconds to a few minutes; hard limit 2400 s per part in the campaigns.
+Timing run: 20 h 37 min (19 Dec 11:51 to 20 Dec 08:28), 2 processes of 8 threads.
+Families A, B, C, P2, D and the MIP comparison: 11 to 19 Dec 2026, with interruptions (a reboot on 12 Dec left the
+machine idle until 14 Dec) and overlapping campaigns; no clean duration per family was measured.
+Final rerun of failed parts: 5.7 h (limit 6 h).
+
+6. What is missing (one line per part, with its cause, in exp/logs/missing_parts.csv)
+---------------------------------------------------------------------------------
+Campaigns, 96 parts:
+- 30 MIP parts. 24 are Curtois instances 23 and 24. The other 6 are n030w4_h0 k1 L7 and cur-Instance2, 3, 5, 7 and 22
+  at k3 L7. For five of these six (all but Instance22) the 9 repair methods are saved and only the
+  infeasible-subsystem (IIS) results are missing. Instance 23 and the four small Curtois cases reached the 2400 s
+  limit; Instance 24 has no MIP result.
+- 48 parts of Curtois instance 24 (sat, exp, cp, add: 12 each), so it has no result at all. Running alone on the
+  32 GB machine, the sat and add parts were stopped by the memory guard at about 22 GB; the exp and cp parts reached
+  the 2400 s limit. After the first failure of each type, the other parts of that type were not retried.
+- 18 parts of Curtois instance 23 (11 sat, 4 add, 3 exp): failed in the campaign (memory or time limit) while other
+  parts were running, and not retried alone because the 6 h limit of the final rerun was reached.
+Timing run, 8 parts out of 780:
+- cur-Instance24 k3 L7: sat, exp, cp, add, mip (stopped by the memory guard);
+- cur-Instance23 k3 L5 mip, cur-Instance22 k3 L3 mip and wk-c-n110w4_0_1-9-3-5 mip: 2400 s limit.
+
+7. Notes
+--------
+- exp/logs/failed_parts.txt is a journal: parts that failed once and later succeeded are still in it.
+  exp/logs/missing_parts.csv is the final state, read from the result files.
+- In the SEQ baseline, the MUS step was unlimited at first and limited to 60 s later in December. For the running time
+  of SEQ, use the timing run only.
+- memguard.ps1 stops the largest run_scenario process when less than 3 GB of RAM is free.

@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Follow-up questions on Family A. Alternatives are the next three cheapest repairs of Section~\ref{sec:alternatives}. Why-not queries are three alternatives proposed per scenario, answered with a MUS and the cost of the cheapest repair that contains them. Size of answer is the median number of elements of the alternative or of the MUS, and Cached the share of why-not queries answered by a MUS already found during the repair. Every time, and every share or ratio computed from times, comes from the timing run on its 142 scenarios (Section~\ref{sec:exp-setup}).}
+\label{tab:rq3b}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Question & Answered (\%) & Time (s) & Extra oracle calls & Size of answer & Cached (\%) \\
+\midrule
+Three ranked alternatives & 80.6 & 1.07 & n/a & 7 & n/a \\
+Why not, rejected by the rules & 100.0 & 0.16 & 1 & 0 & 0.0 \\
+Why not, feasible at a higher cost & 100.0 & 1.45 & 6 & 4 & 21.7 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

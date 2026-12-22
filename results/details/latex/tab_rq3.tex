@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Explanations of why the published roster cannot be kept, on the query $P$ with the staffing targets as rules. Size is the median [interquartile range] of the number of elements, Local.\ the median largest distance to the disruption in days, Groups the median number of reason groups of the rendering, and Smallest the share of scenarios in which the explanation has the size of a smallest MUS (computed on the scenarios where OPTUX finished). The IIS rows, below the line, compute the same object with an integer programming solver as the oracle, as done without constraint programming. Their oracle calls are solver runs. Every time, and every share or ratio computed from times, comes from the timing run on its 142 scenarios (Section~\ref{sec:exp-setup}).}
+\label{tab:rq3}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Algorithm & Size & Local.\ (days) & Groups & Time (s) & Oracle calls & Smallest (\%) \\
+\midrule
+CG, first MUS (locality prior) & 14 [5, 26] & 0.0 & 4 & 0.36 & 21 & 42.6 \\
+MUSX (deletion, no prior) & 14 [6, 27] & 0.0 & 4 & 0.63 & n/a & 43.0 \\
+QX (QUICKXPLAIN, locality order) & 12 [5, 22] & 0.0 & 4 & 0.38 & 64 & 55.0 \\
+OPTUX (smallest MUS) & 4 [3, 9] & 0.0 & 1 & 0.77 & n/a & 100.0 \\
+MARCO (MUSes found in the limit) & 12 [6, 22] & n/a & n/a & 30.4 & n/a & 71.6 \\
+CPS-core (CP-SAT, not minimised) & 12 [5, 22] & 0.0 & n/a & 0.58 & n/a & 46.3 \\
+SAT-core (SAT solver, not minimised) & 22 [7, 47] & 0.0 & n/a & 0.15 & n/a & 16.5 \\
+\midrule
+IIS, deletion filter on HiGHS & 8 [4, 24] & 0.0 & 2 & 11.0 & n/a & 83.1 \\
+IIS, SCIP finder & 490 [26, 1171] & 6.0 & 80 & 51.1 & n/a & 2.9 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

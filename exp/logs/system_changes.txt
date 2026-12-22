@@ -1,0 +1,22 @@
+Modifications système sur la station de calcul (lundi 14 décembre 2026, avec l'accord de l'utilisateur donné à 11 h 31)
+
+1. Blocage du redémarrage automatique de Windows Update (NoAutoRebootWithLoggedOnUsers=1 sous
+   HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate\AU) : FAIT par l'utilisateur lui-même, en administrateur, le 14 décembre vers 12 h 07 (l'opération a réussi).
+   Au départ, NON FAIT par moi : accès refusé.
+   Ma session ne tourne pas en administrateur. Rien n'a été changé dans le registre.
+   Pour le faire, dans une invite de commandes lancée en administrateur :
+     reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate\AU" /v NoAutoRebootWithLoggedOnUsers /t REG_DWORD /d 1 /f
+   Pour l'annuler :
+     reg delete "HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate\AU" /v NoAutoRebootWithLoggedOnUsers /f
+
+2. Relance automatique des calculs à l'ouverture de session : FAIT.
+   Fichier <HOME>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\CSP_Nurses_resume.cmd
+   Il attend 2 minutes, puis lance code\startup_resume.ps1. Ce script relance les campagnes, les chaînes et le chien
+   de garde (comme launch_detached.ps1, en reprenant les résultats déjà sur disque), seulement si aucun de ces
+   processus ne tourne déjà. Il note ce qu'il fait dans results\logs\watchdog.log.
+   Testé à 11 h 34 et 11 h 40 : il a vu que les calculs tournaient et n'a rien lancé.
+   Pour l'annuler : supprimer ce fichier .cmd.
+   Note : une tâche planifiée « CSP_Nurses_resume » a d'abord été essayée. Elle restait bloquée sans exécuter le
+   script, et je l'ai supprimée. Il n'en reste rien.
+
+Aucun autre réglage modifié. La veille était déjà désactivée sur secteur (powercfg : 0).

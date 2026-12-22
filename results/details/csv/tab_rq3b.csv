@@ -1,0 +1,4 @@
+Question,Answered (%),Time (s),Extra oracle calls,Size of answer,Cached (%)
+Three ranked alternatives,80.6,1.07,n/a,7,n/a
+"Why not, rejected by the rules",100.0,0.16,1,0,0.0
+"Why not, feasible at a higher cost",100.0,1.45,6,4,21.7

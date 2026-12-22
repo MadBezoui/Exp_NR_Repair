@@ -1,0 +1,21 @@
+{
+ "scenario": "lis32-I3_32_k0_L0_s0",
+ "family": "C-lisbon32",
+ "base": "lis32-I3_32",
+ "n_nurses": 32,
+ "t0": 23,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "23-27",
+ "absent_nurses": "13 joaquina cristina",
+ "voided_worked": 6,
+ "P": 153,
+ "T": 0,
+ "WT": 280,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

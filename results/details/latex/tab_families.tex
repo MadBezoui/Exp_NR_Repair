@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Benchmark families, all solved under the commitment model of Section~\ref{sec:model}. Families B and C keep the instances, absences and rosters of their sources, and Family D the instances and best known rosters of its source. Family D has 24 instances and 288 scenarios. Instance 24, with 150 nurses, exceeds the memory of the machine (Section~\ref{sec:exp-setup}), so 23 instances and 276 scenarios are analysed.}
+\label{tab:families}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Family & Source & Base inst. & Nurses & Weeks & Disruptions & Scenarios \\
+\midrule
+A & INRC-II \citep{ceschia2019} & 20 & 30 to 120 & 4 & 7 types & 1\,080 \\
+B & \citet{wickert2019} & 120 & 35 to 110 & 4, 8 & absences & 120 \\
+C & \citet{moz2004,moz2007} & 68 & 19 to 32 & 4 & absences & 68 \\
+D & \citet{burke2014} & 23 of 24 & 8 to 120 & 2 to 52 & absences & 276 of 288 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

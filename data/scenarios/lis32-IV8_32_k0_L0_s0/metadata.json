@@ -1,0 +1,21 @@
+{
+ "scenario": "lis32-IV8_32_k0_L0_s0",
+ "family": "C-lisbon32",
+ "base": "lis32-IV8_32",
+ "n_nurses": 32,
+ "t0": 2,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "2-27",
+ "absent_nurses": "mabilde vitoria joaquina cristina jose guadalupe uuuuuu i y",
+ "voided_worked": 22,
+ "P": 792,
+ "T": 0,
+ "WT": 1362,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

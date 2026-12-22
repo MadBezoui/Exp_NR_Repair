@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Ablation of CG on the 240 absence scenarios of Family A. Each row removes one ingredient. Opt.\ is the share of scenarios solved to proven optimality, Time the median time to the proven optimum over those scenarios, Ratio the median ratio of that time to the time of CG on the scenarios both solve, First repair and First MUS the median times to the first repair and to the first explanation, and the last two columns are those of Table~\ref{tab:rq2}. Every time, and every share or ratio computed from times, comes from the timing run on its 142 scenarios (Section~\ref{sec:exp-setup}).}
+\label{tab:rq9}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Variant & Opt.\ (\%) & Time (s) & Ratio & First repair (s) & First MUS (s) & Certified by MUSes (\%) & Explained (\%) \\
+\midrule
+CG & 100.0 & 1.43 & n/a & 1.43 & 0.25 & 7.5 & 33.3 \\
+\midrule
+without locality prior & 100.0 & 1.43 & 0.99 & 1.43 & 0.22 & 10.8 & 37.5 \\
+without disjoint conflicts & 100.0 & 1.44 & 0.98 & 1.44 & 0.23 & 8.8 & 33.3 \\
+without greedy hitting sets & 100.0 & 1.40 & 0.97 & 1.40 & 0.23 & 12.1 & 40.0 \\
+without incremental oracle & 99.2 & 3.37 & 2.35 & 3.37 & 2.07 & 3.8 & 0.0 \\
+without warm start & 100.0 & 1.43 & 1.00 & 1.43 & 0.24 & 10.0 & 37.5 \\
+without optimisation oracle (CG-pure) & 8.3 & 0.90 & 0.69 & 1.94 & 0.24 & 100.0 & 100.0 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

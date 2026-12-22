@@ -1,0 +1,21 @@
+{
+ "scenario": "lis32-III5_32_k0_L0_s0",
+ "family": "C-lisbon32",
+ "base": "lis32-III5_32",
+ "n_nurses": 32,
+ "t0": 12,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "12-27",
+ "absent_nurses": "fatima mabilde amvrosina antonieta eduarda hhhh mmmmm nnnnn wwwwww rrrrrr ttttt",
+ "voided_worked": 19,
+ "P": 478,
+ "T": 0,
+ "WT": 860,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

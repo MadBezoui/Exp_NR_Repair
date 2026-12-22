@@ -1,0 +1,21 @@
+{
+ "scenario": "lis32-I4_32_k0_L0_s0",
+ "family": "C-lisbon32",
+ "base": "lis32-I4_32",
+ "n_nurses": 32,
+ "t0": 21,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "21-21",
+ "absent_nurses": "amvrosina",
+ "voided_worked": 1,
+ "P": 223,
+ "T": 0,
+ "WT": 376,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

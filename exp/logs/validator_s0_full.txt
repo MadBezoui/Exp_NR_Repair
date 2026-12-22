@@ -1,0 +1,480 @@
+== n030w4_h0
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 285
+Non working days constraints: 420
+Preferences: 110
+Max working weekend: 390
+Complete weekends: 60
+Optimal coverage constraints: 1590
+
+------------------------
+
+Total cost: 2855
+== n030w4_h1
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 240
+Non working days constraints: 420
+Preferences: 90
+Max working weekend: 360
+Complete weekends: 120
+Optimal coverage constraints: 1410
+
+------------------------
+
+Total cost: 2640
+== n035w4_h0
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 975
+Non working days constraints: 510
+Preferences: 130
+Max working weekend: 300
+Complete weekends: 60
+Optimal coverage constraints: 870
+
+------------------------
+
+Total cost: 2845
+== n035w4_h1
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 780
+Non working days constraints: 300
+Preferences: 110
+Max working weekend: 270
+Complete weekends: 30
+Optimal coverage constraints: 1080
+
+------------------------
+
+Total cost: 2570
+== n040w4_h0
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 945
+Non working days constraints: 780
+Preferences: 140
+Max working weekend: 390
+Complete weekends: 60
+Optimal coverage constraints: 870
+
+------------------------
+
+Total cost: 3185
+== n040w4_h1
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 1245
+Non working days constraints: 720
+Preferences: 160
+Max working weekend: 330
+Complete weekends: 120
+Optimal coverage constraints: 1410
+
+------------------------
+
+Total cost: 3985
+== n050w4_h0
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 480
+Non working days constraints: 450
+Preferences: 210
+Max working weekend: 420
+Complete weekends: 0
+Optimal coverage constraints: 900
+
+------------------------
+
+Total cost: 2460
+== n050w4_h1
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 1095
+Non working days constraints: 750
+Preferences: 120
+Max working weekend: 330
+Complete weekends: 150
+Optimal coverage constraints: 1410
+
+------------------------
+
+Total cost: 3855
+== n060w4_h0
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 2040
+Non working days constraints: 1530
+Preferences: 290
+Max working weekend: 480
+Complete weekends: 90
+Optimal coverage constraints: 2460
+
+------------------------
+
+Total cost: 6890
+== n060w4_h1
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 1890
+Non working days constraints: 2010
+Preferences: 390
+Max working weekend: 180
+Complete weekends: 90
+Optimal coverage constraints: 2610
+
+------------------------
+
+Total cost: 7170
+== n070w4_h0
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 1860
+Non working days constraints: 840
+Preferences: 160
+Max working weekend: 270
+Complete weekends: 60
+Optimal coverage constraints: 2100
+
+------------------------
+
+Total cost: 5290
+== n070w4_h1
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 1650
+Non working days constraints: 1290
+Preferences: 300
+Max working weekend: 330
+Complete weekends: 60
+Optimal coverage constraints: 2010
+
+------------------------
+
+Total cost: 5640
+== n080w4_h0
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 2775
+Non working days constraints: 1830
+Preferences: 310
+Max working weekend: 510
+Complete weekends: 60
+Optimal coverage constraints: 2970
+
+------------------------
+
+Total cost: 8455
+== n080w4_h1
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 1860
+Non working days constraints: 1800
+Preferences: 250
+Max working weekend: 480
+Complete weekends: 120
+Optimal coverage constraints: 3120
+
+------------------------
+
+Total cost: 7630
+== n100w4_h0
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 2535
+Non working days constraints: 1680
+Preferences: 210
+Max working weekend: 480
+Complete weekends: 120
+Optimal coverage constraints: 1290
+
+------------------------
+
+Total cost: 6315
+== n100w4_h1
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 3870
+Non working days constraints: 1320
+Preferences: 290
+Max working weekend: 450
+Complete weekends: 150
+Optimal coverage constraints: 1890
+
+------------------------
+
+Total cost: 7970
+== n110w4_h0
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 4275
+Non working days constraints: 2040
+Preferences: 450
+Max working weekend: 450
+Complete weekends: 120
+Optimal coverage constraints: 3180
+
+------------------------
+
+Total cost: 10515
+== n110w4_h1
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 3720
+Non working days constraints: 2760
+Preferences: 450
+Max working weekend: 330
+Complete weekends: 60
+Optimal coverage constraints: 3090
+
+------------------------
+
+Total cost: 10410
+== n120w4_h0
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 2760
+Non working days constraints: 2400
+Preferences: 490
+Max working weekend: 420
+Complete weekends: 210
+Optimal coverage constraints: 1920
+
+------------------------
+
+Total cost: 8200
+== n120w4_h1
+Hard constraint violations
+--------------------------
+
+Minimal coverage constraints: 0
+Required skill constraints: 0
+Illegal shift type succession constraints: 0
+Single assignment per day: 0
+
+
+Cost per constraint type
+------------------------
+
+Total assignment constraints: 0
+Consecutive constraints: 3120
+Non working days constraints: 1440
+Preferences: 450
+Max working weekend: 540
+Complete weekends: 210
+Optimal coverage constraints: 1770
+
+------------------------
+
+Total cost: 7530

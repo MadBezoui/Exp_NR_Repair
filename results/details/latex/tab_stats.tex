@@ -1,0 +1,33 @@
+\begin{table}[t]
+\centering
+\caption{Paired comparisons with CG that account for the clustering of scenarios by base instance. The upper block gives times, from the timing run, as the median over scenarios of the ratio (other method)/CG, so a value above one means that CG is faster. A pair is kept when both methods proved the optimum, or both answered the question within the limit. The lower block gives differences (other method $-$ CG) on the absence scenarios of Family A in the full campaign. $n$ is the number of pairs and, in brackets, of base instances. The intervals are 95\% percentile intervals from 5,000 bootstrap resamples, of scenarios and of base instances (all scenarios of a resampled base instance kept together). $p$ is the Wilcoxon signed-rank test on the scenarios and on the medians per base instance, Holm-corrected over the table, and $r$ the matched-pairs rank-biserial correlation, positive when CG is better.}
+\label{tab:stats}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lllccccccc@{}}
+\toprule
+Quantity & Compared with & Scope & $n$ (bases) & Median & CI, scenarios & CI, bases & $p$, scen. & $p$, bases & $r$ \\
+\midrule
+Proven optimum & CPD & Family A & 39 (19) & 0.78 & [0.71, 0.81] & [0.71, 0.81] & $<$0.001 & $<$0.001 & -0.99 \\
+Proven optimum & CPD & All families & 106 (86) & 0.78 & [0.74, 0.80] & [0.73, 0.80] & $<$0.001 & $<$0.001 & -0.97 \\
+Proven optimum & integer program (HiGHS) & Family A & 39 (19) & 0.39 & [0.34, 0.43] & [0.34, 0.43] & $<$0.001 & $<$0.001 & -1.00 \\
+Proven optimum & integer program (HiGHS) & All families & 106 (86) & 0.37 & [0.33, 0.41] & [0.33, 0.42] & $<$0.001 & $<$0.001 & -1.00 \\
+Proven optimum & CG-raw & Family A & 39 (19) & 0.94 & [0.90, 0.96] & [0.88, 0.98] & $<$0.001 & 0.003 & -0.65 \\
+Proven optimum & CG-raw & All families & 106 (86) & 0.94 & [0.91, 0.95] & [0.91, 0.96] & $<$0.001 & $<$0.001 & -0.60 \\
+Q1, why the roster must change & integer programming pipeline & Family A & 39 (19) & 60 & [44, 97] & [43, 97] & $<$0.001 & $<$0.001 & 1.00 \\
+Q1, why the roster must change & integer programming pipeline & All families & 109 (89) & 49 & [39, 56] & [38, 58] & $<$0.001 & $<$0.001 & 1.00 \\
+Q2, cheapest repair and next ones & integer programming pipeline & Family A & 39 (19) & 0.52 & [0.48, 0.58] & [0.48, 0.58] & $<$0.001 & $<$0.001 & -1.00 \\
+Q2, cheapest repair and next ones & integer programming pipeline & All families & 106 (86) & 0.53 & [0.48, 0.57] & [0.47, 0.57] & $<$0.001 & $<$0.001 & -0.97 \\
+Q3, forced changes & integer programming pipeline & Family A & 39 (19) & 0.48 & [0.41, 0.54] & [0.41, 0.54] & $<$0.001 & $<$0.001 & -1.00 \\
+Q3, forced changes & integer programming pipeline & All families & 106 (86) & 0.48 & [0.43, 0.51] & [0.43, 0.52] & $<$0.001 & $<$0.001 & -1.00 \\
+Q4, why not an alternative & integer programming pipeline & Family A & 39 (19) & 74 & [39, 93] & [37, 95] & $<$0.001 & $<$0.001 & 1.00 \\
+Q4, why not an alternative & integer programming pipeline & All families & 109 (89) & 42 & [35, 56] & [35, 56] & $<$0.001 & $<$0.001 & 1.00 \\
+Repair, first explanation, forced set & SEQ & Family A & 39 (19) & 1.11 & [1.07, 1.22] & [1.06, 1.23] & $<$0.001 & $<$0.001 & 0.87 \\
+Repair, first explanation, forced set & SEQ & All families & 106 (86) & 1.09 & [1.04, 1.14] & [1.04, 1.14] & $<$0.001 & $<$0.001 & 0.74 \\
+\midrule
+Weighted cost & LNS & Family A & 719 (20) & 1.0 & [0.0, 1.0] & [0.0, 1.0] & $<$0.001 & $<$0.001 & 1.00 \\
+Changed nurse-days & REOPT & Family A & 715 (20) & 481.0 & [453.0, 511.0] & [375.0, 623.0] & $<$0.001 & $<$0.001 & 1.00 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

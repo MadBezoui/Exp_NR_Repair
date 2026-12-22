@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Repair quality on Family C (68 absence scenarios). Opt.\ is the share of scenarios solved to proven optimality, Median cost the median weighted cost of the returned repairs under the model of Section~\ref{sec:model}, with its interquartile range, Tgt the share of the returned repairs that give up at least one staffing target (each such target costs $W$), Mean chg.\ the mean number of changed nurse-days, Median gap the median gap to the best known cost, $100\,(c-c^{\mathrm{best}})/\max(1,c^{\mathrm{best}})$, Median time the median time to the proven optimum for the exact methods (the time limit when no proof is found) and to the final repair for the heuristics, and Unres.\ the share of scenarios without a repair within the limit. The means and medians are computed on the scenarios where the method returned a repair, so gaps and times are put in bold only among the methods within five points of the lowest Unres.\ value. Every time, and every share or ratio computed from times, comes from the timing run on its 142 scenarios (Section~\ref{sec:exp-setup}).}
+\label{tab:rq1-c}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Method & Opt.\ (\%) & Median cost & Tgt (\%) & Mean chg. & Median gap (\%) & Median time (s) & Unres.\ (\%) \\
+\midrule
+CG & \textbf{100.0} & 15 [9, 24] & 0.0 & 8.8 & \textbf{0.00} & 0.19 & \textbf{0.0} \\
+CG-raw & \textbf{100.0} & 15 [9, 24] & 0.0 & 8.8 & \textbf{0.00} & 0.17 & \textbf{0.0} \\
+RC2 & 79.4 & 12 [7, 19] & 0.0 & 6.0 & 0.00 & 0.53 & 20.6 \\
+FM & 55.9 & 9 [5, 15] & 0.0 & 4.6 & 0.00 & 0.59 & 44.1 \\
+CPD & \textbf{100.0} & 15 [9, 24] & 0.0 & 8.8 & \textbf{0.00} & 0.15 & \textbf{0.0} \\
+\midrule
+VND & n/a & 15 [9, 24] & 0.0 & 8.8 & \textbf{0.00} & 0.17 & \textbf{0.0} \\
+LNS & n/a & 15 [9, 24] & 0.0 & 8.8 & \textbf{0.00} & \textbf{0.14} & \textbf{0.0} \\
+GRD & n/a & 14 [8, 23] & 0.0 & 7.7 & 0.00 & $<$0.01 & 14.7 \\
+REOPT & n/a & 414 [202, 624] & 0.0 & 264.8 & 2\,798.66 & 1.45 & \textbf{0.0} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

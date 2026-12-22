@@ -1,0 +1,28 @@
+{
+ "scenario": "n030w4_h0_cap-night3_s0",
+ "family": "A-cap-night",
+ "base": "n030w4_h0",
+ "n_nurses": 30,
+ "t0": 15,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "15-27",
+ "absent_nurses": "",
+ "voided_worked": 0,
+ "P": 390,
+ "T": 36,
+ "WT": 685,
+ "scarce_flag": false,
+ "disruption": "cap-night",
+ "severity": 3,
+ "absent_cells": [],
+ "extra": {
+  "kind": "cap-night",
+  "severity": 3,
+  "forbid_shift": [],
+  "req_add": [],
+  "cap_cons": null,
+  "cap_night": 3
+ }
+}

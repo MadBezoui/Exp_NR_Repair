@@ -1,0 +1,39 @@
+{
+ "scenario": "n120w4_h0_req-shift2_s0",
+ "family": "A-req-shift",
+ "base": "n120w4_h0",
+ "n_nurses": 120,
+ "t0": 16,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "24-26",
+ "absent_nurses": "",
+ "voided_worked": 0,
+ "P": 1438,
+ "T": 154,
+ "WT": 2595,
+ "scarce_flag": false,
+ "disruption": "req-shift",
+ "severity": 2,
+ "absent_cells": [],
+ "extra": {
+  "kind": "req-shift",
+  "severity": 2,
+  "forbid_shift": [
+   [
+    73,
+    26,
+    1
+   ],
+   [
+    10,
+    24,
+    3
+   ]
+  ],
+  "req_add": [],
+  "cap_cons": null,
+  "cap_night": null
+ }
+}

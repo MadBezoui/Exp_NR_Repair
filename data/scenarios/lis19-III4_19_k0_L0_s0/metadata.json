@@ -1,0 +1,21 @@
+{
+ "scenario": "lis19-III4_19_k0_L0_s0",
+ "family": "C-lisbon19",
+ "base": "lis19-III4_19",
+ "n_nurses": 19,
+ "t0": 8,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "8-11",
+ "absent_nurses": "jesus teresa otilia",
+ "voided_worked": 6,
+ "P": 374,
+ "T": 0,
+ "WT": 616,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

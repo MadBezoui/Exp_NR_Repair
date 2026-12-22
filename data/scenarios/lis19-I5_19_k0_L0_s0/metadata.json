@@ -1,0 +1,21 @@
+{
+ "scenario": "lis19-I5_19_k0_L0_s0",
+ "family": "C-lisbon19",
+ "base": "lis19-I5_19",
+ "n_nurses": 19,
+ "t0": 23,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "23-27",
+ "absent_nurses": "belmira teresa vitoria joaquina eduarda vina guadalupe",
+ "voided_worked": 11,
+ "P": 78,
+ "T": 0,
+ "WT": 133,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

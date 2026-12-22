@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Family D by length of the horizon, on its 249 absence scenarios that have a repair. Without a repair gives the share of these scenarios in which a method returns none within the limit. First conflict gives the time after which the search holds its first conflict, counted from the loaded encoding in the full campaign, with the median and the maximum for the raw conflict that the solver returns (CG-raw), the median after its shrinking (CG, t.l.\ when it is not over in more than half of the scenarios) and the share of the scenarios in which the shrinking is over within the limit. The 6 scenarios in which the published roster stays valid have no conflict and are left out of these four columns.}
+\label{tab:horizon}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lccccccccccc@{}}
+\toprule
+ & & & \multicolumn{5}{c}{Without a repair (\%)} & \multicolumn{4}{c}{First conflict} \\ \cmidrule(lr){4-8}\cmidrule(l){9-12}
+Weeks & Inst. & Scen. & CG & CG-raw & CPD & Int.\ prog. & LNS & raw & raw, max & shrunk & in time (\%) \\
+\midrule
+2 & 3 & 26 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & $<$0.01 & $<$0.01 & $<$0.01 & 100.0 \\
+4 & 10 & 109 & 12.8 & 0.9 & 0.0 & 1.8 & 0.0 & $<$0.01 & 0.17 & 2.04 & 88.1 \\
+6 to 12 & 6 & 66 & 3.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.02 & 0.29 & 0.91 & 97.0 \\
+26 & 2 & 24 & 70.8 & 25.0 & 0.0 & 12.5 & 0.0 & 0.66 & 2.05 & 140 & 36.8 \\
+52 & 2 & 24 & 95.8 & 83.3 & 79.2 & 62.5 & 50.0 & 1.79 & 2.57 & 606 & 0.0 \\
+\midrule
+All & 23 & 249 & 22.5 & 10.8 & 7.6 & 8.0 & 4.8 & $<$0.01 & 2.57 & 2.04 & 79.4 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

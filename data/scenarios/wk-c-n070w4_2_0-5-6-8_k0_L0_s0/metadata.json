@@ -1,0 +1,21 @@
+{
+ "scenario": "wk-c-n070w4_2_0-5-6-8_k0_L0_s0",
+ "family": "B-wickert-cont",
+ "base": "wk-c-n070w4_2_0-5-6-8",
+ "n_nurses": 70,
+ "t0": 5,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "5-27",
+ "absent_nurses": "NU_14 NU_19 NU_30 CT_55 CT_56 TR_62 TR_68",
+ "voided_worked": 25,
+ "P": 1585,
+ "T": 305,
+ "WT": 2853,
+ "scarce_flag": true,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

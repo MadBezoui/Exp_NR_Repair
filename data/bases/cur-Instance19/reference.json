@@ -1,0 +1,7 @@
+{
+ "base": "cur-Instance19",
+ "n_nurses": 40,
+ "n_days": 84,
+ "source": "http://www.schedulingbenchmarks.org/nrp/ (instances1_24.zip, instances1_24solutions.zip; best known solution per instance)",
+ "published_roster": "not redistributed; rebuilt by fetch_third_party.py"
+}

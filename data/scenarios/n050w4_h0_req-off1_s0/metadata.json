@@ -1,0 +1,33 @@
+{
+ "scenario": "n050w4_h0_req-off1_s0",
+ "family": "A-req-off",
+ "base": "n050w4_h0",
+ "n_nurses": 50,
+ "t0": 14,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "23-23",
+ "absent_nurses": "NU_18",
+ "voided_worked": 1,
+ "P": 699,
+ "T": 106,
+ "WT": 1210,
+ "scarce_flag": false,
+ "disruption": "req-off",
+ "severity": 1,
+ "absent_cells": [
+  [
+   18,
+   23
+  ]
+ ],
+ "extra": {
+  "kind": "req-off",
+  "severity": 1,
+  "forbid_shift": [],
+  "req_add": [],
+  "cap_cons": null,
+  "cap_night": null
+ }
+}

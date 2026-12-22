@@ -1,0 +1,21 @@
+{
+ "scenario": "wk-r-n110w8_0_7-8-7-5-9-7-8-1_k0_L0_s0",
+ "family": "B-wickert-rand",
+ "base": "wk-r-n110w8_0_7-8-7-5-9-7-8-1",
+ "n_nurses": 110,
+ "t0": 3,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "3-52",
+ "absent_nurses": "HN_1 HN_2 HN_3 HN_6 HN_12 HN_13 HN_18 HN_19 NU_20 NU_21 NU_22 NU_25 NU_27 NU_29 NU_34 NU_37 NU_39 CT_50 CT_52 CT_56 CT_59 CT_60 CT_62 CT_66 CT_67 CT_68 CT_73 TR_84 TR_85 TR_86 TR_90 TR_91 TR_95 TR_96 TR_97 TR_98 TR_99 TR_100 TR_101 TR_107",
+ "voided_worked": 48,
+ "P": 5782,
+ "T": 635,
+ "WT": 10531,
+ "scarce_flag": true,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

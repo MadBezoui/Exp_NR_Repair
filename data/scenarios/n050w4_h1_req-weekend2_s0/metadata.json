@@ -1,0 +1,45 @@
+{
+ "scenario": "n050w4_h1_req-weekend2_s0",
+ "family": "A-req-weekend",
+ "base": "n050w4_h1",
+ "n_nurses": 50,
+ "t0": 13,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "19-20",
+ "absent_nurses": "CT_31 CT_32",
+ "voided_worked": 4,
+ "P": 746,
+ "T": 98,
+ "WT": 1335,
+ "scarce_flag": false,
+ "disruption": "req-weekend",
+ "severity": 2,
+ "absent_cells": [
+  [
+   32,
+   19
+  ],
+  [
+   32,
+   20
+  ],
+  [
+   31,
+   19
+  ],
+  [
+   31,
+   20
+  ]
+ ],
+ "extra": {
+  "kind": "req-weekend",
+  "severity": 2,
+  "forbid_shift": [],
+  "req_add": [],
+  "cap_cons": null,
+  "cap_night": null
+ }
+}

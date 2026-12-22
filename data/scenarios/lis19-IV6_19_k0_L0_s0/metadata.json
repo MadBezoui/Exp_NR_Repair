@@ -1,0 +1,21 @@
+{
+ "scenario": "lis19-IV6_19_k0_L0_s0",
+ "family": "C-lisbon19",
+ "base": "lis19-IV6_19",
+ "n_nurses": 19,
+ "t0": 4,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "4-19",
+ "absent_nurses": "amvrosina jesus teresaap vina",
+ "voided_worked": 12,
+ "P": 438,
+ "T": 0,
+ "WT": 735,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

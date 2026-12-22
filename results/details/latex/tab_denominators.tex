@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Denominators of the result tables. For each table, the scenarios considered, those left out and why, the final number, and what the reported numbers are conditional on. Hard infeasible means that the rules alone, without any commitment or staffing target, cannot be satisfied.}
+\label{tab:denominators}
+\scriptsize
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}@{}}
+\toprule
+Table & Scenarios considered & Initial & Left out (reason) & Final & Conditional on \\
+\midrule
+Table~\ref{tab:families} & all scenarios of the four families & 1\,556 released & 12 of instance 24 of Family D (memory) & 1\,544 & n/a \\
+Table~\ref{tab:rq1} & absence scenarios, per family & A 720, B 120, C 68, D 276 & hard infeasible: A 1, D 27 & A 719, B 120, C 68, D 249 & Opt.\ and Unres.\ over all, the other columns over the repairs returned. FM and VND ran on the 240 scenarios of seed 0 of Family A, their shares are over those \\
+Table~\ref{tab:horizon} & absence scenarios of Family D & 276 & hard infeasible: 27 & 249 & times of the full campaign, on the clock of the search \\
+Table~\ref{tab:practice} & absence scenarios of Family A, seed 0, every approach run & 240 & none & 240, times on the 39 of the timing run & Q1 to Q4 medians over all, an unanswered question counted at the limit \\
+Tables~\ref{tab:practice-c}, \ref{tab:practice-b} and~\ref{tab:practice-d} & absence scenarios of Families C, B and D, every approach run & C 68, B 120, D 276 & D: 12 without a run of every approach, 27 hard infeasible & C 68, B 120, D 237, times on those of the timing run & as Table~\ref{tab:practice} \\
+Table~\ref{tab:rq2} & all scenarios, per family, CG proves the optimum & A 1\,080, B 120, C 68, D 276 & proved hard infeasible: A 18, D 21, not proved within 60 s: A 30, B 30, D 60, no result: D 2 & A 1\,032, B 90, C 68, D 193 & times on the timing-run scenarios among them, cores counted over all cores \\
+Table~\ref{tab:rq5} & absence scenarios of Family A & 720 & none & 720 & over all scenarios \\
+Table~\ref{tab:rq6} & scenarios where CG proves the optimum and the exact test ends & as Table~\ref{tab:rq2} & changes whose exact test reaches its limit & released commitments tested: A \RChangesTestedA{}, B \RChangesTestedB{}, C \RChangesTestedC{}, D \RChangesTestedD{} & percentages over released commitments, not over all assignments \\
+Table~\ref{tab:rq8} & other disruptions of Family A & 360 & none & 360 & Cost and Tgt over the repairs, times on the 30 of the timing run \\
+Table~\ref{tab:rq9} & absence scenarios of Family A where every variant ran & 240 & none & 240, times on the 39 of the timing run & ratios over the scenarios that both variants prove \\
+Timing run (Tables~\ref{tab:coverage} and~\ref{tab:stats}, Figures~\ref{fig:profiles}(a), \ref{fig:practice}, \ref{fig:scaling}, \ref{fig:anytime}) & stratified sample drawn with a fixed seed & 144 draws & 1 scenario drawn twice, 1 of instance 24 of Family D & 142 (A 69, of which 39 absences, B 30, C 20, D 23) & a missing answer counted at the limit \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

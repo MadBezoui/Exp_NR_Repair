@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Approaches without constraint programming and CG on Family C (Lisbon), on the 68 absence scenarios where every approach was run. Unres.\ is the share of scenarios without a repair that meets the rules, Opt.\ the share solved to proven optimality (for IP-W and IP-MP, on their own objective), Gap the median gap to the best known cost over the repairs returned, Repair the median time to the proven optimum for the exact approaches and to the final repair for the heuristics, and Q1 to Q4 the median times to answer the four questions of Section~\ref{sec:questions} (why the roster must change, the cheapest repair and the next ones, the forced changes, why not an alternative), t.l.\ when more than half of the scenarios reach the time limit. An integer program answers through the pipeline of Section~\ref{sec:exp-methods}, which re-solves the program once per question it asks. All is the share of scenarios in which the four questions are answered. Every time, and every share or ratio computed from times, comes from the timing run on its 142 scenarios (Section~\ref{sec:exp-setup}).}
+\label{tab:practice-c}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Approach & Unres.\ (\%) & Opt.\ (\%) & Gap (\%) & Repair (s) & Q1 (s) & Q2 (s) & Q3 (s) & Q4 (s) & All (\%) \\
+\midrule
+Greedy heuristic (GRD) & 14.7 & n/a & 0.00 & $<$0.01 & n/a & n/a & n/a & n/a & n/a \\
+VND without solver & 14.7 & n/a & 0.00 & 0.26 & n/a & n/a & n/a & n/a & n/a \\
+\midrule
+Integer program, HiGHS & \textbf{0.0} & \textbf{100.0} & 0.00 & 0.09 & 2.00 & \textbf{0.35} & \textbf{0.72} & 1.19 & 100.0 \\
+Integer program, SCIP & \textbf{0.0} & \textbf{100.0} & 0.00 & 0.07 & n/a & n/a & n/a & n/a & n/a \\
+IP-W, complete horizon (HiGHS) & \textbf{0.0} & \textbf{100.0} & 0.00 & 0.09 & n/a & n/a & n/a & n/a & n/a \\
+IP-MP (HiGHS) & \textbf{0.0} & \textbf{100.0} & 0.00 & 0.07 & n/a & n/a & n/a & n/a & n/a \\
+FAIR (HiGHS) & \textbf{0.0} & \textbf{100.0} & 0.00 & 0.32 & n/a & n/a & n/a & n/a & n/a \\
+\midrule
+CG (proposed) & \textbf{0.0} & \textbf{100.0} & 0.00 & 0.19 & \textbf{0.03} & 0.58 & 1.26 & \textbf{0.03} & 97.1 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

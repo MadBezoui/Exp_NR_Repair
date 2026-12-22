@@ -1,0 +1,1552 @@
+scenario,family,base,n_nurses,t0,k,L,seed,block,absent_nurses,voided_worked,P,T,WT,scarce_flag,disruption,severity
+cur-Instance10_k1_L1_s0,D-curtois,cur-Instance10,40,16,1,1,0,16-16,K,1,452,0,772,False,absence,
+cur-Instance10_k1_L3_s0,D-curtois,cur-Instance10,40,15,1,3,0,15-17,AN,2,487,0,819,False,absence,
+cur-Instance10_k1_L5_s0,D-curtois,cur-Instance10,40,7,1,5,0,7-11,Q,3,776,0,1289,False,absence,
+cur-Instance10_k1_L7_s0,D-curtois,cur-Instance10,40,12,1,7,0,12-18,G,5,593,0,1040,False,absence,
+cur-Instance10_k2_L1_s0,D-curtois,cur-Instance10,40,9,2,1,0,9-9,O P,2,709,0,1205,False,absence,
+cur-Instance10_k2_L3_s0,D-curtois,cur-Instance10,40,13,2,3,0,13-15,D AF,4,558,0,952,False,absence,
+cur-Instance10_k2_L5_s0,D-curtois,cur-Instance10,40,9,2,5,0,9-13,D P,4,703,0,1192,False,absence,
+cur-Instance10_k2_L7_s0,D-curtois,cur-Instance10,40,11,2,7,0,11-17,U AG,8,622,0,1075,False,absence,
+cur-Instance10_k3_L1_s0,D-curtois,cur-Instance10,40,8,3,1,0,8-8,Q Z AK,3,743,0,1247,False,absence,
+cur-Instance10_k3_L3_s0,D-curtois,cur-Instance10,40,20,3,3,0,20-22,H I AE,4,289,0,506,False,absence,
+cur-Instance10_k3_L5_s0,D-curtois,cur-Instance10,40,14,3,5,0,14-18,G I Y,8,512,0,847,False,absence,
+cur-Instance10_k3_L7_s0,D-curtois,cur-Instance10,40,10,3,7,0,10-16,A F Y,13,654,0,1120,False,absence,
+cur-Instance11_k1_L1_s0,D-curtois,cur-Instance11,50,16,1,1,0,16-16,M,1,561,0,979,False,absence,
+cur-Instance11_k1_L3_s0,D-curtois,cur-Instance11,50,15,1,3,0,15-17,AC,2,604,0,1038,False,absence,
+cur-Instance11_k1_L5_s0,D-curtois,cur-Instance11,50,10,1,5,0,10-14,AA,4,827,0,1428,False,absence,
+cur-Instance11_k1_L7_s0,D-curtois,cur-Instance11,50,20,1,7,0,20-26,AV,3,370,0,662,False,absence,
+cur-Instance11_k2_L1_s0,D-curtois,cur-Instance11,50,15,2,1,0,15-15,O AU,2,605,0,1040,False,absence,
+cur-Instance11_k2_L3_s0,D-curtois,cur-Instance11,50,8,2,3,0,8-10,Q R,4,914,0,1544,False,absence,
+cur-Instance11_k2_L5_s0,D-curtois,cur-Instance11,50,13,2,5,0,13-17,E AJ,7,685,0,1191,False,absence,
+cur-Instance11_k2_L7_s0,D-curtois,cur-Instance11,50,7,2,7,0,7-13,H AD,7,956,0,1598,False,absence,
+cur-Instance11_k3_L1_s0,D-curtois,cur-Instance11,50,20,3,1,0,20-20,H AA AL,3,374,0,669,False,absence,
+cur-Instance11_k3_L3_s0,D-curtois,cur-Instance11,50,20,3,3,0,20-22,B Q AC,8,368,0,662,False,absence,
+cur-Instance11_k3_L5_s0,D-curtois,cur-Instance11,50,9,3,5,0,9-13,AR AU AX,9,864,0,1475,False,absence,
+cur-Instance11_k3_L7_s0,D-curtois,cur-Instance11,50,15,3,7,0,15-21,G N AJ,9,588,0,1007,False,absence,
+cur-Instance12_k1_L1_s0,D-curtois,cur-Instance12,60,18,1,1,0,18-18,AB,1,557,0,1017,False,absence,
+cur-Instance12_k1_L3_s0,D-curtois,cur-Instance12,60,8,1,3,0,8-10,AF,3,1113,0,1906,False,absence,
+cur-Instance12_k1_L5_s0,D-curtois,cur-Instance12,60,19,1,5,0,19-23,W,3,497,0,930,False,absence,
+cur-Instance12_k1_L7_s0,D-curtois,cur-Instance12,60,12,1,7,0,12-18,AD,5,884,0,1581,False,absence,
+cur-Instance12_k2_L1_s0,D-curtois,cur-Instance12,60,8,2,1,0,8-8,AQ BB,2,1114,0,1907,False,absence,
+cur-Instance12_k2_L3_s0,D-curtois,cur-Instance12,60,7,2,3,0,7-9,L AD,5,1165,0,1963,False,absence,
+cur-Instance12_k2_L5_s0,D-curtois,cur-Instance12,60,17,2,5,0,17-21,X AC,9,603,0,1069,False,absence,
+cur-Instance12_k2_L7_s0,D-curtois,cur-Instance12,60,19,2,7,0,19-25,Z BG,7,487,0,912,False,absence,
+cur-Instance12_k3_L1_s0,D-curtois,cur-Instance12,60,12,3,1,0,12-12,W Z BG,3,888,0,1586,False,absence,
+cur-Instance12_k3_L3_s0,D-curtois,cur-Instance12,60,16,3,3,0,16-18,H AP BA,9,658,0,1155,False,absence,
+cur-Instance12_k3_L5_s0,D-curtois,cur-Instance12,60,7,3,5,0,7-11,J AS BH,8,1157,0,1950,False,absence,
+cur-Instance12_k3_L7_s0,D-curtois,cur-Instance12,60,15,3,7,0,15-21,H AA BG,12,705,0,1221,False,absence,
+cur-Instance13_k1_L1_s0,D-curtois,cur-Instance13,120,11,1,1,0,11-11,CP,1,1892,0,3451,False,absence,
+cur-Instance13_k1_L3_s0,D-curtois,cur-Instance13,120,14,1,3,0,14-16,AF,3,1551,0,2731,False,absence,
+cur-Instance13_k1_L5_s0,D-curtois,cur-Instance13,120,9,1,5,0,9-13,H,2,2111,0,3755,False,absence,
+cur-Instance13_k1_L7_s0,D-curtois,cur-Instance13,120,14,1,7,0,14-20,CE,1,1548,0,2722,False,absence,
+cur-Instance13_k2_L1_s0,D-curtois,cur-Instance13,120,11,2,1,0,11-11,CP CX,2,1891,0,3450,False,absence,
+cur-Instance13_k2_L3_s0,D-curtois,cur-Instance13,120,13,2,3,0,13-15,G AV,4,1660,0,2998,False,absence,
+cur-Instance13_k2_L5_s0,D-curtois,cur-Instance13,120,10,2,5,0,10-14,CK CP,6,1994,0,3590,False,absence,
+cur-Instance13_k2_L7_s0,D-curtois,cur-Instance13,120,20,2,7,0,20-26,CK DE,7,875,0,1634,False,absence,
+cur-Instance13_k3_L1_s0,D-curtois,cur-Instance13,120,9,3,1,0,9-9,K AA BS,3,2113,0,3762,False,absence,
+cur-Instance13_k3_L3_s0,D-curtois,cur-Instance13,120,12,3,3,0,12-14,P CD DJ,5,1772,0,3274,False,absence,
+cur-Instance13_k3_L5_s0,D-curtois,cur-Instance13,120,12,3,5,0,12-16,S AL BL,10,1767,0,3270,False,absence,
+cur-Instance13_k3_L7_s0,D-curtois,cur-Instance13,120,12,3,7,0,12-18,T BW CA,8,1762,0,3258,False,absence,
+cur-Instance14_k1_L1_s0,D-curtois,cur-Instance14,32,16,1,1,0,16-16,U,1,744,0,1294,False,absence,
+cur-Instance14_k1_L3_s0,D-curtois,cur-Instance14,32,18,1,3,0,18-20,R,1,686,0,1214,False,absence,
+cur-Instance14_k1_L5_s0,D-curtois,cur-Instance14,32,9,1,5,0,9-13,AE,5,945,0,1629,False,absence,
+cur-Instance14_k1_L7_s0,D-curtois,cur-Instance14,32,9,1,7,0,9-15,I,5,943,0,1625,False,absence,
+cur-Instance14_k2_L1_s0,D-curtois,cur-Instance14,32,11,2,1,0,11-11,Q AA,2,890,0,1556,False,absence,
+cur-Instance14_k2_L3_s0,D-curtois,cur-Instance14,32,7,2,3,0,7-9,A P,2,1001,0,1708,False,absence,
+cur-Instance14_k2_L5_s0,D-curtois,cur-Instance14,32,16,2,5,0,16-20,M AB,9,735,0,1280,False,absence,
+cur-Instance14_k2_L7_s0,D-curtois,cur-Instance14,32,11,2,7,0,11-17,K T,7,878,0,1533,False,absence,
+cur-Instance14_k3_L1_s0,D-curtois,cur-Instance14,32,14,3,1,0,14-14,F N AA,3,801,0,1370,False,absence,
+cur-Instance14_k3_L3_s0,D-curtois,cur-Instance14,32,17,3,3,0,17-19,O X Z,4,708,0,1243,False,absence,
+cur-Instance14_k3_L5_s0,D-curtois,cur-Instance14,32,19,3,5,0,19-23,B L U,8,647,0,1156,False,absence,
+cur-Instance14_k3_L7_s0,D-curtois,cur-Instance14,32,17,3,7,0,17-23,L N W,13,695,0,1223,False,absence,
+cur-Instance15_k1_L1_s0,D-curtois,cur-Instance15,45,19,1,1,0,19-19,T,1,941,0,1804,False,absence,
+cur-Instance15_k1_L3_s0,D-curtois,cur-Instance15,45,13,1,3,0,13-15,K,1,1190,0,2176,False,absence,
+cur-Instance15_k1_L5_s0,D-curtois,cur-Instance15,45,17,1,5,0,17-21,AI,3,1026,0,1916,False,absence,
+cur-Instance15_k1_L7_s0,D-curtois,cur-Instance15,45,13,1,7,0,13-19,D,3,1184,0,2165,False,absence,
+cur-Instance15_k2_L1_s0,D-curtois,cur-Instance15,45,10,2,1,0,10-10,L AB,2,1308,0,2379,False,absence,
+cur-Instance15_k2_L3_s0,D-curtois,cur-Instance15,45,12,2,3,0,12-14,P AA,5,1225,0,2263,False,absence,
+cur-Instance15_k2_L5_s0,D-curtois,cur-Instance15,45,17,2,5,0,17-21,AL AR,4,1024,0,1913,False,absence,
+cur-Instance15_k2_L7_s0,D-curtois,cur-Instance15,45,15,2,7,0,15-21,AE AG,8,1096,0,2003,False,absence,
+cur-Instance15_k3_L1_s0,D-curtois,cur-Instance15,45,19,3,1,0,19-19,P AK AP,3,939,0,1800,False,absence,
+cur-Instance15_k3_L3_s0,D-curtois,cur-Instance15,45,15,3,3,0,15-17,AB AO AQ,6,1101,0,2015,False,absence,
+cur-Instance15_k3_L5_s0,D-curtois,cur-Instance15,45,12,3,5,0,12-16,C M X,9,1219,0,2255,False,absence,
+cur-Instance15_k3_L7_s0,D-curtois,cur-Instance15,45,20,3,7,0,20-26,L O AI,13,884,0,1680,False,absence,
+cur-Instance16_k1_L1_s0,D-curtois,cur-Instance16,20,16,1,1,0,16-16,O,1,698,0,1119,False,absence,
+cur-Instance16_k1_L3_s0,D-curtois,cur-Instance16,20,15,1,3,0,15-17,I,1,714,0,1139,False,absence,
+cur-Instance16_k1_L5_s0,D-curtois,cur-Instance16,20,20,1,5,0,20-24,B,3,633,0,1019,False,absence,
+cur-Instance16_k1_L7_s0,D-curtois,cur-Instance16,20,14,1,7,0,14-20,T,3,732,0,1161,False,absence,
+cur-Instance16_k2_L1_s0,D-curtois,cur-Instance16,20,19,2,1,0,19-19,C O,2,652,0,1061,False,absence,
+cur-Instance16_k2_L3_s0,D-curtois,cur-Instance16,20,17,2,3,0,17-19,K O,4,677,0,1090,False,absence,
+cur-Instance16_k2_L5_s0,D-curtois,cur-Instance16,20,14,2,5,0,14-18,L S,4,732,0,1163,False,absence,
+cur-Instance16_k2_L7_s0,D-curtois,cur-Instance16,20,9,2,7,0,9-15,H N,8,816,0,1304,False,absence,
+cur-Instance16_k3_L1_s0,D-curtois,cur-Instance16,20,14,3,1,0,14-14,C F P,3,733,0,1164,False,absence,
+cur-Instance16_k3_L3_s0,D-curtois,cur-Instance16,20,16,3,3,0,16-18,H M Q,6,693,0,1114,False,absence,
+cur-Instance16_k3_L5_s0,D-curtois,cur-Instance16,20,10,3,5,0,10-14,D G O,11,796,0,1279,False,absence,
+cur-Instance16_k3_L7_s0,D-curtois,cur-Instance16,20,11,3,7,0,11-17,D F J,13,774,0,1249,False,absence,
+cur-Instance17_k1_L1_s0,D-curtois,cur-Instance17,32,9,1,1,0,9-9,O,1,1381,0,2249,False,absence,
+cur-Instance17_k1_L3_s0,D-curtois,cur-Instance17,32,15,1,3,0,15-17,C,3,1202,0,1949,False,absence,
+cur-Instance17_k1_L5_s0,D-curtois,cur-Instance17,32,9,1,5,0,9-13,U,3,1377,0,2241,False,absence,
+cur-Instance17_k1_L7_s0,D-curtois,cur-Instance17,32,18,1,7,0,18-24,Z,5,1107,0,1820,False,absence,
+cur-Instance17_k2_L1_s0,D-curtois,cur-Instance17,32,13,2,1,0,13-13,K AC,2,1263,0,2056,False,absence,
+cur-Instance17_k2_L3_s0,D-curtois,cur-Instance17,32,7,2,3,0,7-9,B AC,2,1430,0,2306,False,absence,
+cur-Instance17_k2_L5_s0,D-curtois,cur-Instance17,32,14,2,5,0,14-18,K AF,6,1226,0,1978,False,absence,
+cur-Instance17_k2_L7_s0,D-curtois,cur-Instance17,32,10,2,7,0,10-16,D AE,8,1339,0,2186,False,absence,
+cur-Instance17_k3_L1_s0,D-curtois,cur-Instance17,32,10,3,1,0,10-10,H O AD,3,1350,0,2207,False,absence,
+cur-Instance17_k3_L3_s0,D-curtois,cur-Instance17,32,15,3,3,0,15-17,B E W,6,1196,0,1940,False,absence,
+cur-Instance17_k3_L5_s0,D-curtois,cur-Instance17,32,7,3,5,0,7-11,T U AC,6,1426,0,2302,False,absence,
+cur-Instance17_k3_L7_s0,D-curtois,cur-Instance17,32,8,3,7,0,8-14,C J AD,12,1392,0,2258,False,absence,
+cur-Instance18_k1_L1_s0,D-curtois,cur-Instance18,22,11,1,1,0,11-11,N,1,1443,0,2354,False,absence,
+cur-Instance18_k1_L3_s0,D-curtois,cur-Instance18,22,12,1,3,0,12-14,B,2,1421,0,2326,False,absence,
+cur-Instance18_k1_L5_s0,D-curtois,cur-Instance18,22,19,1,5,0,19-23,Q,3,1282,0,2098,False,absence,
+cur-Instance18_k1_L7_s0,D-curtois,cur-Instance18,22,10,1,7,0,10-16,T,5,1457,0,2368,False,absence,
+cur-Instance18_k2_L1_s0,D-curtois,cur-Instance18,22,11,2,1,0,11-11,M P,2,1442,0,2353,False,absence,
+cur-Instance18_k2_L3_s0,D-curtois,cur-Instance18,22,20,2,3,0,20-22,C F,5,1261,0,2051,False,absence,
+cur-Instance18_k2_L5_s0,D-curtois,cur-Instance18,22,8,2,5,0,8-12,I P,8,1494,0,2418,False,absence,
+cur-Instance18_k2_L7_s0,D-curtois,cur-Instance18,22,19,2,7,0,19-25,B K,9,1274,0,2086,False,absence,
+cur-Instance18_k3_L1_s0,D-curtois,cur-Instance18,22,18,3,1,0,18-18,A J N,3,1303,0,2128,False,absence,
+cur-Instance18_k3_L3_s0,D-curtois,cur-Instance18,22,16,3,3,0,16-18,E L R,7,1335,0,2170,False,absence,
+cur-Instance18_k3_L5_s0,D-curtois,cur-Instance18,22,16,3,5,0,16-20,O T U,7,1329,0,2152,False,absence,
+cur-Instance18_k3_L7_s0,D-curtois,cur-Instance18,22,16,3,7,0,16-22,B G V,13,1327,0,2154,False,absence,
+cur-Instance19_k1_L1_s0,D-curtois,cur-Instance19,40,20,1,1,0,20-20,D,1,2308,0,3896,False,absence,
+cur-Instance19_k1_L3_s0,D-curtois,cur-Instance19,40,15,1,3,0,15-17,F,1,2490,0,4188,False,absence,
+cur-Instance19_k1_L5_s0,D-curtois,cur-Instance19,40,12,1,5,0,12-16,AD,3,2598,0,4403,False,absence,
+cur-Instance19_k1_L7_s0,D-curtois,cur-Instance19,40,12,1,7,0,12-18,P,5,2596,0,4401,False,absence,
+cur-Instance19_k2_L1_s0,D-curtois,cur-Instance19,40,17,2,1,0,17-17,B AC,2,2416,0,4087,False,absence,
+cur-Instance19_k2_L3_s0,D-curtois,cur-Instance19,40,15,2,3,0,15-17,L S,4,2487,0,4185,False,absence,
+cur-Instance19_k2_L5_s0,D-curtois,cur-Instance19,40,20,2,5,0,20-24,K Q,5,2302,0,3887,False,absence,
+cur-Instance19_k2_L7_s0,D-curtois,cur-Instance19,40,19,2,7,0,19-25,B F,10,2331,0,3963,False,absence,
+cur-Instance19_k3_L1_s0,D-curtois,cur-Instance19,40,7,3,1,0,7-7,I J V,3,2781,0,4652,False,absence,
+cur-Instance19_k3_L3_s0,D-curtois,cur-Instance19,40,13,3,3,0,13-15,V AA AI,6,2559,0,4315,False,absence,
+cur-Instance19_k3_L5_s0,D-curtois,cur-Instance19,40,19,3,5,0,19-23,A AD AM,9,2333,0,3964,False,absence,
+cur-Instance19_k3_L7_s0,D-curtois,cur-Instance19,40,20,3,7,0,20-26,O P AN,12,2292,0,3871,False,absence,
+cur-Instance1_k1_L1_s0,D-curtois,cur-Instance1,8,7,1,1,0,7-7,A,1,52,0,88,False,absence,
+cur-Instance1_k1_L3_s0,D-curtois,cur-Instance1,8,6,1,3,0,6-8,D,3,58,0,107,False,absence,
+cur-Instance1_k1_L5_s0,D-curtois,cur-Instance1,8,6,1,5,0,6-10,A,2,56,0,102,False,absence,
+cur-Instance1_k1_L7_s0,D-curtois,cur-Instance1,8,5,1,7,0,5-11,E,3,61,0,116,False,absence,
+cur-Instance1_k2_L1_s0,D-curtois,cur-Instance1,8,5,2,1,0,5-5,C D,2,65,0,123,False,absence,
+cur-Instance1_k2_L3_s0,D-curtois,cur-Instance1,8,10,2,3,0,10-12,F H,4,26,0,54,False,absence,
+cur-Instance1_k2_L5_s0,D-curtois,cur-Instance1,8,6,2,5,0,6-10,C G,6,52,0,97,False,absence,
+cur-Instance1_k2_L7_s0,D-curtois,cur-Instance1,8,6,2,7,0,6-12,B F,7,47,0,86,False,absence,
+cur-Instance1_k3_L1_s0,D-curtois,cur-Instance1,8,12,3,1,0,12-12,A E H,3,13,0,33,False,absence,
+cur-Instance1_k3_L3_s0,D-curtois,cur-Instance1,8,4,3,3,0,4-6,C E G,4,66,0,118,False,absence,
+cur-Instance1_k3_L5_s0,D-curtois,cur-Instance1,8,3,3,5,0,3-7,A B D,9,69,0,125,False,absence,
+cur-Instance1_k3_L7_s0,D-curtois,cur-Instance1,8,3,3,7,0,3-9,F G H,11,64,0,117,False,absence,
+cur-Instance20_k1_L1_s0,D-curtois,cur-Instance20,50,16,1,1,0,16-16,Q,1,7448,0,12382,False,absence,
+cur-Instance20_k1_L3_s0,D-curtois,cur-Instance20,50,7,1,3,0,7-9,K,3,7861,0,13041,False,absence,
+cur-Instance20_k1_L5_s0,D-curtois,cur-Instance20,50,16,1,5,0,16-20,D,4,7445,0,12377,False,absence,
+cur-Instance20_k1_L7_s0,D-curtois,cur-Instance20,50,18,1,7,0,18-24,D,5,7358,0,12265,False,absence,
+cur-Instance20_k2_L1_s0,D-curtois,cur-Instance20,50,17,2,1,0,17-17,H AL,2,7406,0,12328,False,absence,
+cur-Instance20_k2_L3_s0,D-curtois,cur-Instance20,50,12,2,3,0,12-14,Q AM,2,7627,0,12726,False,absence,
+cur-Instance20_k2_L5_s0,D-curtois,cur-Instance20,50,11,2,5,0,11-15,G AO,6,7668,0,12782,False,absence,
+cur-Instance20_k2_L7_s0,D-curtois,cur-Instance20,50,7,2,7,0,7-13,AL AN,10,7850,0,13022,False,absence,
+cur-Instance20_k3_L1_s0,D-curtois,cur-Instance20,50,9,3,1,0,9-9,N AD AH,3,7769,0,12917,False,absence,
+cur-Instance20_k3_L3_s0,D-curtois,cur-Instance20,50,19,3,3,0,19-21,C AC AH,5,7314,0,12206,False,absence,
+cur-Instance20_k3_L5_s0,D-curtois,cur-Instance20,50,16,3,5,0,16-20,D K U,12,7435,0,12361,False,absence,
+cur-Instance20_k3_L7_s0,D-curtois,cur-Instance20,50,17,3,7,0,17-23,V AI AJ,14,7387,0,12296,False,absence,
+cur-Instance21_k1_L1_s0,D-curtois,cur-Instance21,100,9,1,1,0,9-9,BU,1,15554,0,26604,False,absence,
+cur-Instance21_k1_L3_s0,D-curtois,cur-Instance21,100,16,1,3,0,16-18,BL,3,14937,0,25562,False,absence,
+cur-Instance21_k1_L5_s0,D-curtois,cur-Instance21,100,9,1,5,0,9-13,O,3,15550,0,26596,False,absence,
+cur-Instance21_k1_L7_s0,D-curtois,cur-Instance21,100,10,1,7,0,10-16,AT,5,15456,0,26468,False,absence,
+cur-Instance21_k2_L1_s0,D-curtois,cur-Instance21,100,10,2,1,0,10-10,H BE,2,15461,0,26477,False,absence,
+cur-Instance21_k2_L3_s0,D-curtois,cur-Instance21,100,7,2,3,0,7-9,X AM,5,15735,0,26848,False,absence,
+cur-Instance21_k2_L5_s0,D-curtois,cur-Instance21,100,12,2,5,0,12-16,P CN,4,15278,0,26216,False,absence,
+cur-Instance21_k2_L7_s0,D-curtois,cur-Instance21,100,20,2,7,0,20-26,BX CD,6,14571,0,24951,False,absence,
+cur-Instance21_k3_L1_s0,D-curtois,cur-Instance21,100,18,3,1,0,18-18,J V AB,3,14758,0,25310,False,absence,
+cur-Instance21_k3_L3_s0,D-curtois,cur-Instance21,100,14,3,3,0,14-16,C F AX,6,15106,0,25790,False,absence,
+cur-Instance21_k3_L5_s0,D-curtois,cur-Instance21,100,17,3,5,0,17-21,D BN CD,6,14836,0,25411,False,absence,
+cur-Instance21_k3_L7_s0,D-curtois,cur-Instance21,100,12,3,7,0,12-18,BU BV CQ,10,15267,0,26198,False,absence,
+cur-Instance22_k1_L1_s0,D-curtois,cur-Instance22,50,9,1,1,0,9-9,M,1,15981,0,26207,False,absence,
+cur-Instance22_k1_L3_s0,D-curtois,cur-Instance22,50,9,1,3,0,9-11,Y,3,15979,0,26205,False,absence,
+cur-Instance22_k1_L5_s0,D-curtois,cur-Instance22,50,13,1,5,0,13-17,U,3,15812,0,25943,False,absence,
+cur-Instance22_k1_L7_s0,D-curtois,cur-Instance22,50,11,1,7,0,11-17,X,5,15892,0,26094,False,absence,
+cur-Instance22_k2_L1_s0,D-curtois,cur-Instance22,50,13,2,1,0,13-13,V AN,2,15815,0,25947,False,absence,
+cur-Instance22_k2_L3_s0,D-curtois,cur-Instance22,50,11,2,3,0,11-13,Q AC,3,15893,0,26092,False,absence,
+cur-Instance22_k2_L5_s0,D-curtois,cur-Instance22,50,14,2,5,0,14-18,D F,7,15766,0,25840,False,absence,
+cur-Instance22_k2_L7_s0,D-curtois,cur-Instance22,50,20,2,7,0,20-26,L V,10,15510,0,25462,False,absence,
+cur-Instance22_k3_L1_s0,D-curtois,cur-Instance22,50,12,3,1,0,12-12,P AG AP,3,15856,0,26044,False,absence,
+cur-Instance22_k3_L3_s0,D-curtois,cur-Instance22,50,19,3,3,0,19-21,H AG AW,5,15558,0,25567,False,absence,
+cur-Instance22_k3_L5_s0,D-curtois,cur-Instance22,50,7,3,5,0,7-11,N S AM,10,16052,0,26295,False,absence,
+cur-Instance22_k3_L7_s0,D-curtois,cur-Instance22,50,13,3,7,0,13-19,S T AV,14,15796,0,25917,False,absence,
+cur-Instance23_k1_L1_s0,D-curtois,cur-Instance23,100,20,1,1,0,20-20,BQ,1,30925,0,54220,False,absence,
+cur-Instance23_k1_L3_s0,D-curtois,cur-Instance23,100,16,1,3,0,16-18,AG,1,31286,0,54825,False,absence,
+cur-Instance23_k1_L5_s0,D-curtois,cur-Instance23,100,18,1,5,0,18-22,CA,3,31101,0,54562,False,absence,
+cur-Instance23_k1_L7_s0,D-curtois,cur-Instance23,100,14,1,7,0,14-20,U,4,31466,0,55089,False,absence,
+cur-Instance23_k2_L1_s0,D-curtois,cur-Instance23,100,11,2,1,0,11-11,K S,2,31752,0,55708,False,absence,
+cur-Instance23_k2_L3_s0,D-curtois,cur-Instance23,100,17,2,3,0,17-19,V BM,5,31192,0,54695,False,absence,
+cur-Instance23_k2_L5_s0,D-curtois,cur-Instance23,100,10,2,5,0,10-14,C AN,6,31839,0,55825,False,absence,
+cur-Instance23_k2_L7_s0,D-curtois,cur-Instance23,100,16,2,7,0,16-22,W AO,10,31278,0,54814,False,absence,
+cur-Instance23_k3_L1_s0,D-curtois,cur-Instance23,100,18,3,1,0,18-18,J R AS,3,31103,0,54568,False,absence,
+cur-Instance23_k3_L3_s0,D-curtois,cur-Instance23,100,16,3,3,0,16-18,AS BB CI,4,31280,0,54816,False,absence,
+cur-Instance23_k3_L5_s0,D-curtois,cur-Instance23,100,10,3,5,0,10-14,AG AZ CV,11,31834,0,55818,False,absence,
+cur-Instance23_k3_L7_s0,D-curtois,cur-Instance23,100,18,3,7,0,18-24,S AS BF,13,31085,0,54536,False,absence,
+cur-Instance24_k1_L1_s0,D-curtois,cur-Instance24,150,17,1,1,0,17-17,G,1,46949,0,83803,False,absence,
+cur-Instance24_k1_L3_s0,D-curtois,cur-Instance24,150,19,1,3,0,19-21,O,1,46686,0,83409,False,absence,
+cur-Instance24_k1_L5_s0,D-curtois,cur-Instance24,150,17,1,5,0,17-21,BK,3,46945,0,83795,False,absence,
+cur-Instance24_k1_L7_s0,D-curtois,cur-Instance24,150,8,1,7,0,8-14,CA,4,48085,0,85813,False,absence,
+cur-Instance24_k2_L1_s0,D-curtois,cur-Instance24,150,20,2,1,0,20-20,AW CE,2,46555,0,83069,False,absence,
+cur-Instance24_k2_L3_s0,D-curtois,cur-Instance24,150,8,2,3,0,8-10,CS EM,3,48086,0,85816,False,absence,
+cur-Instance24_k2_L5_s0,D-curtois,cur-Instance24,150,11,2,5,0,11-15,BJ DL,8,47695,0,85221,False,absence,
+cur-Instance2_k1_L1_s0,D-curtois,cur-Instance2,14,3,1,1,0,3-3,F,1,144,0,266,False,absence,
+cur-Instance2_k1_L3_s0,D-curtois,cur-Instance2,14,6,1,3,0,6-8,B,2,103,0,193,False,absence,
+cur-Instance2_k1_L5_s0,D-curtois,cur-Instance2,14,4,1,5,0,4-8,D,2,128,0,242,False,absence,
+cur-Instance2_k1_L7_s0,D-curtois,cur-Instance2,14,5,1,7,0,5-11,G,2,113,0,219,False,absence,
+cur-Instance2_k2_L1_s0,D-curtois,cur-Instance2,14,3,2,1,0,3-3,C D,2,143,0,265,False,absence,
+cur-Instance2_k2_L3_s0,D-curtois,cur-Instance2,14,10,2,3,0,10-12,J K,4,48,0,98,False,absence,
+cur-Instance2_k2_L5_s0,D-curtois,cur-Instance2,14,6,2,5,0,6-10,A G,5,97,0,183,False,absence,
+cur-Instance2_k2_L7_s0,D-curtois,cur-Instance2,14,6,2,7,0,6-12,I N,6,93,0,175,False,absence,
+cur-Instance2_k3_L1_s0,D-curtois,cur-Instance2,14,3,3,1,0,3-3,C D E,3,142,0,264,False,absence,
+cur-Instance2_k3_L3_s0,D-curtois,cur-Instance2,14,5,3,3,0,5-7,C F M,6,110,0,213,False,absence,
+cur-Instance2_k3_L5_s0,D-curtois,cur-Instance2,14,4,3,5,0,4-8,E I K,8,119,0,227,False,absence,
+cur-Instance2_k3_L7_s0,D-curtois,cur-Instance2,14,5,3,7,0,5-11,H J L,10,99,0,195,False,absence,
+cur-Instance3_k1_L1_s0,D-curtois,cur-Instance3,20,5,1,1,0,5-5,H,1,172,0,328,False,absence,
+cur-Instance3_k1_L3_s0,D-curtois,cur-Instance3,20,7,1,3,0,7-9,G,1,133,0,236,False,absence,
+cur-Instance3_k1_L5_s0,D-curtois,cur-Instance3,20,7,1,5,0,7-11,L,4,131,0,235,False,absence,
+cur-Instance3_k1_L7_s0,D-curtois,cur-Instance3,20,6,1,7,0,6-12,R,2,146,0,267,False,absence,
+cur-Instance3_k2_L1_s0,D-curtois,cur-Instance3,20,10,2,1,0,10-10,B C,2,76,0,158,False,absence,
+cur-Instance3_k2_L3_s0,D-curtois,cur-Instance3,20,9,2,3,0,9-11,G I,3,92,0,178,False,absence,
+cur-Instance3_k2_L5_s0,D-curtois,cur-Instance3,20,3,2,5,0,3-7,B P,5,199,0,362,False,absence,
+cur-Instance3_k2_L7_s0,D-curtois,cur-Instance3,20,5,2,7,0,5-11,J R,4,159,0,302,False,absence,
+cur-Instance3_k3_L1_s0,D-curtois,cur-Instance3,20,5,3,1,0,5-5,E H N,3,170,0,324,False,absence,
+cur-Instance3_k3_L3_s0,D-curtois,cur-Instance3,20,8,3,3,0,8-10,H M R,6,107,0,202,False,absence,
+cur-Instance3_k3_L5_s0,D-curtois,cur-Instance3,20,5,3,5,0,5-9,C D J,9,158,0,303,False,absence,
+cur-Instance3_k3_L7_s0,D-curtois,cur-Instance3,20,6,3,7,0,6-12,K M Q,13,133,0,249,False,absence,
+cur-Instance4_k1_L1_s0,D-curtois,cur-Instance4,10,9,1,1,0,9-9,F,1,173,0,289,False,absence,
+cur-Instance4_k1_L3_s0,D-curtois,cur-Instance4,10,13,1,3,0,13-15,F,2,135,0,226,False,absence,
+cur-Instance4_k1_L5_s0,D-curtois,cur-Instance4,10,19,1,5,0,19-23,F,3,77,0,139,False,absence,
+cur-Instance4_k1_L7_s0,D-curtois,cur-Instance4,10,18,1,7,0,18-24,C,5,85,0,152,False,absence,
+cur-Instance4_k2_L1_s0,D-curtois,cur-Instance4,10,20,2,1,0,20-20,A D,2,71,0,122,False,absence,
+cur-Instance4_k2_L3_s0,D-curtois,cur-Instance4,10,13,2,3,0,13-15,G I,3,132,0,220,False,absence,
+cur-Instance4_k2_L5_s0,D-curtois,cur-Instance4,10,17,2,5,0,17-21,E H,3,91,0,155,False,absence,
+cur-Instance4_k2_L7_s0,D-curtois,cur-Instance4,10,15,2,7,0,15-21,C D,9,106,0,174,False,absence,
+cur-Instance4_k3_L1_s0,D-curtois,cur-Instance4,10,20,3,1,0,20-20,A B D,3,70,0,120,False,absence,
+cur-Instance4_k3_L3_s0,D-curtois,cur-Instance4,10,8,3,3,0,8-10,A H I,3,175,0,288,False,absence,
+cur-Instance4_k3_L5_s0,D-curtois,cur-Instance4,10,17,3,5,0,17-21,G H J,7,87,0,149,False,absence,
+cur-Instance4_k3_L7_s0,D-curtois,cur-Instance4,10,18,3,7,0,18-24,H I J,13,75,0,138,False,absence,
+cur-Instance5_k1_L1_s0,D-curtois,cur-Instance5,16,7,1,1,0,7-7,L,1,311,0,506,False,absence,
+cur-Instance5_k1_L3_s0,D-curtois,cur-Instance5,16,15,1,3,0,15-17,C,3,189,0,311,False,absence,
+cur-Instance5_k1_L5_s0,D-curtois,cur-Instance5,16,15,1,5,0,15-19,P,2,189,0,309,False,absence,
+cur-Instance5_k1_L7_s0,D-curtois,cur-Instance5,16,12,1,7,0,12-18,K,4,231,0,398,False,absence,
+cur-Instance5_k2_L1_s0,D-curtois,cur-Instance5,16,14,2,1,0,14-14,G P,2,206,0,334,False,absence,
+cur-Instance5_k2_L3_s0,D-curtois,cur-Instance5,16,16,2,3,0,16-18,C M,5,171,0,289,False,absence,
+cur-Instance5_k2_L5_s0,D-curtois,cur-Instance5,16,18,2,5,0,18-22,J L,6,140,0,246,False,absence,
+cur-Instance5_k2_L7_s0,D-curtois,cur-Instance5,16,15,2,7,0,15-21,F G,9,179,0,294,False,absence,
+cur-Instance5_k3_L1_s0,D-curtois,cur-Instance5,16,11,3,1,0,11-11,G J K,3,250,0,427,False,absence,
+cur-Instance5_k3_L3_s0,D-curtois,cur-Instance5,16,7,3,3,0,7-9,A E M,7,304,0,498,False,absence,
+cur-Instance5_k3_L5_s0,D-curtois,cur-Instance5,16,15,3,5,0,15-19,C J O,12,179,0,297,False,absence,
+cur-Instance5_k3_L7_s0,D-curtois,cur-Instance5,16,20,3,7,0,20-26,A E I,14,103,0,184,False,absence,
+cur-Instance6_k1_L1_s0,D-curtois,cur-Instance6,18,8,1,1,0,8-8,P,1,329,0,559,False,absence,
+cur-Instance6_k1_L3_s0,D-curtois,cur-Instance6,18,7,1,3,0,7-9,P,2,345,0,582,False,absence,
+cur-Instance6_k1_L5_s0,D-curtois,cur-Instance6,18,16,1,5,0,16-20,N,3,193,0,334,False,absence,
+cur-Instance6_k1_L7_s0,D-curtois,cur-Instance6,18,14,1,7,0,14-20,G,3,224,0,376,False,absence,
+cur-Instance6_k2_L1_s0,D-curtois,cur-Instance6,18,15,2,1,0,15-15,A H,2,210,0,360,False,absence,
+cur-Instance6_k2_L3_s0,D-curtois,cur-Instance6,18,8,2,3,0,8-10,B M,6,324,0,554,False,absence,
+cur-Instance6_k2_L5_s0,D-curtois,cur-Instance6,18,10,2,5,0,10-14,D M,5,285,0,492,False,absence,
+cur-Instance6_k2_L7_s0,D-curtois,cur-Instance6,18,12,2,7,0,12-18,C N,7,250,0,442,False,absence,
+cur-Instance6_k3_L1_s0,D-curtois,cur-Instance6,18,15,3,1,0,15-15,A M O,3,209,0,359,False,absence,
+cur-Instance6_k3_L3_s0,D-curtois,cur-Instance6,18,13,3,3,0,13-15,A B D,6,237,0,410,False,absence,
+cur-Instance6_k3_L5_s0,D-curtois,cur-Instance6,18,18,3,5,0,18-22,F H O,6,151,0,273,False,absence,
+cur-Instance6_k3_L7_s0,D-curtois,cur-Instance6,18,17,3,7,0,17-23,B G O,12,162,0,292,False,absence,
+cur-Instance7_k1_L1_s0,D-curtois,cur-Instance7,20,10,1,1,0,10-10,E,1,330,0,576,False,absence,
+cur-Instance7_k1_L3_s0,D-curtois,cur-Instance7,20,18,1,3,0,18-20,T,2,180,0,322,False,absence,
+cur-Instance7_k1_L5_s0,D-curtois,cur-Instance7,20,14,1,5,0,14-18,R,2,253,0,428,False,absence,
+cur-Instance7_k1_L7_s0,D-curtois,cur-Instance7,20,18,1,7,0,18-24,A,5,176,0,317,False,absence,
+cur-Instance7_k2_L1_s0,D-curtois,cur-Instance7,20,15,2,1,0,15-15,R T,2,238,0,409,False,absence,
+cur-Instance7_k2_L3_s0,D-curtois,cur-Instance7,20,8,2,3,0,8-10,M T,6,363,0,626,False,absence,
+cur-Instance7_k2_L5_s0,D-curtois,cur-Instance7,20,9,2,5,0,9-13,I N,5,341,0,590,False,absence,
+cur-Instance7_k2_L7_s0,D-curtois,cur-Instance7,20,20,2,7,0,20-26,L T,6,138,0,249,False,absence,
+cur-Instance7_k3_L1_s0,D-curtois,cur-Instance7,20,12,3,1,0,12-12,A H N,3,291,0,518,False,absence,
+cur-Instance7_k3_L3_s0,D-curtois,cur-Instance7,20,19,3,3,0,19-21,A F H,6,158,0,290,False,absence,
+cur-Instance7_k3_L5_s0,D-curtois,cur-Instance7,20,17,3,5,0,17-21,C D N,8,191,0,336,False,absence,
+cur-Instance7_k3_L7_s0,D-curtois,cur-Instance7,20,20,3,7,0,20-26,D I P,13,131,0,239,False,absence,
+cur-Instance8_k1_L1_s0,D-curtois,cur-Instance8,30,19,1,1,0,19-19,K,1,255,0,485,False,absence,
+cur-Instance8_k1_L3_s0,D-curtois,cur-Instance8,30,19,1,3,0,19-21,I,3,253,0,482,False,absence,
+cur-Instance8_k1_L5_s0,D-curtois,cur-Instance8,30,13,1,5,0,13-17,F,3,413,0,727,False,absence,
+cur-Instance8_k1_L7_s0,D-curtois,cur-Instance8,30,11,1,7,0,11-17,Z,3,468,0,831,False,absence,
+cur-Instance8_k2_L1_s0,D-curtois,cur-Instance8,30,13,2,1,0,13-13,R X,2,416,0,731,False,absence,
+cur-Instance8_k2_L3_s0,D-curtois,cur-Instance8,30,18,2,3,0,18-20,C AB,5,278,0,514,False,absence,
+cur-Instance8_k2_L5_s0,D-curtois,cur-Instance8,30,16,2,5,0,16-20,N P,6,329,0,583,False,absence,
+cur-Instance8_k2_L7_s0,D-curtois,cur-Instance8,30,10,2,7,0,10-16,U X,8,488,0,858,False,absence,
+cur-Instance8_k3_L1_s0,D-curtois,cur-Instance8,30,9,3,1,0,9-9,I P U,3,527,0,914,False,absence,
+cur-Instance8_k3_L3_s0,D-curtois,cur-Instance8,30,19,3,3,0,19-21,L S Z,4,247,0,467,False,absence,
+cur-Instance8_k3_L5_s0,D-curtois,cur-Instance8,30,16,3,5,0,16-20,H L Z,7,326,0,576,False,absence,
+cur-Instance8_k3_L7_s0,D-curtois,cur-Instance8,30,16,3,7,0,16-22,A G AD,11,319,0,566,False,absence,
+cur-Instance9_k1_L1_s0,D-curtois,cur-Instance9,36,14,1,1,0,14-14,G,1,468,0,869,False,absence,
+cur-Instance9_k1_L3_s0,D-curtois,cur-Instance9,36,14,1,3,0,14-16,Y,2,466,0,866,False,absence,
+cur-Instance9_k1_L5_s0,D-curtois,cur-Instance9,36,20,1,5,0,20-24,N,2,266,0,507,False,absence,
+cur-Instance9_k1_L7_s0,D-curtois,cur-Instance9,36,18,1,7,0,18-24,R,4,331,0,647,False,absence,
+cur-Instance9_k2_L1_s0,D-curtois,cur-Instance9,36,8,2,1,0,8-8,X Y,2,670,0,1256,False,absence,
+cur-Instance9_k2_L3_s0,D-curtois,cur-Instance9,36,8,2,3,0,8-10,C F,5,666,0,1251,False,absence,
+cur-Instance9_k2_L5_s0,D-curtois,cur-Instance9,36,13,2,5,0,13-17,B AG,4,492,0,937,False,absence,
+cur-Instance9_k2_L7_s0,D-curtois,cur-Instance9,36,8,2,7,0,8-14,O Q,4,660,0,1235,False,absence,
+cur-Instance9_k3_L1_s0,D-curtois,cur-Instance9,36,18,3,1,0,18-18,D G P,3,335,0,656,False,absence,
+cur-Instance9_k3_L3_s0,D-curtois,cur-Instance9,36,19,3,3,0,19-21,H I U,6,297,0,592,False,absence,
+cur-Instance9_k3_L5_s0,D-curtois,cur-Instance9,36,17,3,5,0,17-21,D R AB,6,358,0,686,False,absence,
+cur-Instance9_k3_L7_s0,D-curtois,cur-Instance9,36,12,3,7,0,12-18,N P AF,9,515,0,1004,False,absence,
+lis19-I1_19_k0_L0_s0,C-lisbon19,lis19-I1_19,19,26,0,0,0,26-27,fatima mabilde,3,35,0,86,False,absence,
+lis19-I2_19_k0_L0_s0,C-lisbon19,lis19-I2_19,19,25,0,0,0,25-27,antonieta jose,3,52,0,106,False,absence,
+lis19-I3_19_k0_L0_s0,C-lisbon19,lis19-I3_19,19,23,0,0,0,23-27,jesus teresaap vitoria,8,87,0,154,False,absence,
+lis19-I4_19_k0_L0_s0,C-lisbon19,lis19-I4_19,19,21,0,0,0,21-21,mabilde,1,132,0,215,False,absence,
+lis19-I5_19_k0_L0_s0,C-lisbon19,lis19-I5_19,19,23,0,0,0,23-27,belmira teresa vitoria joaquina eduarda vina guadalupe,11,78,0,133,False,absence,
+lis19-I6_19_k0_L0_s0,C-lisbon19,lis19-I6_19,19,21,0,0,0,21-27,antonieta jose,5,125,0,203,False,absence,
+lis19-I7_19_k0_L0_s0,C-lisbon19,lis19-I7_19,19,21,0,0,0,21-27,pedro teresaap otilia cristina,12,116,0,188,False,absence,
+lis19-I8_19_k0_L0_s0,C-lisbon19,lis19-I8_19,19,21,0,0,0,21-21,vina,1,132,0,215,False,absence,
+lis19-II1_19_k0_L0_s0,C-lisbon19,lis19-II1_19,19,19,0,0,0,19-19,cristina,1,170,0,304,False,absence,
+lis19-II2_19_k0_L0_s0,C-lisbon19,lis19-II2_19,19,19,0,0,0,19-19,mabilde,1,170,0,304,False,absence,
+lis19-II3_19_k0_L0_s0,C-lisbon19,lis19-II3_19,19,18,0,0,0,18-20,joaquina,3,187,0,326,False,absence,
+lis19-II4_19_k0_L0_s0,C-lisbon19,lis19-II4_19,19,15,0,0,0,15-27,vitoria,7,239,0,395,False,absence,
+lis19-II5_19_k0_L0_s0,C-lisbon19,lis19-II5_19,19,19,0,0,0,19-24,guadalupe,4,165,0,296,False,absence,
+lis19-II6_19_k0_L0_s0,C-lisbon19,lis19-II6_19,19,17,0,0,0,17-27,fatima mabilde amvrosina teresaap joaquina vina,13,191,0,326,False,absence,
+lis19-II7_19_k0_L0_s0,C-lisbon19,lis19-II7_19,19,19,0,0,0,19-27,fatima mabilde joaquina cristina guadalupe,18,146,0,264,False,absence,
+lis19-II8_19_k0_L0_s0,C-lisbon19,lis19-II8_19,19,15,0,0,0,15-18,otilia,2,243,0,400,False,absence,
+lis19-III1_19_k0_L0_s0,C-lisbon19,lis19-III1_19,19,12,0,0,0,12-14,mabilde belmira jesus otilia eduarda,6,297,0,509,False,absence,
+lis19-III2_19_k0_L0_s0,C-lisbon19,lis19-III2_19,19,11,0,0,0,11-12,mabilde joaquina otilia cristina,5,317,0,536,False,absence,
+lis19-III3_19_k0_L0_s0,C-lisbon19,lis19-III3_19,19,10,0,0,0,10-12,mabilde joaquina otilia cristina,6,334,0,558,False,absence,
+lis19-III4_19_k0_L0_s0,C-lisbon19,lis19-III4_19,19,8,0,0,0,8-11,jesus teresa otilia,6,374,0,616,False,absence,
+lis19-III5_19_k0_L0_s0,C-lisbon19,lis19-III5_19,19,7,0,0,0,7-23,amvrosina ana cristina,15,374,0,604,False,absence,
+lis19-III6_19_k0_L0_s0,C-lisbon19,lis19-III6_19,19,8,0,0,0,8-27,fatima mabilde jesus ana otilia,14,357,0,584,False,absence,
+lis19-III7_19_k0_L0_s0,C-lisbon19,lis19-III7_19,19,11,0,0,0,11-27,vitoria antonieta cristina,10,309,0,524,False,absence,
+lis19-III8_19_k0_L0_s0,C-lisbon19,lis19-III8_19,19,9,0,0,0,9-16,eduarda,7,353,0,586,False,absence,
+lis19-IV1_19_k0_L0_s0,C-lisbon19,lis19-IV1_19,19,5,0,0,0,5-6,pedro hirondina,4,433,0,731,False,absence,
+lis19-IV2_19_k0_L0_s0,C-lisbon19,lis19-IV2_19,19,4,0,0,0,4-6,fatima amvrosina teresa,5,451,0,756,False,absence,
+lis19-IV3_19_k0_L0_s0,C-lisbon19,lis19-IV3_19,19,3,0,0,0,3-4,cristina eduarda,4,471,0,785,False,absence,
+lis19-IV4_19_k0_L0_s0,C-lisbon19,lis19-IV4_19,19,0,0,0,0,0-4,mabilde cristina jose,12,520,0,852,False,absence,
+lis19-IV5_19_k0_L0_s0,C-lisbon19,lis19-IV5_19,19,1,0,0,0,1-25,teresa antonieta vina,13,495,0,812,False,absence,
+lis19-IV6_19_k0_L0_s0,C-lisbon19,lis19-IV6_19,19,4,0,0,0,4-19,amvrosina jesus teresaap vina,12,438,0,735,False,absence,
+lis19-IV7_19_k0_L0_s0,C-lisbon19,lis19-IV7_19,19,0,0,0,0,0-27,fatima belmira vitoria antonieta otilia,7,519,0,840,False,absence,
+lis19-IV8_19_k0_L0_s0,C-lisbon19,lis19-IV8_19,19,0,0,0,0,0-26,teresaap antonieta hirondina,7,518,0,840,False,absence,
+lis32-I1_32_k0_L0_s0,C-lisbon32,lis32-I1_32,32,26,0,0,0,26-27,antonieta eduarda,3,61,0,154,False,absence,
+lis32-I2_32_k0_L0_s0,C-lisbon32,lis32-I2_32,32,25,0,0,0,25-27,belmira uuuuuu,3,91,0,194,False,absence,
+lis32-I3_32_k0_L0_s0,C-lisbon32,lis32-I3_32,32,23,0,0,0,23-27,13 joaquina cristina,6,153,0,280,False,absence,
+lis32-I4_32_k0_L0_s0,C-lisbon32,lis32-I4_32,32,21,0,0,0,21-21,amvrosina,1,223,0,376,False,absence,
+lis32-I5_32_k0_L0_s0,C-lisbon32,lis32-I5_32,32,23,0,0,0,23-27,fatima jesus 13 hirondina,8,150,0,275,False,absence,
+lis32-I6_32_k0_L0_s0,C-lisbon32,lis32-I6_32,32,24,0,0,0,24-27,fatima mabilde vitoria antonieta cristina eduarda hirondina guadalupe ttttt,12,107,0,207,False,absence,
+lis32-I7_32_k0_L0_s0,C-lisbon32,lis32-I7_32,32,25,0,0,0,25-27,belmira antonieta cristina jose mmmmm nnnnn qqqqq rrrrrr ttttt uuuuuu,7,80,0,166,False,absence,
+lis32-I8_32_k0_L0_s0,C-lisbon32,lis32-I8_32,32,25,0,0,0,25-27,jesus 13 antonieta otilia eduarda jose hhhh mmmmm i o,8,76,0,158,False,absence,
+lis32-II1_32_k0_L0_s0,C-lisbon32,lis32-II1_32,32,19,0,0,0,19-19,hhhh,1,287,0,535,False,absence,
+lis32-II2_32_k0_L0_s0,C-lisbon32,lis32-II2_32,32,19,0,0,0,19-19,cristina,1,287,0,535,False,absence,
+lis32-II3_32_k0_L0_s0,C-lisbon32,lis32-II3_32,32,18,0,0,0,18-20,cristina,3,317,0,578,False,absence,
+lis32-II4_32_k0_L0_s0,C-lisbon32,lis32-II4_32,32,15,0,0,0,15-23,mmmmm,7,408,0,705,False,absence,
+lis32-II5_32_k0_L0_s0,C-lisbon32,lis32-II5_32,32,16,0,0,0,16-27,belmira ana_cristina antonieta cristina eduarda guadalupe ttttt o,16,352,0,611,False,absence,
+lis32-II6_32_k0_L0_s0,C-lisbon32,lis32-II6_32,32,19,0,0,0,19-27,belmira cristina nnnnn rrrrrr i o,20,258,0,486,False,absence,
+lis32-II7_32_k0_L0_s0,C-lisbon32,lis32-II7_32,32,17,0,0,0,17-27,antonieta nnnnn eeeeee o,6,338,0,604,False,absence,
+lis32-II8_32_k0_L0_s0,C-lisbon32,lis32-II8_32,32,15,0,0,0,15-27,cristina vina y,5,408,0,703,False,absence,
+lis32-III1_32_k0_L0_s0,C-lisbon32,lis32-III1_32,32,12,0,0,0,12-14,13 antonieta eduarda hhhh rrrrrr,7,505,0,907,False,absence,
+lis32-III2_32_k0_L0_s0,C-lisbon32,lis32-III2_32,32,11,0,0,0,11-12,guadalupe kkkkk wwwwww rrrrrr,5,538,0,953,False,absence,
+lis32-III3_32_k0_L0_s0,C-lisbon32,lis32-III3_32,32,10,0,0,0,10-13,guadalupe kkkkk wwwwww rrrrrr,7,568,0,995,False,absence,
+lis32-III4_32_k0_L0_s0,C-lisbon32,lis32-III4_32,32,8,0,0,0,8-11,jesus jose hhhh,6,634,0,1091,False,absence,
+lis32-III5_32_k0_L0_s0,C-lisbon32,lis32-III5_32,32,12,0,0,0,12-27,fatima mabilde amvrosina antonieta eduarda hhhh mmmmm nnnnn wwwwww rrrrrr ttttt,19,478,0,860,False,absence,
+lis32-III6_32_k0_L0_s0,C-lisbon32,lis32-III6_32,32,10,0,0,0,10-27,fatima mabilde pedro jesus teresareis cristina guadalupe hhhh nnnnn qqqqq i o,34,518,0,907,False,absence,
+lis32-III7_32_k0_L0_s0,C-lisbon32,lis32-III7_32,32,8,0,0,0,8-27,belmira teresareis ana_cristina vitoria antonieta otilia jose guadalupe,16,599,0,1020,False,absence,
+lis32-III8_32_k0_L0_s0,C-lisbon32,lis32-III8_32,32,13,0,0,0,13-27,13 ana_cristina vitoria antonieta cristina hirondina mmmmm nnnnn uuuuuu i,25,437,0,765,False,absence,
+lis32-IV1_32_k0_L0_s0,C-lisbon32,lis32-IV1_32,32,5,0,0,0,5-6,13 teresareis,4,732,0,1292,False,absence,
+lis32-IV2_32_k0_L0_s0,C-lisbon32,lis32-IV2_32,32,4,0,0,0,4-6,teresareis eduarda mmmmm,5,763,0,1336,False,absence,
+lis32-IV3_32_k0_L0_s0,C-lisbon32,lis32-IV3_32,32,3,0,0,0,3-4,cristina eduarda,4,796,0,1384,False,absence,
+lis32-IV4_32_k0_L0_s0,C-lisbon32,lis32-IV4_32,32,0,0,0,0,0-4,cristina guadalupe o,12,884,0,1507,False,absence,
+lis32-IV5_32_k0_L0_s0,C-lisbon32,lis32-IV5_32,32,4,0,0,0,4-17,hirondina mmmmm o,11,753,0,1321,False,absence,
+lis32-IV6_32_k0_L0_s0,C-lisbon32,lis32-IV6_32,32,5,0,0,0,5-6,fatima,1,734,0,1295,False,absence,
+lis32-IV7_32_k0_L0_s0,C-lisbon32,lis32-IV7_32,32,3,0,0,0,3-15,13 mmmmm,10,786,0,1366,False,absence,
+lis32-IV8_32_k0_L0_s0,C-lisbon32,lis32-IV8_32,32,2,0,0,0,2-27,mabilde vitoria joaquina cristina jose guadalupe uuuuuu i y,22,792,0,1362,False,absence,
+lis32-V1_32_k0_L0_s0,C-lisbon32,lis32-V1_32,32,0,0,0,0,0-27,fatima ana_cristina vitoria cristina jose guadalupe hhhh kkkkk ttttt,3,812,0,1328,False,absence,
+lis32-V2_32_k0_L0_s0,C-lisbon32,lis32-V2_32,32,0,0,0,0,0-27,fatima ana_cristina vitoria cristina jose guadalupe kkkkk wwwwww rrrrrr ttttt,9,805,0,1316,False,absence,
+lis32-V3_32_k0_L0_s0,C-lisbon32,lis32-V3_32,32,0,0,0,0,0-27,fatima ana_cristina vitoria cristina jose guadalupe kkkkk ttttt o,14,801,0,1318,False,absence,
+lis32-V4_32_k0_L0_s0,C-lisbon32,lis32-V4_32,32,0,0,0,0,0-27,fatima mabilde amvrosina ana_cristina vitoria cristina hirondina jose vina guadalupe kkkkk ttttt i o y,59,743,0,1231,False,absence,
+n030w4_h0_cap-cons1_s0,A-cap-cons,n030w4_h0,30,15,0,0,0,15-27,,0,390,36,685,False,cap-cons,1
+n030w4_h0_cap-cons2_s0,A-cap-cons,n030w4_h0,30,17,0,0,0,17-27,,0,330,28,598,False,cap-cons,2
+n030w4_h0_cap-cons3_s0,A-cap-cons,n030w4_h0,30,17,0,0,0,17-27,,0,330,28,598,False,cap-cons,3
+n030w4_h0_cap-night2_s0,A-cap-night,n030w4_h0,30,16,0,0,0,16-27,,0,360,31,641,False,cap-night,2
+n030w4_h0_cap-night3_s0,A-cap-night,n030w4_h0,30,15,0,0,0,15-27,,0,390,36,685,False,cap-night,3
+n030w4_h0_cap-night4_s0,A-cap-night,n030w4_h0,30,12,0,0,0,12-27,,0,480,48,878,False,cap-night,4
+n030w4_h0_demand10_s0,A-demand,n030w4_h0,30,18,0,0,0,18-20,,0,300,21,557,False,demand,10
+n030w4_h0_demand20_s0,A-demand,n030w4_h0,30,15,0,0,0,15-17,,0,390,27,685,False,demand,20
+n030w4_h0_demand5_s0,A-demand,n030w4_h0,30,10,0,0,0,10-12,,0,540,49,964,False,demand,5
+n030w4_h0_k1_L1_s0,A-inrc2-w4,n030w4_h0,30,12,1,1,0,12-12,HN_0,1,479,48,876,True,,
+n030w4_h0_k1_L1_s1,A-inrc2-w4,n030w4_h0,30,9,1,1,1,9-9,CT_21,1,569,61,1004,False,,
+n030w4_h0_k1_L1_s2,A-inrc2-w4,n030w4_h0,30,20,1,1,2,20-20,NU_15,1,239,19,435,False,,
+n030w4_h0_k1_L3_s0,A-inrc2-w4,n030w4_h0,30,14,1,3,0,14-16,CT_23,3,417,40,722,False,,
+n030w4_h0_k1_L3_s1,A-inrc2-w4,n030w4_h0,30,15,1,3,1,15-17,CT_19,2,387,36,681,False,,
+n030w4_h0_k1_L3_s2,A-inrc2-w4,n030w4_h0,30,12,1,3,2,12-14,NU_9,1,477,48,871,False,,
+n030w4_h0_k1_L5_s0,A-inrc2-w4,n030w4_h0,30,16,1,5,0,16-20,CT_22,3,355,31,632,False,,
+n030w4_h0_k1_L5_s1,A-inrc2-w4,n030w4_h0,30,9,1,5,1,9-13,NU_4,3,565,61,996,False,,
+n030w4_h0_k1_L5_s2,A-inrc2-w4,n030w4_h0,30,9,1,5,2,9-13,NU_4,3,565,61,996,False,,
+n030w4_h0_k1_L7_s0,A-inrc2-w4,n030w4_h0,30,12,1,7,0,12-18,NU_16,3,473,48,865,False,,
+n030w4_h0_k1_L7_s1,A-inrc2-w4,n030w4_h0,30,8,1,7,1,8-14,CT_18,3,593,65,1031,False,,
+n030w4_h0_k1_L7_s2,A-inrc2-w4,n030w4_h0,30,14,1,7,2,14-20,NU_7,5,413,40,714,False,,
+n030w4_h0_k2_L1_s0,A-inrc2-w4,n030w4_h0,30,8,2,1,0,8-8,CT_21 TR_27,2,598,65,1042,True,,
+n030w4_h0_k2_L1_s1,A-inrc2-w4,n030w4_h0,30,18,2,1,1,18-18,HN_1 TR_26,2,298,24,555,True,,
+n030w4_h0_k2_L1_s2,A-inrc2-w4,n030w4_h0,30,15,2,1,2,15-15,HN_2 NU_9,2,388,36,683,True,,
+n030w4_h0_k2_L3_s0,A-inrc2-w4,n030w4_h0,30,12,2,3,0,12-14,HN_3 NU_12,2,474,48,864,True,,
+n030w4_h0_k2_L3_s1,A-inrc2-w4,n030w4_h0,30,19,2,3,1,19-21,CT_18 TR_28,4,264,22,502,True,,
+n030w4_h0_k2_L3_s2,A-inrc2-w4,n030w4_h0,30,11,2,3,2,11-13,HN_1 CT_24,5,504,49,911,True,,
+n030w4_h0_k2_L5_s0,A-inrc2-w4,n030w4_h0,30,13,2,5,0,13-17,NU_12 NU_13,6,440,45,785,False,,
+n030w4_h0_k2_L5_s1,A-inrc2-w4,n030w4_h0,30,12,2,5,1,12-16,NU_12 TR_25,6,470,48,860,True,,
+n030w4_h0_k2_L5_s2,A-inrc2-w4,n030w4_h0,30,15,2,5,2,15-19,CT_18 TR_26,4,380,36,667,True,,
+n030w4_h0_k2_L7_s0,A-inrc2-w4,n030w4_h0,30,7,2,7,0,7-13,NU_11 NU_12,9,616,66,1064,False,,
+n030w4_h0_k2_L7_s1,A-inrc2-w4,n030w4_h0,30,15,2,7,1,15-21,HN_3 NU_6,10,376,36,663,True,,
+n030w4_h0_k2_L7_s2,A-inrc2-w4,n030w4_h0,30,9,2,7,2,9-15,CT_18 TR_28,8,556,61,981,True,,
+n030w4_h0_k3_L1_s0,A-inrc2-w4,n030w4_h0,30,16,3,1,0,16-16,NU_16 CT_21 CT_22,3,357,31,638,False,,
+n030w4_h0_k3_L1_s1,A-inrc2-w4,n030w4_h0,30,18,3,1,1,18-18,HN_0 NU_7 CT_19,3,297,24,554,True,,
+n030w4_h0_k3_L1_s2,A-inrc2-w4,n030w4_h0,30,13,3,1,2,13-13,NU_7 TR_26 TR_28,3,447,45,795,True,,
+n030w4_h0_k3_L3_s0,A-inrc2-w4,n030w4_h0,30,19,3,3,0,19-21,HN_2 NU_11 CT_19,4,261,22,494,True,,
+n030w4_h0_k3_L3_s1,A-inrc2-w4,n030w4_h0,30,18,3,3,1,18-20,NU_14 CT_18 CT_23,6,291,24,539,False,,
+n030w4_h0_k3_L3_s2,A-inrc2-w4,n030w4_h0,30,12,3,3,2,12-14,NU_15 NU_16 CT_18,3,471,48,857,False,,
+n030w4_h0_k3_L5_s0,A-inrc2-w4,n030w4_h0,30,19,3,5,0,19-23,HN_0 NU_12 CT_19,10,255,22,488,True,,
+n030w4_h0_k3_L5_s1,A-inrc2-w4,n030w4_h0,30,17,3,5,1,17-21,NU_10 CT_19 CT_24,11,315,28,573,False,,
+n030w4_h0_k3_L5_s2,A-inrc2-w4,n030w4_h0,30,14,3,5,2,14-18,NU_5 NU_12 CT_22,9,405,40,704,False,,
+n030w4_h0_k3_L7_s0,A-inrc2-w4,n030w4_h0,30,10,3,7,0,10-16,HN_2 NU_16 CT_24,9,519,54,925,True,,
+n030w4_h0_k3_L7_s1,A-inrc2-w4,n030w4_h0,30,16,3,7,1,16-22,NU_9 NU_15 TR_28,12,339,31,605,True,absence,
+n030w4_h0_k3_L7_s2,A-inrc2-w4,n030w4_h0,30,8,3,7,2,8-14,NU_16 CT_17 CT_19,12,579,65,1008,False,absence,
+n030w4_h0_req-off1_s0,A-req-off,n030w4_h0,30,10,0,0,0,26-26,NU_15,1,539,54,962,False,req-off,1
+n030w4_h0_req-off2_s0,A-req-off,n030w4_h0,30,12,0,0,0,19-27,NU_6,2,478,48,874,False,req-off,2
+n030w4_h0_req-off3_s0,A-req-off,n030w4_h0,30,8,0,0,0,17-26,NU_10 NU_11 CT_19,3,597,65,1040,False,req-off,3
+n030w4_h0_req-shift1_s0,A-req-shift,n030w4_h0,30,20,0,0,0,26-26,,0,239,19,435,False,req-shift,1
+n030w4_h0_req-shift2_s0,A-req-shift,n030w4_h0,30,10,0,0,0,16-23,,0,538,54,962,False,req-shift,2
+n030w4_h0_req-shift3_s0,A-req-shift,n030w4_h0,30,20,0,0,0,22-25,,0,237,19,434,False,req-shift,3
+n030w4_h0_req-weekend1_s0,A-req-weekend,n030w4_h0,30,16,0,0,0,19-20,TR_28,2,358,31,637,True,req-weekend,1
+n030w4_h0_req-weekend2_s0,A-req-weekend,n030w4_h0,30,19,0,0,0,26-27,HN_2 NU_15,4,266,22,506,True,req-weekend,2
+n030w4_h0_req-weekend3_s0,A-req-weekend,n030w4_h0,30,10,0,0,0,26-27,CT_23 CT_24 TR_28,6,534,54,952,True,req-weekend,3
+n030w4_h1_cap-cons1_s0,A-cap-cons,n030w4_h1,30,18,0,0,0,18-27,,0,300,16,564,False,cap-cons,1
+n030w4_h1_cap-cons2_s0,A-cap-cons,n030w4_h1,30,13,0,0,0,13-27,,0,450,31,805,False,cap-cons,2
+n030w4_h1_cap-cons3_s0,A-cap-cons,n030w4_h1,30,15,0,0,0,15-27,,0,390,25,686,False,cap-cons,3
+n030w4_h1_cap-night2_s0,A-cap-night,n030w4_h1,30,12,0,0,0,12-27,,0,480,33,883,False,cap-night,2
+n030w4_h1_cap-night3_s0,A-cap-night,n030w4_h1,30,16,0,0,0,16-27,,0,360,25,645,False,cap-night,3
+n030w4_h1_cap-night4_s0,A-cap-night,n030w4_h1,30,9,0,0,0,9-27,,0,570,45,1006,False,cap-night,4
+n030w4_h1_demand10_s0,A-demand,n030w4_h1,30,15,0,0,0,15-17,,0,390,16,686,False,demand,10
+n030w4_h1_demand20_s0,A-demand,n030w4_h1,30,10,0,0,0,10-12,,0,540,35,966,False,demand,20
+n030w4_h1_demand5_s0,A-demand,n030w4_h1,30,14,0,0,0,14-16,,0,420,22,727,False,demand,5
+n030w4_h1_k1_L1_s0,A-inrc2-w4,n030w4_h1,30,13,1,1,0,13-13,NU_8,1,449,31,803,False,absence,
+n030w4_h1_k1_L1_s1,A-inrc2-w4,n030w4_h1,30,11,1,1,1,11-11,HN_0,1,509,37,924,True,absence,
+n030w4_h1_k1_L1_s2,A-inrc2-w4,n030w4_h1,30,14,1,1,2,14-14,NU_6,1,419,29,726,False,absence,
+n030w4_h1_k1_L3_s0,A-inrc2-w4,n030w4_h1,30,12,1,3,0,12-14,NU_11,3,477,33,878,False,absence,
+n030w4_h1_k1_L3_s1,A-inrc2-w4,n030w4_h1,30,8,1,3,1,8-10,CT_21,3,597,48,1045,False,absence,
+n030w4_h1_k1_L3_s2,A-inrc2-w4,n030w4_h1,30,18,1,3,2,18-20,TR_28,2,297,16,558,True,absence,
+n030w4_h1_k1_L5_s0,A-inrc2-w4,n030w4_h1,30,14,1,5,0,14-18,CT_20,4,415,29,721,False,absence,
+n030w4_h1_k1_L5_s1,A-inrc2-w4,n030w4_h1,30,10,1,5,1,10-14,CT_18,3,535,40,957,False,absence,
+n030w4_h1_k1_L5_s2,A-inrc2-w4,n030w4_h1,30,15,1,5,2,15-19,HN_3,3,385,25,678,True,absence,
+n030w4_h1_k1_L7_s0,A-inrc2-w4,n030w4_h1,30,16,1,7,0,16-22,NU_10,3,353,25,632,False,absence,
+n030w4_h1_k1_L7_s1,A-inrc2-w4,n030w4_h1,30,8,1,7,1,8-14,HN_2,3,593,48,1035,True,absence,
+n030w4_h1_k1_L7_s2,A-inrc2-w4,n030w4_h1,30,12,1,7,2,12-18,NU_4,4,473,33,871,False,absence,
+n030w4_h1_k2_L1_s0,A-inrc2-w4,n030w4_h1,30,11,2,1,0,11-11,NU_15 CT_23,2,508,37,923,False,absence,
+n030w4_h1_k2_L1_s1,A-inrc2-w4,n030w4_h1,30,16,2,1,1,16-16,NU_7 NU_12,2,358,25,643,False,absence,
+n030w4_h1_k2_L1_s2,A-inrc2-w4,n030w4_h1,30,20,2,1,2,20-20,NU_5 NU_12,2,238,12,440,False,absence,
+n030w4_h1_k2_L3_s0,A-inrc2-w4,n030w4_h1,30,9,2,3,0,9-11,NU_16 TR_27,3,564,45,997,True,absence,
+n030w4_h1_k2_L3_s1,A-inrc2-w4,n030w4_h1,30,19,2,3,1,19-21,HN_3 CT_22,4,264,14,510,True,absence,
+n030w4_h1_k2_L3_s2,A-inrc2-w4,n030w4_h1,30,17,2,3,2,17-19,NU_14 NU_16,4,324,21,594,False,absence,
+n030w4_h1_k2_L5_s0,A-inrc2-w4,n030w4_h1,30,20,2,5,0,20-24,CT_19 TR_26,5,230,12,427,True,absence,
+n030w4_h1_k2_L5_s1,A-inrc2-w4,n030w4_h1,30,13,2,5,1,13-17,HN_3 NU_16,5,440,31,788,True,absence,
+n030w4_h1_k2_L5_s2,A-inrc2-w4,n030w4_h1,30,12,2,5,2,12-16,NU_7 NU_14,7,470,33,866,False,absence,
+n030w4_h1_k2_L7_s0,A-inrc2-w4,n030w4_h1,30,8,2,7,0,8-14,NU_4 TR_26,6,586,48,1022,True,absence,
+n030w4_h1_k2_L7_s1,A-inrc2-w4,n030w4_h1,30,18,2,7,1,18-24,NU_5 CT_17,8,286,16,540,False,absence,
+n030w4_h1_k2_L7_s2,A-inrc2-w4,n030w4_h1,30,15,2,7,2,15-21,NU_14 CT_24,10,376,25,664,False,absence,
+n030w4_h1_k3_L1_s0,A-inrc2-w4,n030w4_h1,30,16,3,1,0,16-16,CT_17 TR_26 TR_28,3,357,25,642,True,absence,
+n030w4_h1_k3_L1_s1,A-inrc2-w4,n030w4_h1,30,10,3,1,1,10-10,NU_16 CT_23 CT_24,3,537,40,963,False,absence,
+n030w4_h1_k3_L1_s2,A-inrc2-w4,n030w4_h1,30,12,3,1,2,12-12,NU_8 CT_24 TR_25,3,477,33,877,True,absence,
+n030w4_h1_k3_L3_s0,A-inrc2-w4,n030w4_h1,30,10,3,3,0,10-12,HN_2 NU_12 CT_22,6,531,40,951,True,absence,
+n030w4_h1_k3_L3_s1,A-inrc2-w4,n030w4_h1,30,10,3,3,1,10-12,HN_2 CT_19 TR_29,6,531,40,951,True,absence,
+n030w4_h1_k3_L3_s2,A-inrc2-w4,n030w4_h1,30,13,3,3,2,13-15,HN_1 TR_25 TR_28,4,441,31,788,True,absence,
+n030w4_h1_k3_L5_s0,A-inrc2-w4,n030w4_h1,30,8,3,5,0,8-12,NU_8 CT_21 TR_25,8,585,48,1023,True,absence,
+n030w4_h1_k3_L5_s1,A-inrc2-w4,n030w4_h1,30,11,3,5,1,11-15,NU_12 CT_20 CT_21,7,495,37,896,False,absence,
+n030w4_h1_k3_L5_s2,A-inrc2-w4,n030w4_h1,30,8,3,5,2,8-12,NU_16 CT_17 CT_21,9,585,48,1024,False,absence,
+n030w4_h1_k3_L7_s0,A-inrc2-w4,n030w4_h1,30,10,3,7,0,10-16,NU_6 NU_11 TR_27,12,519,40,930,True,absence,
+n030w4_h1_k3_L7_s1,A-inrc2-w4,n030w4_h1,30,10,3,7,1,10-16,HN_0 NU_8 NU_16,13,519,40,931,True,absence,
+n030w4_h1_k3_L7_s2,A-inrc2-w4,n030w4_h1,30,9,3,7,2,9-15,NU_6 CT_18 TR_29,11,549,45,969,True,absence,
+n030w4_h1_req-off1_s0,A-req-off,n030w4_h1,30,15,0,0,0,27-27,NU_11,1,389,25,684,False,req-off,1
+n030w4_h1_req-off2_s0,A-req-off,n030w4_h1,30,19,0,0,0,20-27,NU_11 NU_12,2,268,14,518,False,req-off,2
+n030w4_h1_req-off3_s0,A-req-off,n030w4_h1,30,8,0,0,0,11-20,HN_2 HN_3 NU_14,3,597,48,1044,True,req-off,3
+n030w4_h1_req-shift1_s0,A-req-shift,n030w4_h1,30,11,0,0,0,18-18,,0,509,37,924,False,req-shift,1
+n030w4_h1_req-shift2_s0,A-req-shift,n030w4_h1,30,17,0,0,0,20-26,,0,328,21,600,False,req-shift,2
+n030w4_h1_req-shift3_s0,A-req-shift,n030w4_h1,30,11,0,0,0,23-25,,0,507,37,922,False,req-shift,3
+n030w4_h1_req-weekend1_s0,A-req-weekend,n030w4_h1,30,17,0,0,0,19-20,NU_11,2,328,21,600,False,req-weekend,1
+n030w4_h1_req-weekend2_s0,A-req-weekend,n030w4_h1,30,20,0,0,0,26-27,NU_12 CT_19,4,236,12,436,False,req-weekend,2
+n030w4_h1_req-weekend3_s0,A-req-weekend,n030w4_h1,30,10,0,0,0,19-20,NU_5 NU_11 NU_14,6,534,40,954,False,req-weekend,3
+n035w4_h0_cap-cons1_s0,A-cap-cons,n035w4_h0,35,17,0,0,0,17-27,,0,385,48,722,False,cap-cons,1
+n035w4_h0_cap-cons2_s0,A-cap-cons,n035w4_h0,35,12,0,0,0,12-27,,0,560,74,1053,False,cap-cons,2
+n035w4_h0_cap-cons3_s0,A-cap-cons,n035w4_h0,35,13,0,0,0,13-27,,0,525,72,961,False,cap-cons,3
+n035w4_h0_cap-night2_s0,A-cap-night,n035w4_h0,35,16,0,0,0,16-27,,0,420,57,771,False,cap-night,2
+n035w4_h0_cap-night3_s0,A-cap-night,n035w4_h0,35,7,0,0,0,7-27,,0,735,103,1300,False,cap-night,3
+n035w4_h0_cap-night4_s0,A-cap-night,n035w4_h0,35,10,0,0,0,10-27,,0,630,85,1154,False,cap-night,4
+n035w4_h0_demand10_s0,A-demand,n035w4_h0,35,16,0,0,0,16-18,,0,420,45,771,False,demand,10
+n035w4_h0_demand20_s0,A-demand,n035w4_h0,35,19,0,0,0,19-21,,0,315,29,619,False,demand,20
+n035w4_h0_demand5_s0,A-demand,n035w4_h0,35,14,0,0,0,14-16,,0,490,58,868,False,demand,5
+n035w4_h0_k1_L1_s0,A-inrc2-w4,n035w4_h0,35,19,1,1,0,19-19,NU_8,1,314,37,617,False,absence,
+n035w4_h0_k1_L1_s1,A-inrc2-w4,n035w4_h0,35,8,1,1,1,8-8,HN_5,1,699,96,1250,True,absence,
+n035w4_h0_k1_L1_s2,A-inrc2-w4,n035w4_h0,35,10,1,1,2,10-10,HN_1,1,629,85,1153,True,absence,
+n035w4_h0_k1_L3_s0,A-inrc2-w4,n035w4_h0,35,9,1,3,0,9-11,NU_7,3,662,91,1200,False,absence,
+n035w4_h0_k1_L3_s1,A-inrc2-w4,n035w4_h0,35,16,1,3,1,16-18,TR_32,1,417,57,766,True,absence,
+n035w4_h0_k1_L3_s2,A-inrc2-w4,n035w4_h0,35,7,1,3,2,7-9,CT_26,2,732,103,1296,False,absence,
+n035w4_h0_k1_L5_s0,A-inrc2-w4,n035w4_h0,35,7,1,5,0,7-11,CT_28,1,730,103,1291,False,absence,
+n035w4_h0_k1_L5_s1,A-inrc2-w4,n035w4_h0,35,18,1,5,1,18-22,NU_15,3,345,42,662,False,absence,
+n035w4_h0_k1_L5_s2,A-inrc2-w4,n035w4_h0,35,17,1,5,2,17-21,CT_26,1,380,48,711,False,absence,
+n035w4_h0_k1_L7_s0,A-inrc2-w4,n035w4_h0,35,20,1,7,0,20-26,NU_9,4,273,33,515,False,absence,
+n035w4_h0_k1_L7_s1,A-inrc2-w4,n035w4_h0,35,12,1,7,1,12-18,CT_20,5,553,74,1042,False,absence,
+n035w4_h0_k1_L7_s2,A-inrc2-w4,n035w4_h0,35,16,1,7,2,16-22,TR_31,3,413,57,758,True,absence,
+n035w4_h0_k2_L1_s0,A-inrc2-w4,n035w4_h0,35,11,2,1,0,11-11,HN_4 CT_20,2,593,80,1101,True,absence,
+n035w4_h0_k2_L1_s1,A-inrc2-w4,n035w4_h0,35,10,2,1,1,10-10,HN_0 NU_7,2,628,85,1152,True,absence,
+n035w4_h0_k2_L1_s2,A-inrc2-w4,n035w4_h0,35,13,2,1,2,13-13,NU_6 NU_15,2,523,72,957,False,absence,
+n035w4_h0_k2_L3_s0,A-inrc2-w4,n035w4_h0,35,14,2,3,0,14-16,NU_11 NU_16,5,484,70,861,False,absence,
+n035w4_h0_k2_L3_s1,A-inrc2-w4,n035w4_h0,35,15,2,3,1,15-17,CT_25 CT_28,4,449,67,809,False,absence,
+n035w4_h0_k2_L3_s2,A-inrc2-w4,n035w4_h0,35,10,2,3,2,10-12,HN_1 CT_18,3,624,85,1143,True,absence,
+n035w4_h0_k2_L5_s0,A-inrc2-w4,n035w4_h0,35,10,2,5,0,10-14,HN_3 TR_32,7,620,85,1137,True,absence,
+n035w4_h0_k2_L5_s1,A-inrc2-w4,n035w4_h0,35,19,2,5,1,19-23,HN_3 CT_21,2,305,37,597,True,absence,
+n035w4_h0_k2_L5_s2,A-inrc2-w4,n035w4_h0,35,10,2,5,2,10-14,CT_27 CT_28,7,620,85,1137,False,absence,
+n035w4_h0_k2_L7_s0,A-inrc2-w4,n035w4_h0,35,17,2,7,0,17-23,CT_20 CT_22,9,371,48,699,False,absence,
+n035w4_h0_k2_L7_s1,A-inrc2-w4,n035w4_h0,35,8,2,7,1,8-14,HN_4 NU_16,8,686,96,1227,True,absence,
+n035w4_h0_k2_L7_s2,A-inrc2-w4,n035w4_h0,35,10,2,7,2,10-16,TR_30 TR_34,8,616,85,1130,True,absence,
+n035w4_h0_k3_L1_s0,A-inrc2-w4,n035w4_h0,35,19,3,1,0,19-19,HN_2 TR_30 TR_32,3,312,37,613,True,absence,
+n035w4_h0_k3_L1_s1,A-inrc2-w4,n035w4_h0,35,14,3,1,1,14-14,NU_6 CT_18 TR_32,3,487,70,865,True,absence,
+n035w4_h0_k3_L1_s2,A-inrc2-w4,n035w4_h0,35,9,3,1,2,9-9,CT_19 CT_24 TR_31,3,662,91,1200,True,absence,
+n035w4_h0_k3_L3_s0,A-inrc2-w4,n035w4_h0,35,19,3,3,0,19-21,HN_2 NU_6 TR_34,5,306,37,600,True,absence,
+n035w4_h0_k3_L3_s1,A-inrc2-w4,n035w4_h0,35,18,3,3,1,18-20,HN_1 NU_13 TR_33,3,341,42,650,True,absence,
+n035w4_h0_k3_L3_s2,A-inrc2-w4,n035w4_h0,35,9,3,3,2,9-11,HN_3 CT_28 TR_31,4,656,91,1189,True,absence,
+n035w4_h0_k3_L5_s0,A-inrc2-w4,n035w4_h0,35,15,3,5,0,15-19,HN_1 NU_11 NU_15,10,440,67,794,True,absence,
+n035w4_h0_k3_L5_s1,A-inrc2-w4,n035w4_h0,35,7,3,5,1,7-11,NU_6 CT_20 TR_29,11,720,103,1281,True,absence,
+n035w4_h0_k3_L5_s2,A-inrc2-w4,n035w4_h0,35,7,3,5,2,7-11,HN_5 NU_10 TR_33,6,720,103,1276,True,absence,
+n035w4_h0_k3_L7_s0,A-inrc2-w4,n035w4_h0,35,17,3,7,0,17-23,HN_5 NU_8 NU_13,9,364,48,683,True,absence,
+n035w4_h0_k3_L7_s1,A-inrc2-w4,n035w4_h0,35,19,3,7,1,19-25,HN_1 NU_13 CT_21,8,294,37,579,True,absence,
+n035w4_h0_k3_L7_s2,A-inrc2-w4,n035w4_h0,35,20,3,7,2,20-26,HN_0 NU_11 CT_17,12,259,33,491,True,absence,
+n035w4_h0_req-off1_s0,A-req-off,n035w4_h0,35,13,0,0,0,19-19,TR_32,1,524,72,959,True,req-off,1
+n035w4_h0_req-off2_s0,A-req-off,n035w4_h0,35,19,0,0,0,21-23,CT_23 CT_27,2,313,37,617,False,req-off,2
+n035w4_h0_req-off3_s0,A-req-off,n035w4_h0,35,18,0,0,0,18-27,NU_9 CT_24 TR_34,3,347,42,666,True,req-off,3
+n035w4_h0_req-shift1_s0,A-req-shift,n035w4_h0,35,12,0,0,0,12-12,,0,559,74,1051,False,req-shift,1
+n035w4_h0_req-shift2_s0,A-req-shift,n035w4_h0,35,7,0,0,0,9-14,,0,733,103,1298,False,req-shift,2
+n035w4_h0_req-shift3_s0,A-req-shift,n035w4_h0,35,20,0,0,0,20-25,,0,277,33,523,False,req-shift,3
+n035w4_h0_req-weekend1_s0,A-req-weekend,n035w4_h0,35,13,0,0,0,26-27,CT_21,2,523,72,957,False,req-weekend,1
+n035w4_h0_req-weekend2_s0,A-req-weekend,n035w4_h0,35,15,0,0,0,19-20,CT_17 TR_32,4,451,67,809,True,req-weekend,2
+n035w4_h0_req-weekend3_s0,A-req-weekend,n035w4_h0,35,8,0,0,0,26-27,HN_3 CT_17 TR_32,5,694,96,1238,True,req-weekend,3
+n035w4_h1_cap-cons1_s0,A-cap-cons,n035w4_h1,35,12,0,0,0,12-27,,0,560,73,1056,False,cap-cons,1
+n035w4_h1_cap-cons2_s0,A-cap-cons,n035w4_h1,35,11,0,0,0,11-27,,0,595,78,1106,False,cap-cons,2
+n035w4_h1_cap-cons3_s0,A-cap-cons,n035w4_h1,35,14,0,0,0,14-27,,0,490,71,867,False,cap-cons,3
+n035w4_h1_cap-night2_s0,A-cap-night,n035w4_h1,35,19,0,0,0,19-27,,0,315,39,622,False,cap-night,2
+n035w4_h1_cap-night3_s0,A-cap-night,n035w4_h1,35,13,0,0,0,13-27,,0,525,71,961,False,cap-night,3
+n035w4_h1_cap-night4_s0,A-cap-night,n035w4_h1,35,20,0,0,0,20-27,,0,280,36,528,False,cap-night,4
+n035w4_h1_demand10_s0,A-demand,n035w4_h1,35,17,0,0,0,17-19,,0,385,41,722,False,demand,10
+n035w4_h1_demand20_s0,A-demand,n035w4_h1,35,10,0,0,0,10-12,,0,630,75,1159,False,demand,20
+n035w4_h1_demand5_s0,A-demand,n035w4_h1,35,15,0,0,0,15-17,,0,455,52,820,False,demand,5
+n035w4_h1_k1_L1_s0,A-inrc2-w4,n035w4_h1,35,11,1,1,0,11-11,CT_22,1,594,78,1105,False,absence,
+n035w4_h1_k1_L1_s1,A-inrc2-w4,n035w4_h1,35,18,1,1,1,18-18,TR_33,1,349,46,670,True,absence,
+n035w4_h1_k1_L1_s2,A-inrc2-w4,n035w4_h1,35,19,1,1,2,19-19,CT_20,1,314,39,620,False,absence,
+n035w4_h1_k1_L3_s0,A-inrc2-w4,n035w4_h1,35,13,1,3,0,13-15,TR_34,3,522,71,957,True,absence,
+n035w4_h1_k1_L3_s1,A-inrc2-w4,n035w4_h1,35,11,1,3,1,11-13,NU_6,1,592,78,1099,False,absence,
+n035w4_h1_k1_L3_s2,A-inrc2-w4,n035w4_h1,35,20,1,3,2,20-22,TR_32,2,277,36,523,True,absence,
+n035w4_h1_k1_L5_s0,A-inrc2-w4,n035w4_h1,35,12,1,5,0,12-16,HN_5,2,555,73,1046,True,absence,
+n035w4_h1_k1_L5_s1,A-inrc2-w4,n035w4_h1,35,20,1,5,1,20-24,HN_4,2,275,36,519,True,absence,
+n035w4_h1_k1_L5_s2,A-inrc2-w4,n035w4_h1,35,7,1,5,2,7-11,NU_6,3,730,104,1294,False,absence,
+n035w4_h1_k1_L7_s0,A-inrc2-w4,n035w4_h1,35,9,1,7,0,9-15,HN_0,3,658,88,1193,True,absence,
+n035w4_h1_k1_L7_s1,A-inrc2-w4,n035w4_h1,35,11,1,7,1,11-17,NU_14,4,588,78,1094,False,absence,
+n035w4_h1_k1_L7_s2,A-inrc2-w4,n035w4_h1,35,16,1,7,2,16-22,TR_30,5,413,56,760,True,absence,
+n035w4_h1_k2_L1_s0,A-inrc2-w4,n035w4_h1,35,16,2,1,0,16-16,CT_17 CT_25,2,418,56,769,False,absence,
+n035w4_h1_k2_L1_s1,A-inrc2-w4,n035w4_h1,35,9,2,1,1,9-9,CT_19 CT_25,2,663,88,1204,False,absence,
+n035w4_h1_k2_L1_s2,A-inrc2-w4,n035w4_h1,35,20,2,1,2,20-20,NU_9 NU_14,2,278,36,524,False,absence,
+n035w4_h1_k2_L3_s0,A-inrc2-w4,n035w4_h1,35,11,2,3,0,11-13,HN_0 CT_25,2,589,78,1092,True,absence,
+n035w4_h1_k2_L3_s1,A-inrc2-w4,n035w4_h1,35,13,2,3,1,13-15,NU_16 CT_20,4,519,71,951,False,absence,
+n035w4_h1_k2_L3_s2,A-inrc2-w4,n035w4_h1,35,17,2,3,2,17-19,NU_13 NU_14,3,379,50,711,False,absence,
+n035w4_h1_k2_L5_s0,A-inrc2-w4,n035w4_h1,35,17,2,5,0,17-21,NU_15 TR_33,5,375,50,703,True,absence,
+n035w4_h1_k2_L5_s1,A-inrc2-w4,n035w4_h1,35,16,2,5,1,16-20,CT_21 TR_30,6,410,56,753,True,absence,
+n035w4_h1_k2_L5_s2,A-inrc2-w4,n035w4_h1,35,17,2,5,2,17-21,CT_23 CT_27,3,375,50,701,False,absence,
+n035w4_h1_k2_L7_s0,A-inrc2-w4,n035w4_h1,35,16,2,7,0,16-22,HN_2 TR_29,5,406,56,744,True,absence,
+n035w4_h1_k2_L7_s1,A-inrc2-w4,n035w4_h1,35,8,2,7,1,8-14,NU_13 CT_22,6,686,96,1228,False,absence,
+n035w4_h1_k2_L7_s2,A-inrc2-w4,n035w4_h1,35,20,2,7,2,20-26,NU_9 NU_12,8,266,36,504,False,absence,
+n035w4_h1_k3_L1_s0,A-inrc2-w4,n035w4_h1,35,17,3,1,0,17-17,CT_18 CT_25 TR_30,3,382,50,719,True,absence,
+n035w4_h1_k3_L1_s1,A-inrc2-w4,n035w4_h1,35,12,3,1,1,12-12,NU_10 NU_16 CT_20,3,557,73,1050,False,absence,
+n035w4_h1_k3_L1_s2,A-inrc2-w4,n035w4_h1,35,11,3,1,2,11-11,NU_9 CT_18 CT_20,3,592,78,1103,False,absence,
+n035w4_h1_k3_L3_s0,A-inrc2-w4,n035w4_h1,35,14,3,3,0,14-16,NU_7 NU_11 NU_16,7,481,71,856,False,absence,
+n035w4_h1_k3_L3_s1,A-inrc2-w4,n035w4_h1,35,11,3,3,1,11-13,NU_15 NU_16 CT_22,5,586,78,1087,False,absence,
+n035w4_h1_k3_L3_s2,A-inrc2-w4,n035w4_h1,35,15,3,3,2,15-17,HN_1 NU_7 CT_19,7,446,64,809,True,absence,
+n035w4_h1_k3_L5_s0,A-inrc2-w4,n035w4_h1,35,11,3,5,0,11-15,HN_5 NU_16 CT_17,8,580,78,1078,True,absence,
+n035w4_h1_k3_L5_s1,A-inrc2-w4,n035w4_h1,35,7,3,5,1,7-11,HN_4 NU_7 TR_29,11,720,104,1282,True,absence,
+n035w4_h1_k3_L5_s2,A-inrc2-w4,n035w4_h1,35,18,3,5,2,18-22,HN_1 CT_21 TR_29,6,335,46,641,True,absence,
+n035w4_h1_k3_L7_s0,A-inrc2-w4,n035w4_h1,35,11,3,7,0,11-17,HN_5 NU_9 CT_21,10,574,78,1068,True,absence,
+n035w4_h1_k3_L7_s1,A-inrc2-w4,n035w4_h1,35,7,3,7,1,7-13,HN_2 NU_7 NU_9,14,714,104,1267,True,absence,
+n035w4_h1_k3_L7_s2,A-inrc2-w4,n035w4_h1,35,17,3,7,2,17-23,NU_8 TR_29 TR_32,12,364,50,686,True,absence,
+n035w4_h1_req-off1_s0,A-req-off,n035w4_h1,35,19,0,0,0,23-23,NU_11,1,314,39,621,False,req-off,1
+n035w4_h1_req-off2_s0,A-req-off,n035w4_h1,35,17,0,0,0,19-22,HN_2 NU_12,2,383,50,719,True,req-off,2
+n035w4_h1_req-off3_s0,A-req-off,n035w4_h1,35,7,0,0,0,10-27,NU_12 CT_18 TR_30,3,732,104,1297,True,req-off,3
+n035w4_h1_req-shift1_s0,A-req-shift,n035w4_h1,35,20,0,0,0,22-22,,0,279,36,527,False,req-shift,1
+n035w4_h1_req-shift2_s0,A-req-shift,n035w4_h1,35,20,0,0,0,23-26,,0,278,36,525,False,req-shift,2
+n035w4_h1_req-shift3_s0,A-req-shift,n035w4_h1,35,14,0,0,0,14-18,,0,487,71,864,False,req-shift,3
+n035w4_h1_req-weekend1_s0,A-req-weekend,n035w4_h1,35,18,0,0,0,26-27,TR_30,2,348,46,667,True,req-weekend,1
+n035w4_h1_req-weekend2_s0,A-req-weekend,n035w4_h1,35,15,0,0,0,26-27,HN_1 NU_13,4,451,64,812,True,req-weekend,2
+n035w4_h1_req-weekend3_s0,A-req-weekend,n035w4_h1,35,7,0,0,0,19-20,HN_1 NU_14 CT_20,6,729,104,1289,True,req-weekend,3
+n040w4_h0_cap-cons1_s0,A-cap-cons,n040w4_h0,40,12,0,0,0,12-27,,0,640,66,1170,False,cap-cons,1
+n040w4_h0_cap-cons2_s0,A-cap-cons,n040w4_h0,40,18,0,0,0,18-27,,0,400,40,742,False,cap-cons,2
+n040w4_h0_cap-cons3_s0,A-cap-cons,n040w4_h0,40,16,0,0,0,16-27,,0,480,48,856,False,cap-cons,3
+n040w4_h0_cap-night2_s0,A-cap-night,n040w4_h0,40,13,0,0,0,13-27,,0,600,64,1068,False,cap-night,2
+n040w4_h0_cap-night3_s0,A-cap-night,n040w4_h0,40,17,0,0,0,17-27,,0,440,44,800,False,cap-night,3
+n040w4_h0_cap-night4_s0,A-cap-night,n040w4_h0,40,12,0,0,0,12-27,,0,640,66,1170,False,cap-night,4
+n040w4_h0_demand10_s0,A-demand,n040w4_h0,40,14,0,0,0,14-16,,0,560,48,966,False,demand,10
+n040w4_h0_demand20_s0,A-demand,n040w4_h0,40,13,0,0,0,13-15,,0,600,51,1068,False,demand,20
+n040w4_h0_demand5_s0,A-demand,n040w4_h0,40,17,0,0,0,17-19,,0,440,35,800,False,demand,5
+n040w4_h0_k1_L1_s0,A-inrc2-w4,n040w4_h0,40,20,1,1,0,20-20,HN_4,1,319,30,586,True,absence,
+n040w4_h0_k1_L1_s1,A-inrc2-w4,n040w4_h0,40,8,1,1,1,8-8,HN_4,1,799,86,1388,True,absence,
+n040w4_h0_k1_L1_s2,A-inrc2-w4,n040w4_h0,40,19,1,1,2,19-19,CT_26,1,359,34,688,False,absence,
+n040w4_h0_k1_L3_s0,A-inrc2-w4,n040w4_h0,40,17,1,3,0,17-19,NU_14,2,437,44,795,False,absence,
+n040w4_h0_k1_L3_s1,A-inrc2-w4,n040w4_h0,40,17,1,3,1,17-19,TR_36,1,437,44,794,True,absence,
+n040w4_h0_k1_L3_s2,A-inrc2-w4,n040w4_h0,40,15,1,3,2,15-17,NU_17,3,517,56,908,False,absence,
+n040w4_h0_k1_L5_s0,A-inrc2-w4,n040w4_h0,40,11,1,5,0,11-15,CT_26,3,675,69,1221,False,absence,
+n040w4_h0_k1_L5_s1,A-inrc2-w4,n040w4_h0,40,19,1,5,1,19-23,CT_22,2,355,34,680,False,absence,
+n040w4_h0_k1_L5_s2,A-inrc2-w4,n040w4_h0,40,12,1,5,2,12-16,NU_9,1,635,66,1159,False,absence,
+n040w4_h0_k1_L7_s0,A-inrc2-w4,n040w4_h0,40,7,1,7,0,7-13,NU_8,3,833,92,1434,False,absence,
+n040w4_h0_k1_L7_s1,A-inrc2-w4,n040w4_h0,40,18,1,7,1,18-24,NU_14,5,393,40,731,False,absence,
+n040w4_h0_k1_L7_s2,A-inrc2-w4,n040w4_h0,40,13,1,7,2,13-19,NU_13,5,593,64,1057,False,absence,
+n040w4_h0_k2_L1_s0,A-inrc2-w4,n040w4_h0,40,12,2,1,0,12-12,NU_16 TR_38,2,638,66,1166,True,absence,
+n040w4_h0_k2_L1_s1,A-inrc2-w4,n040w4_h0,40,10,2,1,1,10-10,HN_0 CT_25,2,718,75,1284,True,absence,
+n040w4_h0_k2_L1_s2,A-inrc2-w4,n040w4_h0,40,15,2,1,2,15-15,NU_15 TR_35,2,518,56,909,True,absence,
+n040w4_h0_k2_L3_s0,A-inrc2-w4,n040w4_h0,40,8,2,3,0,8-10,HN_5 CT_18,3,794,86,1380,True,absence,
+n040w4_h0_k2_L3_s1,A-inrc2-w4,n040w4_h0,40,14,2,3,1,14-16,NU_11 NU_17,5,554,61,959,False,absence,
+n040w4_h0_k2_L3_s2,A-inrc2-w4,n040w4_h0,40,11,2,3,2,11-13,HN_4 TR_34,5,674,69,1219,True,absence,
+n040w4_h0_k2_L5_s0,A-inrc2-w4,n040w4_h0,40,9,2,5,0,9-13,HN_0 NU_14,8,750,80,1321,True,absence,
+n040w4_h0_k2_L5_s1,A-inrc2-w4,n040w4_h0,40,13,2,5,1,13-17,CT_30 TR_33,4,590,64,1050,True,absence,
+n040w4_h0_k2_L5_s2,A-inrc2-w4,n040w4_h0,40,19,2,5,2,19-23,NU_10 CT_21,6,350,34,672,False,absence,
+n040w4_h0_k2_L7_s0,A-inrc2-w4,n040w4_h0,40,13,2,7,0,13-19,HN_4 CT_29,10,586,64,1046,True,absence,
+n040w4_h0_k2_L7_s1,A-inrc2-w4,n040w4_h0,40,16,2,7,1,16-22,HN_5 NU_10,8,466,48,832,True,absence,
+n040w4_h0_k2_L7_s2,A-inrc2-w4,n040w4_h0,40,12,2,7,2,12-18,NU_16 CT_23,9,626,66,1147,False,absence,
+n040w4_h0_k3_L1_s0,A-inrc2-w4,n040w4_h0,40,16,3,1,0,16-16,HN_0 NU_11 CT_21,3,477,48,853,True,absence,
+n040w4_h0_k3_L1_s1,A-inrc2-w4,n040w4_h0,40,11,3,1,1,11-11,HN_0 HN_2 NU_9,3,677,69,1227,True,absence,
+n040w4_h0_k3_L1_s2,A-inrc2-w4,n040w4_h0,40,7,3,1,2,7-7,NU_14 TR_32 TR_34,3,837,92,1444,True,absence,
+n040w4_h0_k3_L3_s0,A-inrc2-w4,n040w4_h0,40,8,3,3,0,8-10,NU_9 NU_13 TR_38,5,791,86,1376,True,absence,
+n040w4_h0_k3_L3_s1,A-inrc2-w4,n040w4_h0,40,17,3,3,1,17-19,HN_3 NU_15 CT_28,5,431,44,784,True,absence,
+n040w4_h0_k3_L3_s2,A-inrc2-w4,n040w4_h0,40,10,3,3,2,10-12,HN_4 CT_23 TR_37,4,711,75,1269,True,absence,
+n040w4_h0_k3_L5_s0,A-inrc2-w4,n040w4_h0,40,8,3,5,0,8-12,NU_14 CT_29 TR_38,11,785,86,1367,True,absence,
+n040w4_h0_k3_L5_s1,A-inrc2-w4,n040w4_h0,40,9,3,5,1,9-13,NU_13 CT_26 TR_34,8,745,80,1309,True,absence,
+n040w4_h0_k3_L5_s2,A-inrc2-w4,n040w4_h0,40,20,3,5,2,20-24,HN_1 CT_23 TR_34,8,305,30,563,True,absence,
+n040w4_h0_k3_L7_s0,A-inrc2-w4,n040w4_h0,40,12,3,7,0,12-18,NU_10 CT_25 CT_28,15,619,66,1137,False,absence,
+n040w4_h0_k3_L7_s1,A-inrc2-w4,n040w4_h0,40,9,3,7,1,9-15,HN_1 CT_21 CT_22,10,739,80,1299,True,absence,
+n040w4_h0_k3_L7_s2,A-inrc2-w4,n040w4_h0,40,14,3,7,2,14-20,NU_13 CT_27 TR_38,14,539,61,932,True,absence,
+n040w4_h0_req-off1_s0,A-req-off,n040w4_h0,40,7,0,0,0,9-9,CT_23,1,839,92,1446,False,req-off,1
+n040w4_h0_req-off2_s0,A-req-off,n040w4_h0,40,9,0,0,0,9-21,CT_21 CT_28,2,758,80,1335,False,req-off,2
+n040w4_h0_req-off3_s0,A-req-off,n040w4_h0,40,17,0,0,0,19-23,NU_6 NU_8 CT_28,3,437,44,796,False,req-off,3
+n040w4_h0_req-shift1_s0,A-req-shift,n040w4_h0,40,8,0,0,0,20-20,,0,799,86,1387,False,req-shift,1
+n040w4_h0_req-shift2_s0,A-req-shift,n040w4_h0,40,17,0,0,0,18-26,,0,438,44,797,False,req-shift,2
+n040w4_h0_req-shift3_s0,A-req-shift,n040w4_h0,40,7,0,0,0,8-23,,0,837,92,1444,False,req-shift,3
+n040w4_h0_req-weekend1_s0,A-req-weekend,n040w4_h0,40,8,0,0,0,19-20,HN_2,2,798,86,1385,True,req-weekend,1
+n040w4_h0_req-weekend2_s0,A-req-weekend,n040w4_h0,40,16,0,0,0,19-20,NU_8 NU_14,4,476,48,848,False,req-weekend,2
+n040w4_h0_req-weekend3_s0,A-req-weekend,n040w4_h0,40,12,0,0,0,26-27,HN_4 HN_5 NU_9,6,634,66,1158,True,req-weekend,3
+n040w4_h1_cap-cons1_s0,A-cap-cons,n040w4_h1,40,12,0,0,0,12-27,,0,640,69,1173,False,cap-cons,1
+n040w4_h1_cap-cons2_s0,A-cap-cons,n040w4_h1,40,10,0,0,0,10-27,,0,720,80,1287,False,cap-cons,2
+n040w4_h1_cap-cons3_s0,A-cap-cons,n040w4_h1,40,20,0,0,0,20-27,,0,320,31,584,False,cap-cons,3
+n040w4_h1_cap-night2_s0,A-cap-night,n040w4_h1,40,7,0,0,0,7-27,,0,840,98,1456,False,cap-night,2
+n040w4_h1_cap-night3_s0,A-cap-night,n040w4_h1,40,8,0,0,0,8-27,,0,800,92,1398,False,cap-night,3
+n040w4_h1_cap-night4_s0,A-cap-night,n040w4_h1,40,12,0,0,0,12-27,,0,640,69,1173,False,cap-night,4
+n040w4_h1_demand10_s0,A-demand,n040w4_h1,40,18,0,0,0,18-20,,0,400,31,746,False,demand,10
+n040w4_h1_demand20_s0,A-demand,n040w4_h1,40,11,0,0,0,11-13,,0,680,71,1230,False,demand,20
+n040w4_h1_demand5_s0,A-demand,n040w4_h1,40,17,0,0,0,17-19,,0,440,37,803,False,demand,5
+n040w4_h1_k1_L1_s0,A-inrc2-w4,n040w4_h1,40,19,1,1,0,19-19,NU_6,1,359,33,687,False,absence,
+n040w4_h1_k1_L1_s1,A-inrc2-w4,n040w4_h1,40,16,1,1,1,16-16,NU_15,1,479,52,856,False,absence,
+n040w4_h1_k1_L1_s2,A-inrc2-w4,n040w4_h1,40,7,1,1,2,7-7,TR_35,1,839,98,1455,True,absence,
+n040w4_h1_k1_L3_s0,A-inrc2-w4,n040w4_h1,40,18,1,3,0,18-20,TR_39,3,397,34,741,True,absence,
+n040w4_h1_k1_L3_s1,A-inrc2-w4,n040w4_h1,40,9,1,3,1,9-11,TR_33,3,757,86,1340,True,absence,
+n040w4_h1_k1_L3_s2,A-inrc2-w4,n040w4_h1,40,9,1,3,2,9-11,TR_38,1,757,86,1338,True,absence,
+n040w4_h1_k1_L5_s0,A-inrc2-w4,n040w4_h1,40,9,1,5,0,9-13,HN_4,3,755,86,1334,True,absence,
+n040w4_h1_k1_L5_s1,A-inrc2-w4,n040w4_h1,40,19,1,5,1,19-23,NU_11,2,355,33,679,False,absence,
+n040w4_h1_k1_L5_s2,A-inrc2-w4,n040w4_h1,40,13,1,5,2,13-17,CT_25,4,595,68,1061,False,absence,
+n040w4_h1_k1_L7_s0,A-inrc2-w4,n040w4_h1,40,13,1,7,0,13-19,TR_38,4,593,68,1056,True,absence,
+n040w4_h1_k1_L7_s1,A-inrc2-w4,n040w4_h1,40,20,1,7,1,20-26,CT_25,5,313,31,573,False,absence,
+n040w4_h1_k1_L7_s2,A-inrc2-w4,n040w4_h1,40,10,1,7,2,10-16,TR_33,3,713,80,1274,True,absence,
+n040w4_h1_k2_L1_s0,A-inrc2-w4,n040w4_h1,40,19,2,1,0,19-19,CT_27 TR_35,2,358,33,685,True,absence,
+n040w4_h1_k2_L1_s1,A-inrc2-w4,n040w4_h1,40,8,2,1,1,8-8,CT_21 TR_36,2,798,92,1396,True,absence,
+n040w4_h1_k2_L1_s2,A-inrc2-w4,n040w4_h1,40,10,2,1,2,10-10,CT_24 CT_26,2,718,80,1285,False,absence,
+n040w4_h1_k2_L3_s0,A-inrc2-w4,n040w4_h1,40,7,2,3,0,7-9,NU_15 CT_21,3,834,98,1447,False,absence,
+n040w4_h1_k2_L3_s1,A-inrc2-w4,n040w4_h1,40,11,2,3,1,11-13,NU_8 CT_28,3,674,75,1217,False,absence,
+n040w4_h1_k2_L3_s2,A-inrc2-w4,n040w4_h1,40,7,2,3,2,7-9,HN_3 CT_30,4,834,98,1448,True,absence,
+n040w4_h1_k2_L5_s0,A-inrc2-w4,n040w4_h1,40,18,2,5,0,18-22,HN_5 CT_28,9,390,34,731,True,absence,
+n040w4_h1_k2_L5_s1,A-inrc2-w4,n040w4_h1,40,12,2,5,1,12-16,NU_8 CT_25,8,630,69,1157,False,absence,
+n040w4_h1_k2_L5_s2,A-inrc2-w4,n040w4_h1,40,8,2,5,2,8-12,NU_11 TR_35,7,790,92,1383,True,absence,
+n040w4_h1_k2_L7_s0,A-inrc2-w4,n040w4_h1,40,16,2,7,0,16-22,NU_8 CT_24,10,466,52,835,False,absence,
+n040w4_h1_k2_L7_s1,A-inrc2-w4,n040w4_h1,40,8,2,7,1,8-14,NU_17 TR_34,6,786,92,1372,True,absence,
+n040w4_h1_k2_L7_s2,A-inrc2-w4,n040w4_h1,40,9,2,7,2,9-15,HN_3 TR_33,8,746,86,1319,True,absence,
+n040w4_h1_k3_L1_s0,A-inrc2-w4,n040w4_h1,40,8,3,1,0,8-8,NU_16 TR_32 TR_33,3,797,92,1395,True,absence,
+n040w4_h1_k3_L1_s1,A-inrc2-w4,n040w4_h1,40,15,3,1,1,15-15,NU_17 CT_18 CT_28,3,517,58,908,False,absence,
+n040w4_h1_k3_L1_s2,A-inrc2-w4,n040w4_h1,40,11,3,1,2,11-11,NU_13 CT_23 CT_26,3,677,75,1227,False,absence,
+n040w4_h1_k3_L3_s0,A-inrc2-w4,n040w4_h1,40,13,3,3,0,13-15,NU_10 NU_13 NU_16,6,591,68,1053,False,absence,
+n040w4_h1_k3_L3_s1,A-inrc2-w4,n040w4_h1,40,14,3,3,1,14-16,NU_8 NU_12 CT_24,7,551,66,953,False,absence,
+n040w4_h1_k3_L3_s2,A-inrc2-w4,n040w4_h1,40,18,3,3,2,18-20,NU_15 TR_35 TR_39,6,391,34,728,True,absence,
+n040w4_h1_k3_L5_s0,A-inrc2-w4,n040w4_h1,40,10,3,5,0,10-14,NU_9 CT_20 CT_24,6,705,80,1257,False,absence,
+n040w4_h1_k3_L5_s1,A-inrc2-w4,n040w4_h1,40,15,3,5,1,15-19,NU_9 CT_21 TR_37,8,505,58,886,True,absence,
+n040w4_h1_k3_L5_s2,A-inrc2-w4,n040w4_h1,40,8,3,5,2,8-12,NU_13 NU_14 CT_19,10,785,92,1375,False,absence,
+n040w4_h1_k3_L7_s0,A-inrc2-w4,n040w4_h1,40,19,3,7,0,19-25,HN_4 CT_31 TR_34,12,339,33,653,True,absence,
+n040w4_h1_k3_L7_s1,A-inrc2-w4,n040w4_h1,40,11,3,7,1,11-17,NU_14 CT_31 TR_33,11,659,75,1193,True,absence,
+n040w4_h1_k3_L7_s2,A-inrc2-w4,n040w4_h1,40,19,3,7,2,19-25,NU_9 NU_17 TR_39,14,339,33,655,True,absence,
+n040w4_h1_req-off1_s0,A-req-off,n040w4_h1,40,10,0,0,0,13-13,CT_24,1,719,80,1285,False,req-off,1
+n040w4_h1_req-off2_s0,A-req-off,n040w4_h1,40,15,0,0,0,17-24,NU_11 CT_23,2,518,58,909,False,req-off,2
+n040w4_h1_req-off3_s0,A-req-off,n040w4_h1,40,10,0,0,0,11-24,NU_12 NU_13 TR_35,3,717,80,1284,True,req-off,3
+n040w4_h1_req-shift1_s0,A-req-shift,n040w4_h1,40,7,0,0,0,23-23,,0,839,98,1455,False,req-shift,1
+n040w4_h1_req-shift2_s0,A-req-shift,n040w4_h1,40,15,0,0,0,18-25,,0,518,58,909,False,req-shift,2
+n040w4_h1_req-shift3_s0,A-req-shift,n040w4_h1,40,17,0,0,0,20-26,,0,437,43,798,False,req-shift,3
+n040w4_h1_req-weekend1_s0,A-req-weekend,n040w4_h1,40,19,0,0,0,19-20,NU_14,2,358,33,685,False,req-weekend,1
+n040w4_h1_req-weekend2_s0,A-req-weekend,n040w4_h1,40,20,0,0,0,26-27,CT_29 CT_31,4,316,31,576,False,req-weekend,2
+n040w4_h1_req-weekend3_s0,A-req-weekend,n040w4_h1,40,14,0,0,0,19-20,NU_8 NU_14 CT_27,6,554,66,952,False,req-weekend,3
+n050w4_h0_cap-cons1_s0,A-cap-cons,n050w4_h0,50,13,0,0,0,13-27,,0,750,109,1341,False,cap-cons,1
+n050w4_h0_cap-cons2_s0,A-cap-cons,n050w4_h0,50,18,0,0,0,18-27,,0,500,75,936,False,cap-cons,2
+n050w4_h0_cap-cons3_s0,A-cap-cons,n050w4_h0,50,11,0,0,0,11-27,,0,850,122,1542,False,cap-cons,3
+n050w4_h0_cap-night2_s0,A-cap-night,n050w4_h0,50,8,0,0,0,8-27,,0,1000,150,1749,False,cap-night,2
+n050w4_h0_cap-night3_s0,A-cap-night,n050w4_h0,50,17,0,0,0,17-27,,0,550,84,1006,False,cap-night,3
+n050w4_h0_cap-night4_s0,A-cap-night,n050w4_h0,50,8,0,0,0,8-27,,0,1000,150,1749,False,cap-night,4
+n050w4_h0_demand10_s0,A-demand,n050w4_h0,50,10,0,0,0,10-12,,0,900,116,1612,False,demand,10
+n050w4_h0_demand20_s0,A-demand,n050w4_h0,50,20,0,0,0,20-22,,0,400,44,738,False,demand,20
+n050w4_h0_demand5_s0,A-demand,n050w4_h0,50,16,0,0,0,16-18,,0,600,73,1070,False,demand,5
+n050w4_h0_k1_L1_s0,A-inrc2-w4,n050w4_h0,50,12,1,1,0,12-12,HN_0,1,799,112,1469,True,absence,
+n050w4_h0_k1_L1_s1,A-inrc2-w4,n050w4_h0,50,11,1,1,1,11-11,TR_41,1,849,122,1541,True,absence,
+n050w4_h0_k1_L1_s2,A-inrc2-w4,n050w4_h0,50,16,1,1,2,16-16,HN_4,1,599,90,1069,True,absence,
+n050w4_h0_k1_L3_s0,A-inrc2-w4,n050w4_h0,50,8,1,3,0,8-10,HN_5,2,997,150,1745,True,absence,
+n050w4_h0_k1_L3_s1,A-inrc2-w4,n050w4_h0,50,8,1,3,1,8-10,TR_45,3,997,150,1746,True,absence,
+n050w4_h0_k1_L3_s2,A-inrc2-w4,n050w4_h0,50,19,1,3,2,19-21,NU_23,1,447,65,860,False,absence,
+n050w4_h0_k1_L5_s0,A-inrc2-w4,n050w4_h0,50,9,1,5,0,9-13,TR_43,3,945,141,1672,True,absence,
+n050w4_h0_k1_L5_s1,A-inrc2-w4,n050w4_h0,50,11,1,5,1,11-15,NU_7,3,845,122,1533,False,absence,
+n050w4_h0_k1_L5_s2,A-inrc2-w4,n050w4_h0,50,17,1,5,2,17-21,NU_8,2,545,84,996,False,absence,
+n050w4_h0_k1_L7_s0,A-inrc2-w4,n050w4_h0,50,7,1,7,0,7-13,HN_2,2,1043,158,1803,True,absence,
+n050w4_h0_k1_L7_s1,A-inrc2-w4,n050w4_h0,50,15,1,7,1,15-21,CT_32,5,643,99,1129,False,absence,
+n050w4_h0_k1_L7_s2,A-inrc2-w4,n050w4_h0,50,9,1,7,2,9-15,NU_7,3,943,141,1668,False,absence,
+n050w4_h0_k2_L1_s0,A-inrc2-w4,n050w4_h0,50,7,2,1,0,7-7,HN_4 NU_12,2,1048,158,1815,True,absence,
+n050w4_h0_k2_L1_s1,A-inrc2-w4,n050w4_h0,50,20,2,1,1,20-20,CT_30 CT_35,2,398,59,734,False,absence,
+n050w4_h0_k2_L1_s2,A-inrc2-w4,n050w4_h0,50,7,2,1,2,7-7,CT_29 CT_33,2,1048,158,1815,False,absence,
+n050w4_h0_k2_L3_s0,A-inrc2-w4,n050w4_h0,50,13,2,3,0,13-15,NU_22 CT_31,4,744,109,1331,False,absence,
+n050w4_h0_k2_L3_s1,A-inrc2-w4,n050w4_h0,50,11,2,3,1,11-13,HN_1 CT_30,4,844,122,1530,True,absence,
+n050w4_h0_k2_L3_s2,A-inrc2-w4,n050w4_h0,50,9,2,3,2,9-11,CT_28 TR_45,5,944,141,1674,True,absence,
+n050w4_h0_k2_L5_s0,A-inrc2-w4,n050w4_h0,50,18,2,5,0,18-22,CT_29 TR_42,6,490,75,918,True,absence,
+n050w4_h0_k2_L5_s1,A-inrc2-w4,n050w4_h0,50,8,2,5,1,8-12,NU_14 NU_17,6,990,150,1733,False,absence,
+n050w4_h0_k2_L5_s2,A-inrc2-w4,n050w4_h0,50,20,2,5,2,20-24,HN_1 CT_35,6,390,59,722,True,absence,
+n050w4_h0_k2_L7_s0,A-inrc2-w4,n050w4_h0,50,7,2,7,0,7-13,NU_18 CT_30,4,1036,158,1789,False,absence,
+n050w4_h0_k2_L7_s1,A-inrc2-w4,n050w4_h0,50,7,2,7,1,7-13,NU_10 NU_13,9,1036,158,1794,False,absence,
+n050w4_h0_k2_L7_s2,A-inrc2-w4,n050w4_h0,50,11,2,7,2,11-17,HN_1 TR_49,8,836,122,1518,True,absence,
+n050w4_h0_k3_L1_s0,A-inrc2-w4,n050w4_h0,50,15,3,1,0,15-15,NU_9 NU_10 CT_33,3,647,99,1137,False,absence,
+n050w4_h0_k3_L1_s1,A-inrc2-w4,n050w4_h0,50,20,3,1,1,20-20,HN_1 NU_15 TR_46,3,397,59,732,True,absence,
+n050w4_h0_k3_L1_s2,A-inrc2-w4,n050w4_h0,50,9,3,1,2,9-9,NU_10 NU_27 TR_40,3,947,141,1678,True,absence,
+n050w4_h0_k3_L3_s0,A-inrc2-w4,n050w4_h0,50,16,3,3,0,16-18,NU_6 TR_40 TR_47,5,591,90,1057,True,absence,
+n050w4_h0_k3_L3_s1,A-inrc2-w4,n050w4_h0,50,10,3,3,1,10-12,NU_17 CT_33 TR_49,4,891,132,1595,True,absence,
+n050w4_h0_k3_L3_s2,A-inrc2-w4,n050w4_h0,50,13,3,3,2,13-15,NU_27 CT_29 TR_49,5,741,109,1325,True,absence,
+n050w4_h0_k3_L5_s0,A-inrc2-w4,n050w4_h0,50,8,3,5,0,8-12,HN_3 NU_11 NU_26,9,985,150,1725,True,absence,
+n050w4_h0_k3_L5_s1,A-inrc2-w4,n050w4_h0,50,18,3,5,1,18-22,NU_9 NU_16 TR_46,9,485,75,909,True,absence,
+n050w4_h0_k3_L5_s2,A-inrc2-w4,n050w4_h0,50,15,3,5,2,15-19,HN_0 NU_12 TR_42,8,635,99,1115,True,absence,
+n050w4_h0_k3_L7_s0,A-inrc2-w4,n050w4_h0,50,7,3,7,0,7-13,NU_7 NU_14 NU_23,12,1029,158,1781,False,absence,
+n050w4_h0_k3_L7_s1,A-inrc2-w4,n050w4_h0,50,10,3,7,1,10-16,HN_0 HN_4 NU_8,14,879,132,1578,True,absence,
+n050w4_h0_k3_L7_s2,A-inrc2-w4,n050w4_h0,50,7,3,7,2,7-13,NU_16 NU_17 CT_37,10,1029,158,1779,False,absence,
+n050w4_h0_req-off1_s0,A-req-off,n050w4_h0,50,14,0,0,0,23-23,NU_18,1,699,106,1210,False,req-off,1
+n050w4_h0_req-off2_s0,A-req-off,n050w4_h0,50,20,0,0,0,22-22,NU_21 CT_38,2,398,59,736,False,req-off,2
+n050w4_h0_req-off3_s0,A-req-off,n050w4_h0,50,13,0,0,0,19-23,NU_12 NU_19 CT_32,3,747,109,1336,False,req-off,3
+n050w4_h0_req-shift1_s0,A-req-shift,n050w4_h0,50,14,0,0,0,20-20,,0,699,106,1209,False,req-shift,1
+n050w4_h0_req-shift2_s0,A-req-shift,n050w4_h0,50,16,0,0,0,20-22,,0,598,90,1067,False,req-shift,2
+n050w4_h0_req-shift3_s0,A-req-shift,n050w4_h0,50,11,0,0,0,14-24,,0,847,122,1538,False,req-shift,3
+n050w4_h0_req-weekend1_s0,A-req-weekend,n050w4_h0,50,13,0,0,0,26-27,HN_1,2,748,109,1337,True,req-weekend,1
+n050w4_h0_req-weekend2_s0,A-req-weekend,n050w4_h0,50,11,0,0,0,26-27,NU_10 NU_11,4,846,122,1534,False,req-weekend,2
+n050w4_h0_req-weekend3_s0,A-req-weekend,n050w4_h0,50,20,0,0,0,26-27,NU_12 CT_35 TR_40,6,394,59,726,True,req-weekend,3
+n050w4_h1_cap-cons1_s0,A-cap-cons,n050w4_h1,50,11,0,0,0,11-27,,0,850,107,1548,False,cap-cons,1
+n050w4_h1_cap-cons2_s0,A-cap-cons,n050w4_h1,50,13,0,0,0,13-27,,0,750,98,1343,False,cap-cons,2
+n050w4_h1_cap-cons3_s0,A-cap-cons,n050w4_h1,50,13,0,0,0,13-27,,0,750,98,1343,False,cap-cons,3
+n050w4_h1_cap-night2_s0,A-cap-night,n050w4_h1,50,13,0,0,0,13-27,,0,750,98,1343,False,cap-night,2
+n050w4_h1_cap-night3_s0,A-cap-night,n050w4_h1,50,16,0,0,0,16-27,,0,600,83,1069,False,cap-night,3
+n050w4_h1_cap-night4_s0,A-cap-night,n050w4_h1,50,14,0,0,0,14-27,,0,700,97,1210,False,cap-night,4
+n050w4_h1_demand10_s0,A-demand,n050w4_h1,50,8,0,0,0,8-10,,0,1000,114,1743,False,demand,10
+n050w4_h1_demand20_s0,A-demand,n050w4_h1,50,11,0,0,0,11-13,,0,850,100,1548,False,demand,20
+n050w4_h1_demand5_s0,A-demand,n050w4_h1,50,7,0,0,0,7-9,,0,1050,123,1808,False,demand,5
+n050w4_h1_k1_L1_s0,A-inrc2-w4,n050w4_h1,50,20,1,1,0,20-20,NU_14,1,399,49,737,False,absence,
+n050w4_h1_k1_L1_s1,A-inrc2-w4,n050w4_h1,50,11,1,1,1,11-11,NU_11,1,849,107,1547,False,absence,
+n050w4_h1_k1_L1_s2,A-inrc2-w4,n050w4_h1,50,10,1,1,2,10-10,NU_16,1,899,115,1611,False,absence,
+n050w4_h1_k1_L3_s0,A-inrc2-w4,n050w4_h1,50,14,1,3,0,14-16,NU_19,3,697,97,1207,False,absence,
+n050w4_h1_k1_L3_s1,A-inrc2-w4,n050w4_h1,50,14,1,3,1,14-16,HN_5,3,697,97,1207,True,absence,
+n050w4_h1_k1_L3_s2,A-inrc2-w4,n050w4_h1,50,10,1,3,2,10-12,CT_37,1,897,115,1606,False,absence,
+n050w4_h1_k1_L5_s0,A-inrc2-w4,n050w4_h1,50,19,1,5,0,19-23,TR_48,2,445,53,862,True,absence,
+n050w4_h1_k1_L5_s1,A-inrc2-w4,n050w4_h1,50,11,1,5,1,11-15,CT_28,3,845,107,1539,False,absence,
+n050w4_h1_k1_L5_s2,A-inrc2-w4,n050w4_h1,50,17,1,5,2,17-21,TR_48,3,545,72,995,True,absence,
+n050w4_h1_k1_L7_s0,A-inrc2-w4,n050w4_h1,50,9,1,7,0,9-15,NU_10,5,943,127,1665,False,absence,
+n050w4_h1_k1_L7_s1,A-inrc2-w4,n050w4_h1,50,13,1,7,1,13-19,TR_46,3,743,98,1330,True,absence,
+n050w4_h1_k1_L7_s2,A-inrc2-w4,n050w4_h1,50,18,1,7,2,18-24,NU_27,4,493,64,927,False,absence,
+n050w4_h1_k2_L1_s0,A-inrc2-w4,n050w4_h1,50,11,2,1,0,11-11,NU_6 CT_31,2,848,107,1546,False,absence,
+n050w4_h1_k2_L1_s1,A-inrc2-w4,n050w4_h1,50,14,2,1,1,14-14,NU_8 CT_31,2,698,97,1208,False,absence,
+n050w4_h1_k2_L1_s2,A-inrc2-w4,n050w4_h1,50,11,2,1,2,11-11,NU_15 CT_31,2,848,107,1546,False,absence,
+n050w4_h1_k2_L3_s0,A-inrc2-w4,n050w4_h1,50,15,2,3,0,15-17,HN_2 NU_24,2,644,88,1129,True,absence,
+n050w4_h1_k2_L3_s1,A-inrc2-w4,n050w4_h1,50,7,2,3,1,7-9,NU_7 CT_37,5,1044,147,1801,False,absence,
+n050w4_h1_k2_L3_s2,A-inrc2-w4,n050w4_h1,50,15,2,3,2,15-17,NU_24 CT_35,4,644,88,1131,False,absence,
+n050w4_h1_k2_L5_s0,A-inrc2-w4,n050w4_h1,50,13,2,5,0,13-17,HN_3 CT_38,7,740,98,1328,True,absence,
+n050w4_h1_k2_L5_s1,A-inrc2-w4,n050w4_h1,50,10,2,5,1,10-14,HN_1 NU_20,7,890,115,1595,True,absence,
+n050w4_h1_k2_L5_s2,A-inrc2-w4,n050w4_h1,50,15,2,5,2,15-19,NU_10 CT_34,8,640,88,1125,False,absence,
+n050w4_h1_k2_L7_s0,A-inrc2-w4,n050w4_h1,50,17,2,7,0,17-23,NU_22 NU_25,9,536,72,981,False,absence,
+n050w4_h1_k2_L7_s1,A-inrc2-w4,n050w4_h1,50,13,2,7,1,13-19,NU_9 TR_46,6,736,98,1317,True,absence,
+n050w4_h1_k2_L7_s2,A-inrc2-w4,n050w4_h1,50,9,2,7,2,9-15,CT_35 TR_45,8,936,127,1652,True,absence,
+n050w4_h1_k3_L1_s0,A-inrc2-w4,n050w4_h1,50,11,3,1,0,11-11,NU_17 NU_27 TR_43,3,847,107,1545,True,absence,
+n050w4_h1_k3_L1_s1,A-inrc2-w4,n050w4_h1,50,8,3,1,1,8-8,NU_15 CT_38 TR_44,3,997,135,1740,True,absence,
+n050w4_h1_k3_L1_s2,A-inrc2-w4,n050w4_h1,50,17,3,1,2,17-17,NU_12 TR_47 TR_49,3,547,72,1001,True,absence,
+n050w4_h1_k3_L3_s0,A-inrc2-w4,n050w4_h1,50,20,3,3,0,20-22,CT_33 CT_37 TR_43,7,391,49,725,True,absence,
+n050w4_h1_k3_L3_s1,A-inrc2-w4,n050w4_h1,50,9,3,3,1,9-11,NU_8 NU_18 CT_35,4,941,127,1662,False,absence,
+n050w4_h1_k3_L3_s2,A-inrc2-w4,n050w4_h1,50,12,3,3,2,12-14,HN_4 NU_8 NU_10,6,791,102,1460,True,absence,
+n050w4_h1_k3_L5_s0,A-inrc2-w4,n050w4_h1,50,10,3,5,0,10-14,NU_12 CT_31 CT_35,8,885,115,1584,False,absence,
+n050w4_h1_k3_L5_s1,A-inrc2-w4,n050w4_h1,50,19,3,5,1,19-23,NU_23 NU_26 TR_45,9,435,53,845,True,absence,
+n050w4_h1_k3_L5_s2,A-inrc2-w4,n050w4_h1,50,16,3,5,2,16-20,NU_12 NU_18 NU_24,8,585,83,1041,False,absence,
+n050w4_h1_k3_L7_s0,A-inrc2-w4,n050w4_h1,50,12,3,7,0,12-18,NU_24 TR_43 TR_49,8,779,102,1438,True,absence,
+n050w4_h1_k3_L7_s1,A-inrc2-w4,n050w4_h1,50,15,3,7,1,15-21,NU_7 CT_33 TR_42,11,629,88,1102,True,absence,
+n050w4_h1_k3_L7_s2,A-inrc2-w4,n050w4_h1,50,8,3,7,2,8-14,HN_1 NU_18 TR_42,9,979,135,1704,True,absence,
+n050w4_h1_req-off1_s0,A-req-off,n050w4_h1,50,19,0,0,0,25-25,CT_37,1,449,53,871,False,req-off,1
+n050w4_h1_req-off2_s0,A-req-off,n050w4_h1,50,13,0,0,0,23-27,NU_7 CT_32,2,748,98,1340,False,req-off,2
+n050w4_h1_req-off3_s0,A-req-off,n050w4_h1,50,20,0,0,0,22-27,NU_25 CT_29 TR_40,3,397,49,735,True,req-off,3
+n050w4_h1_req-shift1_s0,A-req-shift,n050w4_h1,50,14,0,0,0,25-25,,0,699,97,1209,False,req-shift,1
+n050w4_h1_req-shift2_s0,A-req-shift,n050w4_h1,50,11,0,0,0,16-23,,0,848,107,1546,False,req-shift,2
+n050w4_h1_req-shift3_s0,A-req-shift,n050w4_h1,50,18,0,0,0,20-26,,0,497,64,934,False,req-shift,3
+n050w4_h1_req-weekend1_s0,A-req-weekend,n050w4_h1,50,8,0,0,0,19-20,TR_45,2,998,135,1739,True,req-weekend,1
+n050w4_h1_req-weekend2_s0,A-req-weekend,n050w4_h1,50,13,0,0,0,19-20,CT_31 CT_32,4,746,98,1335,False,req-weekend,2
+n050w4_h1_req-weekend3_s0,A-req-weekend,n050w4_h1,50,12,0,0,0,26-27,HN_1 NU_25 CT_32,6,794,102,1466,True,req-weekend,3
+n060w4_h0_cap-cons1_s0,A-cap-cons,n060w4_h0,60,13,0,0,0,13-27,,0,900,121,1674,False,cap-cons,1
+n060w4_h0_cap-cons2_s0,A-cap-cons,n060w4_h0,60,18,0,0,0,18-27,,0,600,81,1163,False,cap-cons,2
+n060w4_h0_cap-cons3_s0,A-cap-cons,n060w4_h0,60,20,0,0,0,20-27,,0,480,66,915,False,cap-cons,3
+n060w4_h0_cap-night2_s0,A-cap-night,n060w4_h0,60,8,0,0,0,8-27,,0,1200,166,2185,False,cap-night,2
+n060w4_h0_cap-night3_s0,A-cap-night,n060w4_h0,60,10,0,0,0,10-27,,0,1080,147,2010,False,cap-night,3
+n060w4_h0_cap-night4_s0,A-cap-night,n060w4_h0,60,17,0,0,0,17-27,,0,660,88,1253,False,cap-night,4
+n060w4_h0_demand10_s0,A-demand,n060w4_h0,60,17,0,0,0,17-19,,0,660,74,1253,False,demand,10
+n060w4_h0_demand20_s0,A-demand,n060w4_h0,60,13,0,0,0,13-15,,0,900,106,1674,False,demand,20
+n060w4_h0_demand5_s0,A-demand,n060w4_h0,60,11,0,0,0,11-13,,0,1020,124,1922,False,demand,5
+n060w4_h0_k1_L1_s0,A-inrc2-w4,n060w4_h0,60,7,1,1,0,7-7,CT_50,1,1259,179,2270,False,absence,
+n060w4_h0_k1_L1_s1,A-inrc2-w4,n060w4_h0,60,17,1,1,1,17-17,NU_31,1,659,88,1252,False,absence,
+n060w4_h0_k1_L1_s2,A-inrc2-w4,n060w4_h0,60,13,1,1,2,13-13,HN_1,1,899,121,1672,True,absence,
+n060w4_h0_k1_L3_s0,A-inrc2-w4,n060w4_h0,60,16,1,3,0,16-18,CT_39,3,717,99,1339,False,absence,
+n060w4_h0_k1_L3_s1,A-inrc2-w4,n060w4_h0,60,8,1,3,1,8-10,HN_3,1,1197,166,2180,True,absence,
+n060w4_h0_k1_L3_s2,A-inrc2-w4,n060w4_h0,60,14,1,3,2,14-16,CT_44,3,837,117,1512,False,absence,
+n060w4_h0_k1_L5_s0,A-inrc2-w4,n060w4_h0,60,20,1,5,0,20-24,NU_7,3,475,66,907,False,absence,
+n060w4_h0_k1_L5_s1,A-inrc2-w4,n060w4_h0,60,13,1,5,1,13-17,NU_35,4,895,121,1667,False,absence,
+n060w4_h0_k1_L5_s2,A-inrc2-w4,n060w4_h0,60,8,1,5,2,8-12,NU_23,2,1195,166,2176,False,absence,
+n060w4_h0_k1_L7_s0,A-inrc2-w4,n060w4_h0,60,15,1,7,0,15-21,NU_31,4,773,107,1415,False,absence,
+n060w4_h0_k1_L7_s1,A-inrc2-w4,n060w4_h0,60,11,1,7,1,11-17,HN_3,2,1013,139,1908,True,absence,
+n060w4_h0_k1_L7_s2,A-inrc2-w4,n060w4_h0,60,15,1,7,2,15-21,CT_48,2,773,107,1413,False,absence,
+n060w4_h0_k2_L1_s0,A-inrc2-w4,n060w4_h0,60,19,2,1,0,19-19,HN_1 HN_3,2,538,71,1071,True,absence,
+n060w4_h0_k2_L1_s1,A-inrc2-w4,n060w4_h0,60,11,2,1,1,11-11,HN_4 CT_44,2,1018,139,1920,True,absence,
+n060w4_h0_k2_L1_s2,A-inrc2-w4,n060w4_h0,60,20,2,1,2,20-20,NU_30 CT_42,2,478,66,911,False,absence,
+n060w4_h0_k2_L3_s0,A-inrc2-w4,n060w4_h0,60,7,2,3,0,7-9,HN_6 NU_32,5,1254,179,2264,True,absence,
+n060w4_h0_k2_L3_s1,A-inrc2-w4,n060w4_h0,60,19,2,3,1,19-21,HN_3 CT_42,5,534,71,1064,True,absence,
+n060w4_h0_k2_L3_s2,A-inrc2-w4,n060w4_h0,60,16,2,3,2,16-18,NU_7 NU_10,4,714,99,1334,False,absence,
+n060w4_h0_k2_L5_s0,A-inrc2-w4,n060w4_h0,60,12,2,5,0,12-16,NU_25 CT_44,5,950,127,1814,False,absence,
+n060w4_h0_k2_L5_s1,A-inrc2-w4,n060w4_h0,60,17,2,5,1,17-21,NU_10 NU_30,5,650,88,1234,False,absence,
+n060w4_h0_k2_L5_s2,A-inrc2-w4,n060w4_h0,60,11,2,5,2,11-15,NU_12 NU_31,5,1010,139,1903,False,absence,
+n060w4_h0_k2_L7_s0,A-inrc2-w4,n060w4_h0,60,18,2,7,0,18-24,NU_8 NU_9,8,586,81,1139,False,absence,
+n060w4_h0_k2_L7_s1,A-inrc2-w4,n060w4_h0,60,20,2,7,1,20-26,NU_10 CT_51,4,466,66,887,False,absence,
+n060w4_h0_k2_L7_s2,A-inrc2-w4,n060w4_h0,60,11,2,7,2,11-17,NU_28 TR_54,6,1006,139,1896,True,absence,
+n060w4_h0_k3_L1_s0,A-inrc2-w4,n060w4_h0,60,13,3,1,0,13-13,NU_7 NU_16 CT_42,3,897,121,1668,False,absence,
+n060w4_h0_k3_L1_s1,A-inrc2-w4,n060w4_h0,60,20,3,1,1,20-20,NU_17 NU_29 CT_42,3,477,66,909,False,absence,
+n060w4_h0_k3_L1_s2,A-inrc2-w4,n060w4_h0,60,12,3,1,2,12-12,HN_4 NU_26 CT_37,3,957,127,1827,True,absence,
+n060w4_h0_k3_L3_s0,A-inrc2-w4,n060w4_h0,60,18,3,3,0,18-20,NU_20 NU_30 TR_55,7,591,81,1146,True,absence,
+n060w4_h0_k3_L3_s1,A-inrc2-w4,n060w4_h0,60,10,3,3,1,10-12,NU_29 CT_45 TR_54,6,1071,147,1995,True,absence,
+n060w4_h0_k3_L3_s2,A-inrc2-w4,n060w4_h0,60,9,3,3,2,9-11,NU_26 NU_32 TR_53,6,1131,158,2084,True,absence,
+n060w4_h0_k3_L5_s0,A-inrc2-w4,n060w4_h0,60,9,3,5,0,9-13,HN_3 CT_41 CT_44,8,1125,158,2068,True,absence,
+n060w4_h0_k3_L5_s1,A-inrc2-w4,n060w4_h0,60,8,3,5,1,8-12,CT_39 CT_46 TR_53,8,1185,166,2160,True,absence,
+n060w4_h0_k3_L5_s2,A-inrc2-w4,n060w4_h0,60,19,3,5,2,19-23,HN_2 NU_16 NU_29,9,525,71,1048,True,absence,
+n060w4_h0_k3_L7_s0,A-inrc2-w4,n060w4_h0,60,9,3,7,0,9-15,CT_37 CT_44 TR_57,11,1119,158,2059,True,absence,
+n060w4_h0_k3_L7_s1,A-inrc2-w4,n060w4_h0,60,20,3,7,1,20-26,NU_12 NU_14 NU_19,7,459,66,874,False,absence,
+n060w4_h0_k3_L7_s2,A-inrc2-w4,n060w4_h0,60,7,3,7,2,7-13,HN_5 NU_9 CT_38,4,1239,179,2227,True,absence,
+n060w4_h0_req-off1_s0,A-req-off,n060w4_h0,60,19,0,0,0,23-23,NU_19,1,539,71,1074,False,req-off,1
+n060w4_h0_req-off2_s0,A-req-off,n060w4_h0,60,7,0,0,0,23-26,NU_22 TR_59,2,1258,179,2268,True,req-off,2
+n060w4_h0_req-off3_s0,A-req-off,n060w4_h0,60,8,0,0,0,8-12,HN_1 NU_27 NU_28,3,1197,166,2181,True,req-off,3
+n060w4_h0_req-shift1_s0,A-req-shift,n060w4_h0,60,14,0,0,0,15-15,,0,839,117,1514,False,req-shift,1
+n060w4_h0_req-shift2_s0,A-req-shift,n060w4_h0,60,13,0,0,0,18-23,,0,898,121,1672,False,req-shift,2
+n060w4_h0_req-shift3_s0,A-req-shift,n060w4_h0,60,16,0,0,0,16-21,,0,717,99,1339,False,req-shift,3
+n060w4_h0_req-weekend1_s0,A-req-weekend,n060w4_h0,60,7,0,0,0,26-27,NU_29,2,1258,179,2267,False,req-weekend,1
+n060w4_h0_req-weekend2_s0,A-req-weekend,n060w4_h0,60,12,0,0,0,19-20,NU_13 NU_30,4,956,127,1825,False,req-weekend,2
+n060w4_h0_req-weekend3_s0,A-req-weekend,n060w4_h0,60,11,0,0,0,26-27,HN_4 NU_11 CT_50,6,1014,139,1910,True,req-weekend,3
+n060w4_h1_cap-cons1_s0,A-cap-cons,n060w4_h1,60,11,0,0,0,11-27,,0,1020,131,1919,False,cap-cons,1
+n060w4_h1_cap-cons2_s0,A-cap-cons,n060w4_h1,60,19,0,0,0,19-27,,0,540,74,1074,False,cap-cons,2
+n060w4_h1_cap-cons3_s0,A-cap-cons,n060w4_h1,60,8,0,0,0,8-27,,0,1200,163,2177,False,cap-cons,3
+n060w4_h1_cap-night2_s0,A-cap-night,n060w4_h1,60,19,0,0,0,19-27,,0,540,74,1074,False,cap-night,2
+n060w4_h1_cap-night3_s0,A-cap-night,n060w4_h1,60,19,0,0,0,19-27,,0,540,74,1074,False,cap-night,3
+n060w4_h1_cap-night4_s0,A-cap-night,n060w4_h1,60,9,0,0,0,9-27,,0,1140,151,2089,False,cap-night,4
+n060w4_h1_demand10_s0,A-demand,n060w4_h1,60,11,0,0,0,11-13,,0,1020,121,1919,False,demand,10
+n060w4_h1_demand20_s0,A-demand,n060w4_h1,60,12,0,0,0,12-14,,0,960,113,1832,False,demand,20
+n060w4_h1_demand5_s0,A-demand,n060w4_h1,60,15,0,0,0,15-17,,0,780,88,1425,False,demand,5
+n060w4_h1_k1_L1_s0,A-inrc2-w4,n060w4_h1,60,13,1,1,0,13-13,NU_11,1,899,121,1670,False,absence,
+n060w4_h1_k1_L1_s1,A-inrc2-w4,n060w4_h1,60,20,1,1,1,20-20,NU_25,1,479,69,910,False,absence,
+n060w4_h1_k1_L1_s2,A-inrc2-w4,n060w4_h1,60,14,1,1,2,14-14,NU_27,1,839,116,1510,False,absence,
+n060w4_h1_k1_L3_s0,A-inrc2-w4,n060w4_h1,60,16,1,3,0,16-18,CT_40,3,717,96,1338,False,absence,
+n060w4_h1_k1_L3_s1,A-inrc2-w4,n060w4_h1,60,20,1,3,1,20-22,CT_45,1,477,69,906,False,absence,
+n060w4_h1_k1_L3_s2,A-inrc2-w4,n060w4_h1,60,17,1,3,2,17-19,CT_50,2,657,91,1246,False,absence,
+n060w4_h1_k1_L5_s0,A-inrc2-w4,n060w4_h1,60,9,1,5,0,9-13,CT_50,2,1135,151,2079,False,absence,
+n060w4_h1_k1_L5_s1,A-inrc2-w4,n060w4_h1,60,13,1,5,1,13-17,NU_33,2,895,121,1663,False,absence,
+n060w4_h1_k1_L5_s2,A-inrc2-w4,n060w4_h1,60,14,1,5,2,14-18,CT_51,3,835,116,1504,False,absence,
+n060w4_h1_k1_L7_s0,A-inrc2-w4,n060w4_h1,60,18,1,7,0,18-24,NU_35,5,593,79,1151,False,absence,
+n060w4_h1_k1_L7_s1,A-inrc2-w4,n060w4_h1,60,20,1,7,1,20-26,NU_16,3,473,69,899,False,absence,
+n060w4_h1_k1_L7_s2,A-inrc2-w4,n060w4_h1,60,18,1,7,2,18-24,NU_17,1,593,79,1147,False,absence,
+n060w4_h1_k2_L1_s0,A-inrc2-w4,n060w4_h1,60,10,2,1,0,10-10,NU_17 CT_38,2,1078,138,2004,False,absence,
+n060w4_h1_k2_L1_s1,A-inrc2-w4,n060w4_h1,60,18,2,1,1,18-18,NU_34 CT_38,2,598,79,1160,False,absence,
+n060w4_h1_k2_L1_s2,A-inrc2-w4,n060w4_h1,60,19,2,1,2,19-19,NU_20 NU_22,2,538,74,1070,False,absence,
+n060w4_h1_k2_L3_s0,A-inrc2-w4,n060w4_h1,60,9,2,3,0,9-11,NU_26 TR_56,3,1134,151,2080,True,absence,
+n060w4_h1_k2_L3_s1,A-inrc2-w4,n060w4_h1,60,7,2,3,1,7-9,NU_33 CT_51,4,1254,169,2257,False,absence,
+n060w4_h1_k2_L3_s2,A-inrc2-w4,n060w4_h1,60,17,2,3,2,17-19,NU_28 CT_41,4,654,91,1241,False,absence,
+n060w4_h1_k2_L5_s0,A-inrc2-w4,n060w4_h1,60,18,2,5,0,18-22,NU_28 CT_49,4,590,79,1142,False,absence,
+n060w4_h1_k2_L5_s1,A-inrc2-w4,n060w4_h1,60,9,2,5,1,9-13,NU_12 NU_36,3,1130,151,2068,False,absence,
+n060w4_h1_k2_L5_s2,A-inrc2-w4,n060w4_h1,60,12,2,5,2,12-16,NU_18 CT_42,8,950,124,1816,False,absence,
+n060w4_h1_k2_L7_s0,A-inrc2-w4,n060w4_h1,60,10,2,7,0,10-16,HN_1 NU_35,10,1066,138,1984,True,absence,
+n060w4_h1_k2_L7_s1,A-inrc2-w4,n060w4_h1,60,15,2,7,1,15-21,NU_11 NU_12,6,766,107,1399,False,absence,
+n060w4_h1_k2_L7_s2,A-inrc2-w4,n060w4_h1,60,17,2,7,2,17-23,CT_37 TR_58,9,646,91,1228,True,absence,
+n060w4_h1_k3_L1_s0,A-inrc2-w4,n060w4_h1,60,14,3,1,0,14-14,NU_26 NU_35 CT_45,3,837,116,1508,False,absence,
+n060w4_h1_k3_L1_s1,A-inrc2-w4,n060w4_h1,60,9,3,1,1,9-9,NU_17 NU_28 NU_31,3,1137,151,2086,False,absence,
+n060w4_h1_k3_L1_s2,A-inrc2-w4,n060w4_h1,60,15,3,1,2,15-15,HN_2 NU_13 CT_43,3,777,107,1422,True,absence,
+n060w4_h1_k3_L3_s0,A-inrc2-w4,n060w4_h1,60,19,3,3,0,19-21,HN_0 CT_44 CT_48,3,531,74,1053,True,absence,
+n060w4_h1_k3_L3_s1,A-inrc2-w4,n060w4_h1,60,14,3,3,1,14-16,NU_15 NU_17 CT_41,8,831,116,1501,False,absence,
+n060w4_h1_k3_L3_s2,A-inrc2-w4,n060w4_h1,60,19,3,3,2,19-21,NU_13 NU_14 NU_23,3,531,74,1053,False,absence,
+n060w4_h1_k3_L5_s0,A-inrc2-w4,n060w4_h1,60,15,3,5,0,15-19,HN_2 NU_17 TR_58,7,765,107,1399,True,absence,
+n060w4_h1_k3_L5_s1,A-inrc2-w4,n060w4_h1,60,18,3,5,1,18-22,HN_3 NU_16 CT_45,5,585,79,1131,True,absence,
+n060w4_h1_k3_L5_s2,A-inrc2-w4,n060w4_h1,60,7,3,5,2,7-11,HN_4 NU_14 TR_57,10,1245,169,2245,True,absence,
+n060w4_h1_k3_L7_s0,A-inrc2-w4,n060w4_h1,60,9,3,7,0,9-15,NU_16 NU_18 TR_58,10,1119,151,2051,True,absence,
+n060w4_h1_k3_L7_s1,A-inrc2-w4,n060w4_h1,60,16,3,7,1,16-22,NU_28 NU_32 CT_42,10,699,96,1303,False,absence,
+n060w4_h1_k3_L7_s2,A-inrc2-w4,n060w4_h1,60,7,3,7,2,7-13,HN_2 NU_27 CT_42,9,1239,169,2226,True,absence,
+n060w4_h1_req-off1_s0,A-req-off,n060w4_h1,60,11,0,0,0,23-23,NU_36,1,1019,131,1918,False,req-off,1
+n060w4_h1_req-off2_s0,A-req-off,n060w4_h1,60,18,0,0,0,18-26,HN_5 NU_35,2,598,79,1159,True,req-off,2
+n060w4_h1_req-off3_s0,A-req-off,n060w4_h1,60,20,0,0,0,21-25,NU_23 NU_35 CT_37,3,477,69,909,False,req-off,3
+n060w4_h1_req-shift1_s0,A-req-shift,n060w4_h1,60,19,0,0,0,22-22,,0,539,74,1073,False,req-shift,1
+n060w4_h1_req-shift2_s0,A-req-shift,n060w4_h1,60,7,0,0,0,18-22,,0,1258,169,2263,False,req-shift,2
+n060w4_h1_req-shift3_s0,A-req-shift,n060w4_h1,60,17,0,0,0,20-24,,0,657,91,1247,False,req-shift,3
+n060w4_h1_req-weekend1_s0,A-req-weekend,n060w4_h1,60,11,0,0,0,12-13,NU_18,2,1018,131,1915,False,req-weekend,1
+n060w4_h1_req-weekend2_s0,A-req-weekend,n060w4_h1,60,15,0,0,0,26-27,NU_27 CT_39,4,776,107,1417,False,req-weekend,2
+n060w4_h1_req-weekend3_s0,A-req-weekend,n060w4_h1,60,19,0,0,0,26-27,HN_2 NU_28 CT_50,5,534,74,1061,True,req-weekend,3
+n070w4_h0_cap-cons1_s0,A-cap-cons,n070w4_h0,70,18,0,0,0,18-27,,0,700,113,1327,False,cap-cons,1
+n070w4_h0_cap-cons2_s0,A-cap-cons,n070w4_h0,70,10,0,0,0,10-27,,0,1260,205,2278,False,cap-cons,2
+n070w4_h0_cap-cons3_s0,A-cap-cons,n070w4_h0,70,11,0,0,0,11-27,,0,1190,190,2184,False,cap-cons,3
+n070w4_h0_cap-night2_s0,A-cap-night,n070w4_h0,70,19,0,0,0,19-27,,0,630,99,1226,False,cap-night,2
+n070w4_h0_cap-night3_s0,A-cap-night,n070w4_h0,70,9,0,0,0,9-27,,0,1330,218,2373,False,cap-night,3
+n070w4_h0_cap-night4_s0,A-cap-night,n070w4_h0,70,14,0,0,0,14-27,,0,980,171,1703,False,cap-night,4
+n070w4_h0_demand10_s0,A-demand,n070w4_h0,70,11,0,0,0,11-13,,0,1190,176,2184,False,demand,10
+n070w4_h0_demand20_s0,A-demand,n070w4_h0,70,14,0,0,0,14-16,,0,980,146,1703,False,demand,20
+n070w4_h0_demand5_s0,A-demand,n070w4_h0,70,13,0,0,0,13-15,,0,1050,155,1893,False,demand,5
+n070w4_h0_k1_L1_s0,A-inrc2-w4,n070w4_h0,70,17,1,1,0,17-17,CT_46,1,769,126,1425,False,absence,
+n070w4_h0_k1_L1_s1,A-inrc2-w4,n070w4_h0,70,11,1,1,1,11-11,NU_27,1,1189,190,2183,False,absence,
+n070w4_h0_k1_L1_s2,A-inrc2-w4,n070w4_h0,70,17,1,1,2,17-17,TR_60,1,769,126,1425,True,absence,
+n070w4_h0_k1_L3_s0,A-inrc2-w4,n070w4_h0,70,7,1,3,0,7-9,CT_48,3,1467,246,2561,False,absence,
+n070w4_h0_k1_L3_s1,A-inrc2-w4,n070w4_h0,70,18,1,3,1,18-20,NU_32,3,697,113,1322,False,absence,
+n070w4_h0_k1_L3_s2,A-inrc2-w4,n070w4_h0,70,16,1,3,2,16-18,CT_58,2,837,139,1515,False,absence,
+n070w4_h0_k1_L5_s0,A-inrc2-w4,n070w4_h0,70,17,1,5,0,17-21,HN_5,1,765,126,1415,True,absence,
+n070w4_h0_k1_L5_s1,A-inrc2-w4,n070w4_h0,70,15,1,5,1,15-19,NU_10,3,905,153,1603,False,absence,
+n070w4_h0_k1_L5_s2,A-inrc2-w4,n070w4_h0,70,9,1,5,2,9-13,NU_23,1,1325,218,2362,False,absence,
+n070w4_h0_k1_L7_s0,A-inrc2-w4,n070w4_h0,70,17,1,7,0,17-23,HN_7,2,763,126,1412,True,absence,
+n070w4_h0_k1_L7_s1,A-inrc2-w4,n070w4_h0,70,8,1,7,1,8-14,TR_62,5,1393,231,2459,True,absence,
+n070w4_h0_k1_L7_s2,A-inrc2-w4,n070w4_h0,70,15,1,7,2,15-21,CT_43,1,903,153,1596,False,absence,
+n070w4_h0_k2_L1_s0,A-inrc2-w4,n070w4_h0,70,20,2,1,0,20-20,NU_11 CT_44,2,558,94,1034,False,absence,
+n070w4_h0_k2_L1_s1,A-inrc2-w4,n070w4_h0,70,9,2,1,1,9-9,NU_22 CT_47,2,1328,218,2371,False,absence,
+n070w4_h0_k2_L1_s2,A-inrc2-w4,n070w4_h0,70,15,2,1,2,15-15,NU_10 CT_44,2,908,153,1609,False,absence,
+n070w4_h0_k2_L3_s0,A-inrc2-w4,n070w4_h0,70,17,2,3,0,17-19,NU_21 NU_25,3,764,126,1415,False,absence,
+n070w4_h0_k2_L3_s1,A-inrc2-w4,n070w4_h0,70,7,2,3,1,7-9,HN_7 CT_57,4,1464,246,2556,True,absence,
+n070w4_h0_k2_L3_s2,A-inrc2-w4,n070w4_h0,70,12,2,3,2,12-14,NU_15 TR_65,2,1114,180,2071,True,absence,
+n070w4_h0_k2_L5_s0,A-inrc2-w4,n070w4_h0,70,10,2,5,0,10-14,HN_1 NU_28,3,1250,205,2257,True,absence,
+n070w4_h0_k2_L5_s1,A-inrc2-w4,n070w4_h0,70,10,2,5,1,10-14,NU_30 TR_69,6,1250,205,2260,True,absence,
+n070w4_h0_k2_L5_s2,A-inrc2-w4,n070w4_h0,70,16,2,5,2,16-20,NU_20 CT_59,5,830,139,1500,False,absence,
+n070w4_h0_k2_L7_s0,A-inrc2-w4,n070w4_h0,70,17,2,7,0,17-23,NU_20 TR_60,10,756,126,1404,True,absence,
+n070w4_h0_k2_L7_s1,A-inrc2-w4,n070w4_h0,70,15,2,7,1,15-21,NU_19 CT_43,5,896,153,1584,False,absence,
+n070w4_h0_k2_L7_s2,A-inrc2-w4,n070w4_h0,70,13,2,7,2,13-19,HN_2 HN_3,7,1036,175,1868,True,absence,
+n070w4_h0_k3_L1_s0,A-inrc2-w4,n070w4_h0,70,15,3,1,0,15-15,NU_10 NU_18 NU_38,3,907,153,1608,False,absence,
+n070w4_h0_k3_L1_s1,A-inrc2-w4,n070w4_h0,70,18,3,1,1,18-18,NU_30 NU_32 TR_60,3,697,113,1324,True,absence,
+n070w4_h0_k3_L1_s2,A-inrc2-w4,n070w4_h0,70,13,3,1,2,13-13,NU_16 NU_34 CT_54,3,1047,175,1887,False,absence,
+n070w4_h0_k3_L3_s0,A-inrc2-w4,n070w4_h0,70,19,3,3,0,19-21,NU_23 CT_48 CT_53,3,621,99,1205,False,absence,
+n070w4_h0_k3_L3_s1,A-inrc2-w4,n070w4_h0,70,15,3,3,1,15-17,NU_10 CT_48 TR_62,7,901,153,1600,True,absence,
+n070w4_h0_k3_L3_s2,A-inrc2-w4,n070w4_h0,70,8,3,3,2,8-10,NU_15 NU_21 TR_61,6,1391,231,2458,True,absence,
+n070w4_h0_k3_L5_s0,A-inrc2-w4,n070w4_h0,70,19,3,5,0,19-23,NU_35 NU_36 CT_44,8,615,99,1198,False,absence,
+n070w4_h0_k3_L5_s1,A-inrc2-w4,n070w4_h0,70,19,3,5,1,19-23,HN_6 CT_44 CT_55,10,615,99,1200,True,absence,
+n070w4_h0_k3_L5_s2,A-inrc2-w4,n070w4_h0,70,15,3,5,2,15-19,HN_2 HN_5 CT_49,7,895,153,1585,True,absence,
+n070w4_h0_k3_L7_s0,A-inrc2-w4,n070w4_h0,70,20,3,7,0,20-26,HN_2 NU_28 TR_66,11,539,94,1001,True,absence,
+n070w4_h0_k3_L7_s1,A-inrc2-w4,n070w4_h0,70,8,3,7,1,8-14,HN_7 NU_33 CT_58,12,1379,231,2434,True,absence,
+n070w4_h0_k3_L7_s2,A-inrc2-w4,n070w4_h0,70,14,3,7,2,14-20,NU_9 CT_46 CT_47,13,959,171,1668,False,absence,
+n070w4_h0_req-off1_s0,A-req-off,n070w4_h0,70,10,0,0,0,11-11,NU_31,1,1259,205,2277,False,req-off,1
+n070w4_h0_req-off2_s0,A-req-off,n070w4_h0,70,19,0,0,0,21-23,NU_29 TR_69,2,628,99,1224,True,req-off,2
+n070w4_h0_req-off3_s0,A-req-off,n070w4_h0,70,11,0,0,0,14-22,NU_37 NU_38 CT_42,3,1187,190,2181,False,req-off,3
+n070w4_h0_req-shift1_s0,A-req-shift,n070w4_h0,70,16,0,0,0,23-23,,0,839,139,1518,False,req-shift,1
+n070w4_h0_req-shift2_s0,A-req-shift,n070w4_h0,70,9,0,0,0,9-14,,0,1328,218,2371,False,req-shift,2
+n070w4_h0_req-shift3_s0,A-req-shift,n070w4_h0,70,13,0,0,0,14-27,,0,1047,175,1889,False,req-shift,3
+n070w4_h0_req-weekend1_s0,A-req-weekend,n070w4_h0,70,13,0,0,0,26-27,CT_42,2,1048,175,1889,False,req-weekend,1
+n070w4_h0_req-weekend2_s0,A-req-weekend,n070w4_h0,70,18,0,0,0,26-27,NU_31 TR_69,4,696,113,1319,True,req-weekend,2
+n070w4_h0_req-weekend3_s0,A-req-weekend,n070w4_h0,70,8,0,0,0,26-27,NU_18 NU_24 NU_31,6,1394,231,2458,False,req-weekend,3
+n070w4_h1_cap-cons1_s0,A-cap-cons,n070w4_h1,70,11,0,0,0,11-27,,0,1190,192,2174,False,cap-cons,1
+n070w4_h1_cap-cons2_s0,A-cap-cons,n070w4_h1,70,11,0,0,0,11-27,,0,1190,192,2174,False,cap-cons,2
+n070w4_h1_cap-cons3_s0,A-cap-cons,n070w4_h1,70,9,0,0,0,9-27,,0,1330,222,2369,False,cap-cons,3
+n070w4_h1_cap-night2_s0,A-cap-night,n070w4_h1,70,9,0,0,0,9-27,,0,1330,222,2369,False,cap-night,2
+n070w4_h1_cap-night3_s0,A-cap-night,n070w4_h1,70,8,0,0,0,8-27,,0,1400,232,2471,False,cap-night,3
+n070w4_h1_cap-night4_s0,A-cap-night,n070w4_h1,70,7,0,0,0,7-27,,0,1470,244,2569,False,cap-night,4
+n070w4_h1_demand10_s0,A-demand,n070w4_h1,70,20,0,0,0,20-22,,0,560,71,1046,False,demand,10
+n070w4_h1_demand20_s0,A-demand,n070w4_h1,70,10,0,0,0,10-12,,0,1260,186,2271,False,demand,20
+n070w4_h1_demand5_s0,A-demand,n070w4_h1,70,10,0,0,0,10-12,,0,1260,187,2271,False,demand,5
+n070w4_h1_k1_L1_s0,A-inrc2-w4,n070w4_h1,70,11,1,1,0,11-11,TR_62,1,1189,192,2173,True,absence,
+n070w4_h1_k1_L1_s1,A-inrc2-w4,n070w4_h1,70,13,1,1,1,13-13,NU_16,1,1049,173,1893,False,absence,
+n070w4_h1_k1_L1_s2,A-inrc2-w4,n070w4_h1,70,13,1,1,2,13-13,HN_0,1,1049,173,1893,True,absence,
+n070w4_h1_k1_L3_s0,A-inrc2-w4,n070w4_h1,70,18,1,3,0,18-20,CT_51,1,697,110,1319,False,absence,
+n070w4_h1_k1_L3_s1,A-inrc2-w4,n070w4_h1,70,14,1,3,1,14-16,NU_28,2,977,163,1706,False,absence,
+n070w4_h1_k1_L3_s2,A-inrc2-w4,n070w4_h1,70,19,1,3,2,19-21,NU_34,1,627,96,1228,False,absence,
+n070w4_h1_k1_L5_s0,A-inrc2-w4,n070w4_h1,70,17,1,5,0,17-21,TR_68,2,765,125,1411,True,absence,
+n070w4_h1_k1_L5_s1,A-inrc2-w4,n070w4_h1,70,15,1,5,1,15-19,NU_12,3,905,151,1603,False,absence,
+n070w4_h1_k1_L5_s2,A-inrc2-w4,n070w4_h1,70,14,1,5,2,14-18,NU_27,5,975,163,1705,False,absence,
+n070w4_h1_k1_L7_s0,A-inrc2-w4,n070w4_h1,70,15,1,7,0,15-21,CT_59,4,903,151,1599,False,absence,
+n070w4_h1_k1_L7_s1,A-inrc2-w4,n070w4_h1,70,12,1,7,1,12-18,TR_68,5,1113,180,2068,True,absence,
+n070w4_h1_k1_L7_s2,A-inrc2-w4,n070w4_h1,70,11,1,7,2,11-17,CT_41,3,1183,192,2161,False,absence,
+n070w4_h1_k2_L1_s0,A-inrc2-w4,n070w4_h1,70,19,2,1,0,19-19,HN_6 CT_41,2,628,96,1231,True,absence,
+n070w4_h1_k2_L1_s1,A-inrc2-w4,n070w4_h1,70,7,2,1,1,7-7,HN_3 CT_42,2,1468,244,2567,True,absence,
+n070w4_h1_k2_L1_s2,A-inrc2-w4,n070w4_h1,70,18,2,1,2,18-18,CT_52 TR_62,2,698,110,1324,True,absence,
+n070w4_h1_k2_L3_s0,A-inrc2-w4,n070w4_h1,70,12,2,3,0,12-14,NU_18 CT_54,4,1114,180,2067,False,absence,
+n070w4_h1_k2_L3_s1,A-inrc2-w4,n070w4_h1,70,18,2,3,1,18-20,NU_25 CT_49,4,694,110,1314,False,absence,
+n070w4_h1_k2_L3_s2,A-inrc2-w4,n070w4_h1,70,7,2,3,2,7-9,NU_11 NU_27,6,1464,244,2563,False,absence,
+n070w4_h1_k2_L5_s0,A-inrc2-w4,n070w4_h1,70,14,2,5,0,14-18,NU_24 CT_52,6,970,163,1696,False,absence,
+n070w4_h1_k2_L5_s1,A-inrc2-w4,n070w4_h1,70,10,2,5,1,10-14,NU_26 NU_30,6,1250,209,2253,False,absence,
+n070w4_h1_k2_L5_s2,A-inrc2-w4,n070w4_h1,70,8,2,5,2,8-12,TR_65 TR_69,7,1390,232,2456,True,absence,
+n070w4_h1_k2_L7_s0,A-inrc2-w4,n070w4_h1,70,9,2,7,0,9-15,NU_10 NU_15,8,1316,222,2345,False,absence,
+n070w4_h1_k2_L7_s1,A-inrc2-w4,n070w4_h1,70,7,2,7,1,7-13,NU_27 CT_43,8,1456,244,2545,False,absence,
+n070w4_h1_k2_L7_s2,A-inrc2-w4,n070w4_h1,70,10,2,7,2,10-16,NU_37 TR_68,8,1246,209,2247,True,absence,
+n070w4_h1_k3_L1_s0,A-inrc2-w4,n070w4_h1,70,10,3,1,0,10-10,NU_12 NU_37 TR_61,3,1257,209,2268,True,absence,
+n070w4_h1_k3_L1_s1,A-inrc2-w4,n070w4_h1,70,13,3,1,1,13-13,NU_23 NU_33 TR_65,3,1047,173,1889,True,absence,
+n070w4_h1_k3_L1_s2,A-inrc2-w4,n070w4_h1,70,18,3,1,2,18-18,HN_4 NU_29 TR_64,3,697,110,1323,True,absence,
+n070w4_h1_k3_L3_s0,A-inrc2-w4,n070w4_h1,70,16,3,3,0,16-18,HN_4 NU_11 CT_44,9,831,141,1506,True,absence,
+n070w4_h1_k3_L3_s1,A-inrc2-w4,n070w4_h1,70,15,3,3,1,15-17,NU_25 CT_52 TR_63,6,901,151,1599,True,absence,
+n070w4_h1_k3_L3_s2,A-inrc2-w4,n070w4_h1,70,9,3,3,2,9-11,NU_22 CT_58 TR_66,8,1321,222,2359,True,absence,
+n070w4_h1_k3_L5_s0,A-inrc2-w4,n070w4_h1,70,11,3,5,0,11-15,NU_19 NU_24 TR_64,7,1175,192,2145,True,absence,
+n070w4_h1_k3_L5_s1,A-inrc2-w4,n070w4_h1,70,15,3,5,1,15-19,NU_11 NU_22 CT_57,12,895,151,1590,False,absence,
+n070w4_h1_k3_L5_s2,A-inrc2-w4,n070w4_h1,70,17,3,5,2,17-21,NU_25 NU_33 CT_47,9,755,125,1394,False,absence,
+n070w4_h1_k3_L7_s0,A-inrc2-w4,n070w4_h1,70,7,3,7,0,7-13,NU_16 NU_21 TR_65,10,1449,244,2531,True,absence,
+n070w4_h1_k3_L7_s1,A-inrc2-w4,n070w4_h1,70,15,3,7,1,15-21,HN_5 NU_19 NU_28,12,889,151,1575,True,absence,
+n070w4_h1_k3_L7_s2,A-inrc2-w4,n070w4_h1,70,13,3,7,2,13-19,NU_18 NU_30 TR_61,11,1029,173,1858,True,absence,
+n070w4_h1_req-off1_s0,A-req-off,n070w4_h1,70,8,0,0,0,13-13,HN_2,1,1399,232,2469,True,req-off,1
+n070w4_h1_req-off2_s0,A-req-off,n070w4_h1,70,16,0,0,0,18-24,CT_42 CT_45,2,838,141,1513,False,req-off,2
+n070w4_h1_req-off3_s0,A-req-off,n070w4_h1,70,20,0,0,0,23-27,NU_9 NU_36 TR_69,3,557,89,1042,True,req-off,3
+n070w4_h1_req-shift1_s0,A-req-shift,n070w4_h1,70,15,0,0,0,17-17,,0,909,151,1610,False,req-shift,1
+n070w4_h1_req-shift2_s0,A-req-shift,n070w4_h1,70,18,0,0,0,19-21,,0,698,110,1323,False,req-shift,2
+n070w4_h1_req-shift3_s0,A-req-shift,n070w4_h1,70,10,0,0,0,18-24,,0,1257,209,2268,False,req-shift,3
+n070w4_h1_req-weekend1_s0,A-req-weekend,n070w4_h1,70,8,0,0,0,26-27,CT_58,2,1398,232,2467,False,req-weekend,1
+n070w4_h1_req-weekend2_s0,A-req-weekend,n070w4_h1,70,15,0,0,0,19-20,NU_13 CT_42,4,906,151,1603,False,req-weekend,2
+n070w4_h1_req-weekend3_s0,A-req-weekend,n070w4_h1,70,16,0,0,0,26-27,NU_12 CT_51 TR_68,6,834,141,1503,True,req-weekend,3
+n080w4_h0_cap-cons1_s0,A-cap-cons,n080w4_h0,80,13,0,0,0,13-27,,0,1200,162,2222,False,cap-cons,1
+n080w4_h0_cap-cons2_s0,A-cap-cons,n080w4_h0,80,13,0,0,0,13-27,,0,1200,162,2222,False,cap-cons,2
+n080w4_h0_cap-cons3_s0,A-cap-cons,n080w4_h0,80,11,0,0,0,11-27,,0,1360,178,2555,False,cap-cons,3
+n080w4_h0_cap-night2_s0,A-cap-night,n080w4_h0,80,10,0,0,0,10-27,,0,1440,192,2670,False,cap-night,2
+n080w4_h0_cap-night3_s0,A-cap-night,n080w4_h0,80,8,0,0,0,8-27,,0,1600,218,2900,False,cap-night,3
+n080w4_h0_cap-night4_s0,A-cap-night,n080w4_h0,80,11,0,0,0,11-27,,0,1360,178,2555,False,cap-night,4
+n080w4_h0_demand10_s0,A-demand,n080w4_h0,80,8,0,0,0,8-10,,0,1600,197,2900,False,demand,10
+n080w4_h0_demand20_s0,A-demand,n080w4_h0,80,11,0,0,0,11-13,,0,1360,162,2555,False,demand,20
+n080w4_h0_demand5_s0,A-demand,n080w4_h0,80,17,0,0,0,17-19,,0,880,100,1662,False,demand,5
+n080w4_h0_k1_L1_s0,A-inrc2-w4,n080w4_h0,80,9,1,1,0,9-9,CT_32,1,1519,208,2782,False,absence,
+n080w4_h0_k1_L1_s1,A-inrc2-w4,n080w4_h0,80,9,1,1,1,9-9,CT_39,1,1519,208,2782,False,absence,
+n080w4_h0_k1_L1_s2,A-inrc2-w4,n080w4_h0,80,17,1,1,2,17-17,NU_18,1,879,118,1661,False,absence,
+n080w4_h0_k1_L3_s0,A-inrc2-w4,n080w4_h0,80,19,1,3,0,19-21,CT_48,1,717,93,1428,False,absence,
+n080w4_h0_k1_L3_s1,A-inrc2-w4,n080w4_h0,80,8,1,3,1,8-10,NU_14,2,1597,218,2896,False,absence,
+n080w4_h0_k1_L3_s2,A-inrc2-w4,n080w4_h0,80,10,1,3,2,10-12,HN_7,2,1437,192,2665,True,absence,
+n080w4_h0_k1_L5_s0,A-inrc2-w4,n080w4_h0,80,13,1,5,0,13-17,TR_79,1,1195,162,2212,False,absence,
+n080w4_h0_k1_L5_s1,A-inrc2-w4,n080w4_h0,80,9,1,5,1,9-13,NU_11,1,1515,208,2772,False,absence,
+n080w4_h0_k1_L5_s2,A-inrc2-w4,n080w4_h0,80,15,1,5,2,15-19,CT_45,2,1035,144,1883,False,absence,
+n080w4_h0_k1_L7_s0,A-inrc2-w4,n080w4_h0,80,10,1,7,0,10-16,TR_67,3,1433,192,2657,False,absence,
+n080w4_h0_k1_L7_s1,A-inrc2-w4,n080w4_h0,80,20,1,7,1,20-26,CT_20,3,633,83,1207,False,absence,
+n080w4_h0_k1_L7_s2,A-inrc2-w4,n080w4_h0,80,10,1,7,2,10-16,CT_58,4,1433,192,2658,False,absence,
+n080w4_h0_k2_L1_s0,A-inrc2-w4,n080w4_h0,80,19,2,1,0,19-19,NU_17 NU_19,2,718,93,1431,False,absence,
+n080w4_h0_k2_L1_s1,A-inrc2-w4,n080w4_h0,80,18,2,1,1,18-18,HN_4 CT_26,2,798,107,1545,True,absence,
+n080w4_h0_k2_L1_s2,A-inrc2-w4,n080w4_h0,80,9,2,1,2,9-9,HN_3 TR_76,2,1518,208,2781,True,absence,
+n080w4_h0_k2_L3_s0,A-inrc2-w4,n080w4_h0,80,13,2,3,0,13-15,NU_12 TR_69,2,1194,162,2210,False,absence,
+n080w4_h0_k2_L3_s1,A-inrc2-w4,n080w4_h0,80,8,2,3,1,8-10,NU_17 TR_62,3,1594,218,2891,False,absence,
+n080w4_h0_k2_L3_s2,A-inrc2-w4,n080w4_h0,80,17,2,3,2,17-19,CT_32 CT_54,4,874,118,1652,False,absence,
+n080w4_h0_k2_L5_s0,A-inrc2-w4,n080w4_h0,80,9,2,5,0,9-13,NU_10 TR_61,9,1510,208,2768,False,absence,
+n080w4_h0_k2_L5_s1,A-inrc2-w4,n080w4_h0,80,11,2,5,1,11-15,CT_56 TR_73,7,1350,178,2538,False,absence,
+n080w4_h0_k2_L5_s2,A-inrc2-w4,n080w4_h0,80,17,2,5,2,17-21,HN_8 CT_47,7,870,118,1645,True,absence,
+n080w4_h0_k2_L7_s0,A-inrc2-w4,n080w4_h0,80,16,2,7,0,16-22,CT_27 TR_78,9,946,132,1753,False,absence,
+n080w4_h0_k2_L7_s1,A-inrc2-w4,n080w4_h0,80,19,2,7,1,19-25,HN_6 TR_61,8,706,93,1411,True,absence,
+n080w4_h0_k2_L7_s2,A-inrc2-w4,n080w4_h0,80,18,2,7,2,18-24,NU_11 CT_38,6,786,107,1521,False,absence,
+n080w4_h0_k3_L1_s0,A-inrc2-w4,n080w4_h0,80,14,3,1,0,14-14,CT_28 CT_47 TR_77,3,1117,154,2006,False,absence,
+n080w4_h0_k3_L1_s1,A-inrc2-w4,n080w4_h0,80,9,3,1,1,9-9,CT_40 CT_49 TR_69,3,1517,208,2780,False,absence,
+n080w4_h0_k3_L1_s2,A-inrc2-w4,n080w4_h0,80,10,3,1,2,10-10,HN_2 CT_54 TR_71,3,1437,192,2667,True,absence,
+n080w4_h0_k3_L3_s0,A-inrc2-w4,n080w4_h0,80,12,3,3,0,12-14,HN_8 CT_25 CT_28,5,1271,169,2417,True,absence,
+n080w4_h0_k3_L3_s1,A-inrc2-w4,n080w4_h0,80,10,3,3,1,10-12,HN_2 NU_16 TR_64,4,1431,192,2653,True,absence,
+n080w4_h0_k3_L3_s2,A-inrc2-w4,n080w4_h0,80,13,3,3,2,13-15,HN_0 CT_30 CT_43,4,1191,162,2205,True,absence,
+n080w4_h0_k3_L5_s0,A-inrc2-w4,n080w4_h0,80,7,3,5,0,7-11,NU_12 CT_40 TR_71,10,1665,227,3000,False,absence,
+n080w4_h0_k3_L5_s1,A-inrc2-w4,n080w4_h0,80,20,3,5,1,20-24,HN_2 CT_53 CT_57,10,625,83,1197,True,absence,
+n080w4_h0_k3_L5_s2,A-inrc2-w4,n080w4_h0,80,18,3,5,2,18-22,CT_20 CT_34 TR_62,7,785,107,1518,False,absence,
+n080w4_h0_k3_L7_s0,A-inrc2-w4,n080w4_h0,80,17,3,7,0,17-23,NU_17 TR_63 TR_68,10,859,118,1624,False,absence,
+n080w4_h0_k3_L7_s1,A-inrc2-w4,n080w4_h0,80,16,3,7,1,16-22,NU_17 CT_36 TR_61,11,939,132,1739,False,absence,
+n080w4_h0_k3_L7_s2,A-inrc2-w4,n080w4_h0,80,12,3,7,2,12-18,HN_1 CT_29 CT_46,13,1259,169,2401,True,absence,
+n080w4_h0_req-off1_s0,A-req-off,n080w4_h0,80,13,0,0,0,15-15,CT_59,1,1199,162,2221,False,req-off,1
+n080w4_h0_req-off2_s0,A-req-off,n080w4_h0,80,12,0,0,0,18-23,HN_1 CT_48,2,1278,169,2434,True,req-off,2
+n080w4_h0_req-off3_s0,A-req-off,n080w4_h0,80,10,0,0,0,16-23,NU_18 CT_37 TR_79,3,1437,192,2667,False,req-off,3
+n080w4_h0_req-shift1_s0,A-req-shift,n080w4_h0,80,18,0,0,0,24-24,,0,799,107,1546,False,req-shift,1
+n080w4_h0_req-shift2_s0,A-req-shift,n080w4_h0,80,11,0,0,0,11-24,,0,1358,178,2553,False,req-shift,2
+n080w4_h0_req-shift3_s0,A-req-shift,n080w4_h0,80,11,0,0,0,18-25,,0,1357,178,2552,False,req-shift,3
+n080w4_h0_req-weekend1_s0,A-req-weekend,n080w4_h0,80,7,0,0,0,26-27,TR_62,2,1678,227,3016,False,req-weekend,1
+n080w4_h0_req-weekend2_s0,A-req-weekend,n080w4_h0,80,16,0,0,0,26-27,CT_34 TR_63,4,956,132,1768,False,req-weekend,2
+n080w4_h0_req-weekend3_s0,A-req-weekend,n080w4_h0,80,12,0,0,0,26-27,NU_13 TR_62 TR_78,6,1274,169,2424,False,req-weekend,3
+n080w4_h1_cap-cons1_s0,A-cap-cons,n080w4_h1,80,7,0,0,0,7-27,,0,1680,226,3019,False,cap-cons,1
+n080w4_h1_cap-cons2_s0,A-cap-cons,n080w4_h1,80,20,0,0,0,20-27,,0,640,74,1229,False,cap-cons,2
+n080w4_h1_cap-cons3_s0,A-cap-cons,n080w4_h1,80,7,0,0,0,7-27,,0,1680,226,3019,False,cap-cons,3
+n080w4_h1_cap-night2_s0,A-cap-night,n080w4_h1,80,12,0,0,0,12-27,,0,1280,154,2453,False,cap-night,2
+n080w4_h1_cap-night3_s0,A-cap-night,n080w4_h1,80,17,0,0,0,17-27,,0,880,100,1680,False,cap-night,3
+n080w4_h1_cap-night4_s0,A-cap-night,n080w4_h1,80,12,0,0,0,12-27,,0,1280,154,2453,False,cap-night,4
+n080w4_h1_demand10_s0,A-demand,n080w4_h1,80,17,0,0,0,17-19,,0,880,84,1680,False,demand,10
+n080w4_h1_demand20_s0,A-demand,n080w4_h1,80,7,0,0,0,7-9,,0,1680,201,3019,False,demand,20
+n080w4_h1_demand5_s0,A-demand,n080w4_h1,80,20,0,0,0,20-22,,0,640,59,1229,False,demand,5
+n080w4_h1_k1_L1_s0,A-inrc2-w4,n080w4_h1,80,15,1,1,0,15-15,CT_48,1,1039,134,1902,False,absence,
+n080w4_h1_k1_L1_s1,A-inrc2-w4,n080w4_h1,80,20,1,1,1,20-20,NU_11,1,639,74,1227,False,absence,
+n080w4_h1_k1_L1_s2,A-inrc2-w4,n080w4_h1,80,10,1,1,2,10-10,TR_79,1,1439,178,2687,False,absence,
+n080w4_h1_k1_L3_s0,A-inrc2-w4,n080w4_h1,80,8,1,3,0,8-10,CT_22,2,1597,209,2904,False,absence,
+n080w4_h1_k1_L3_s1,A-inrc2-w4,n080w4_h1,80,12,1,3,1,12-14,CT_48,1,1277,154,2446,False,absence,
+n080w4_h1_k1_L3_s2,A-inrc2-w4,n080w4_h1,80,7,1,3,2,7-9,CT_34,3,1677,226,3016,False,absence,
+n080w4_h1_k1_L5_s0,A-inrc2-w4,n080w4_h1,80,13,1,5,0,13-17,CT_46,4,1195,150,2228,False,absence,
+n080w4_h1_k1_L5_s1,A-inrc2-w4,n080w4_h1,80,15,1,5,1,15-19,NU_16,2,1035,134,1894,False,absence,
+n080w4_h1_k1_L5_s2,A-inrc2-w4,n080w4_h1,80,13,1,5,2,13-17,HN_8,3,1195,150,2227,True,absence,
+n080w4_h1_k1_L7_s0,A-inrc2-w4,n080w4_h1,80,16,1,7,0,16-22,HN_5,4,953,117,1780,True,absence,
+n080w4_h1_k1_L7_s1,A-inrc2-w4,n080w4_h1,80,8,1,7,1,8-14,CT_28,4,1593,209,2896,False,absence,
+n080w4_h1_k1_L7_s2,A-inrc2-w4,n080w4_h1,80,12,1,7,2,12-18,TR_64,4,1273,154,2441,False,absence,
+n080w4_h1_k2_L1_s0,A-inrc2-w4,n080w4_h1,80,11,2,1,0,11-11,CT_39 TR_60,2,1358,165,2569,False,absence,
+n080w4_h1_k2_L1_s1,A-inrc2-w4,n080w4_h1,80,10,2,1,1,10-10,HN_6 NU_11,2,1438,178,2686,True,absence,
+n080w4_h1_k2_L1_s2,A-inrc2-w4,n080w4_h1,80,17,2,1,2,17-17,NU_17 CT_39,2,878,100,1678,False,absence,
+n080w4_h1_k2_L3_s0,A-inrc2-w4,n080w4_h1,80,17,2,3,0,17-19,CT_54 CT_58,4,874,100,1670,False,absence,
+n080w4_h1_k2_L3_s1,A-inrc2-w4,n080w4_h1,80,12,2,3,1,12-14,NU_18 CT_27,4,1274,154,2441,False,absence,
+n080w4_h1_k2_L3_s2,A-inrc2-w4,n080w4_h1,80,9,2,3,2,9-11,NU_17 TR_62,6,1514,191,2792,False,absence,
+n080w4_h1_k2_L5_s0,A-inrc2-w4,n080w4_h1,80,18,2,5,0,18-22,CT_36 TR_69,5,790,89,1545,False,absence,
+n080w4_h1_k2_L5_s1,A-inrc2-w4,n080w4_h1,80,10,2,5,1,10-14,CT_43 CT_53,2,1430,178,2666,False,absence,
+n080w4_h1_k2_L5_s2,A-inrc2-w4,n080w4_h1,80,18,2,5,2,18-22,CT_29 CT_46,5,790,89,1545,False,absence,
+n080w4_h1_k2_L7_s0,A-inrc2-w4,n080w4_h1,80,12,2,7,0,12-18,CT_55 TR_73,7,1266,154,2428,False,absence,
+n080w4_h1_k2_L7_s1,A-inrc2-w4,n080w4_h1,80,8,2,7,1,8-14,HN_1 NU_17,8,1586,209,2884,True,absence,
+n080w4_h1_k2_L7_s2,A-inrc2-w4,n080w4_h1,80,20,2,7,2,20-26,CT_44 CT_57,10,626,74,1207,False,absence,
+n080w4_h1_k3_L1_s0,A-inrc2-w4,n080w4_h1,80,11,3,1,0,11-11,CT_44 TR_69 TR_78,3,1357,165,2568,False,absence,
+n080w4_h1_k3_L1_s1,A-inrc2-w4,n080w4_h1,80,18,3,1,1,18-18,NU_18 CT_46 CT_58,3,797,89,1561,False,absence,
+n080w4_h1_k3_L1_s2,A-inrc2-w4,n080w4_h1,80,17,3,1,2,17-17,HN_0 CT_36 TR_62,3,877,100,1677,True,absence,
+n080w4_h1_k3_L3_s0,A-inrc2-w4,n080w4_h1,80,10,3,3,0,10-12,CT_25 CT_46 CT_47,5,1431,178,2672,False,absence,
+n080w4_h1_k3_L3_s1,A-inrc2-w4,n080w4_h1,80,18,3,3,1,18-20,HN_1 HN_2 CT_39,3,791,89,1543,True,absence,
+n080w4_h1_k3_L3_s2,A-inrc2-w4,n080w4_h1,80,13,3,3,2,13-15,CT_58 CT_59 TR_64,7,1191,150,2221,False,absence,
+n080w4_h1_k3_L5_s0,A-inrc2-w4,n080w4_h1,80,7,3,5,0,7-11,NU_11 CT_28 CT_34,13,1665,226,3002,False,absence,
+n080w4_h1_k3_L5_s1,A-inrc2-w4,n080w4_h1,80,14,3,5,1,14-18,HN_1 CT_33 CT_37,10,1105,147,1997,True,absence,
+n080w4_h1_k3_L5_s2,A-inrc2-w4,n080w4_h1,80,15,3,5,2,15-19,CT_41 CT_46 CT_49,11,1025,134,1881,False,absence,
+n080w4_h1_k3_L7_s0,A-inrc2-w4,n080w4_h1,80,7,3,7,0,7-13,NU_13 CT_25 CT_59,6,1659,226,2977,False,absence,
+n080w4_h1_k3_L7_s1,A-inrc2-w4,n080w4_h1,80,20,3,7,1,20-26,NU_19 CT_55 TR_72,13,619,74,1194,False,absence,
+n080w4_h1_k3_L7_s2,A-inrc2-w4,n080w4_h1,80,18,3,7,2,18-24,HN_3 HN_9 NU_14,5,779,89,1521,True,absence,
+n080w4_h1_req-off1_s0,A-req-off,n080w4_h1,80,16,0,0,0,23-23,CT_56,1,959,117,1791,False,req-off,1
+n080w4_h1_req-off2_s0,A-req-off,n080w4_h1,80,15,0,0,0,18-25,CT_48 CT_49,2,1038,134,1901,False,req-off,2
+n080w4_h1_req-off3_s0,A-req-off,n080w4_h1,80,13,0,0,0,13-23,CT_20 CT_44 CT_45,3,1197,150,2231,False,req-off,3
+n080w4_h1_req-shift1_s0,A-req-shift,n080w4_h1,80,19,0,0,0,24-24,,0,719,79,1447,False,req-shift,1
+n080w4_h1_req-shift2_s0,A-req-shift,n080w4_h1,80,19,0,0,0,21-24,,0,718,79,1446,False,req-shift,2
+n080w4_h1_req-shift3_s0,A-req-shift,n080w4_h1,80,7,0,0,0,14-24,,0,1677,226,3016,False,req-shift,3
+n080w4_h1_req-weekend1_s0,A-req-weekend,n080w4_h1,80,13,0,0,0,26-27,HN_1,2,1198,150,2231,True,req-weekend,1
+n080w4_h1_req-weekend2_s0,A-req-weekend,n080w4_h1,80,10,0,0,0,12-13,CT_22 TR_72,4,1436,178,2680,False,req-weekend,2
+n080w4_h1_req-weekend3_s0,A-req-weekend,n080w4_h1,80,14,0,0,0,26-27,CT_34 TR_70 TR_76,6,1114,147,2005,False,req-weekend,3
+n100w4_h0_cap-cons1_s0,A-cap-cons,n100w4_h0,100,7,0,0,0,7-27,,0,2100,304,3859,False,cap-cons,1
+n100w4_h0_cap-cons2_s0,A-cap-cons,n100w4_h0,100,20,0,0,0,20-27,,0,800,105,1565,False,cap-cons,2
+n100w4_h0_cap-cons3_s0,A-cap-cons,n100w4_h0,100,7,0,0,0,7-27,,0,2100,304,3859,False,cap-cons,3
+n100w4_h0_cap-night2_s0,A-cap-night,n100w4_h0,100,20,0,0,0,20-27,,0,800,105,1565,False,cap-night,2
+n100w4_h0_cap-night3_s0,A-cap-night,n100w4_h0,100,16,0,0,0,16-27,,0,1200,163,2282,False,cap-night,3
+n100w4_h0_cap-night4_s0,A-cap-night,n100w4_h0,100,7,0,0,0,7-27,,0,2100,304,3859,False,cap-night,4
+n100w4_h0_demand10_s0,A-demand,n100w4_h0,100,12,0,0,0,12-14,,0,1600,198,3124,False,demand,10
+n100w4_h0_demand20_s0,A-demand,n100w4_h0,100,16,0,0,0,16-18,,0,1200,136,2282,False,demand,20
+n100w4_h0_demand5_s0,A-demand,n100w4_h0,100,7,0,0,0,7-9,,0,2100,275,3859,False,demand,5
+n100w4_h0_k1_L1_s0,A-inrc2-w4,n100w4_h0,100,8,1,1,0,8-8,HN_14,1,1999,285,3709,True,absence,
+n100w4_h0_k1_L1_s1,A-inrc2-w4,n100w4_h0,100,18,1,1,1,18-18,CT_44,1,999,124,1986,False,absence,
+n100w4_h0_k1_L1_s2,A-inrc2-w4,n100w4_h0,100,15,1,1,2,15-15,TR_84,1,1299,179,2430,False,absence,
+n100w4_h0_k1_L3_s0,A-inrc2-w4,n100w4_h0,100,20,1,3,0,20-22,CT_39,2,797,105,1560,False,absence,
+n100w4_h0_k1_L3_s1,A-inrc2-w4,n100w4_h0,100,9,1,3,1,9-11,TR_95,2,1897,268,3560,False,absence,
+n100w4_h0_k1_L3_s2,A-inrc2-w4,n100w4_h0,100,9,1,3,2,9-11,TR_93,1,1897,268,3559,False,absence,
+n100w4_h0_k1_L5_s0,A-inrc2-w4,n100w4_h0,100,20,1,5,0,20-24,CT_74,4,795,105,1558,False,absence,
+n100w4_h0_k1_L5_s1,A-inrc2-w4,n100w4_h0,100,9,1,5,1,9-13,NU_34,2,1895,268,3554,False,absence,
+n100w4_h0_k1_L5_s2,A-inrc2-w4,n100w4_h0,100,19,1,5,2,19-23,NU_24,1,895,109,1825,False,absence,
+n100w4_h0_k1_L7_s0,A-inrc2-w4,n100w4_h0,100,17,1,7,0,17-23,TR_86,2,1093,142,2120,False,absence,
+n100w4_h0_k1_L7_s1,A-inrc2-w4,n100w4_h0,100,11,1,7,1,11-17,CT_52,5,1693,228,3265,False,absence,
+n100w4_h0_k1_L7_s2,A-inrc2-w4,n100w4_h0,100,8,1,7,2,8-14,NU_28,4,1993,285,3698,False,absence,
+n100w4_h0_k2_L1_s0,A-inrc2-w4,n100w4_h0,100,19,2,1,0,19-19,NU_31 TR_96,2,898,109,1832,False,absence,
+n100w4_h0_k2_L1_s1,A-inrc2-w4,n100w4_h0,100,7,2,1,1,7-7,CT_37 CT_64,2,2098,304,3857,False,absence,
+n100w4_h0_k2_L1_s2,A-inrc2-w4,n100w4_h0,100,13,2,1,2,13-13,NU_16 NU_23,2,1498,209,2848,False,absence,
+n100w4_h0_k2_L3_s0,A-inrc2-w4,n100w4_h0,100,7,2,3,0,7-9,HN_7 TR_92,5,2094,304,3852,True,absence,
+n100w4_h0_k2_L3_s1,A-inrc2-w4,n100w4_h0,100,18,2,3,1,18-20,CT_67 CT_68,3,994,124,1974,False,absence,
+n100w4_h0_k2_L3_s2,A-inrc2-w4,n100w4_h0,100,11,2,3,2,11-13,NU_32 CT_74,3,1694,228,3263,False,absence,
+n100w4_h0_k2_L5_s0,A-inrc2-w4,n100w4_h0,100,10,2,5,0,10-14,HN_13 TR_80,5,1790,247,3402,True,absence,
+n100w4_h0_k2_L5_s1,A-inrc2-w4,n100w4_h0,100,9,2,5,1,9-13,HN_15 CT_57,6,1890,268,3546,True,absence,
+n100w4_h0_k2_L5_s2,A-inrc2-w4,n100w4_h0,100,18,2,5,2,18-22,TR_81 TR_96,6,990,124,1969,False,absence,
+n100w4_h0_k2_L7_s0,A-inrc2-w4,n100w4_h0,100,9,2,7,0,9-15,TR_81 TR_83,9,1886,268,3541,False,absence,
+n100w4_h0_k2_L7_s1,A-inrc2-w4,n100w4_h0,100,18,2,7,1,18-24,HN_8 NU_18,7,986,124,1962,True,absence,
+n100w4_h0_k2_L7_s2,A-inrc2-w4,n100w4_h0,100,14,2,7,2,14-20,NU_19 CT_48,8,1386,198,2556,False,absence,
+n100w4_h0_k3_L1_s0,A-inrc2-w4,n100w4_h0,100,8,3,1,0,8-8,HN_10 CT_61 TR_99,3,1997,285,3707,True,absence,
+n100w4_h0_k3_L1_s1,A-inrc2-w4,n100w4_h0,100,16,3,1,1,16-16,HN_14 NU_22 TR_88,3,1197,163,2279,True,absence,
+n100w4_h0_k3_L1_s2,A-inrc2-w4,n100w4_h0,100,13,3,1,2,13-13,NU_16 NU_30 CT_44,3,1497,209,2846,False,absence,
+n100w4_h0_k3_L3_s0,A-inrc2-w4,n100w4_h0,100,13,3,3,0,13-15,CT_38 CT_66 TR_82,7,1491,209,2838,False,absence,
+n100w4_h0_k3_L3_s1,A-inrc2-w4,n100w4_h0,100,8,3,3,1,8-10,CT_53 CT_57 TR_78,7,1991,285,3699,False,absence,
+n100w4_h0_k3_L3_s2,A-inrc2-w4,n100w4_h0,100,15,3,3,2,15-17,CT_58 CT_64 TR_91,7,1291,179,2420,False,absence,
+n100w4_h0_k3_L5_s0,A-inrc2-w4,n100w4_h0,100,11,3,5,0,11-15,HN_14 NU_25 CT_51,7,1685,228,3247,True,absence,
+n100w4_h0_k3_L5_s1,A-inrc2-w4,n100w4_h0,100,15,3,5,1,15-19,NU_22 NU_26 TR_89,9,1285,179,2407,False,absence,
+n100w4_h0_k3_L5_s2,A-inrc2-w4,n100w4_h0,100,12,3,5,2,12-16,NU_23 CT_35 CT_37,8,1585,217,3096,False,absence,
+n100w4_h0_k3_L7_s0,A-inrc2-w4,n100w4_h0,100,15,3,7,0,15-21,HN_8 CT_42 CT_57,13,1279,179,2396,True,absence,
+n100w4_h0_k3_L7_s1,A-inrc2-w4,n100w4_h0,100,10,3,7,1,10-16,HN_6 HN_13 CT_46,12,1779,247,3385,True,absence,
+n100w4_h0_k3_L7_s2,A-inrc2-w4,n100w4_h0,100,8,3,7,2,8-14,NU_18 NU_29 TR_86,9,1979,285,3671,False,absence,
+n100w4_h0_req-off1_s0,A-req-off,n100w4_h0,100,17,0,0,0,21-21,TR_81,1,1099,142,2133,False,req-off,1
+n100w4_h0_req-off2_s0,A-req-off,n100w4_h0,100,20,0,0,0,22-23,NU_22 CT_62,2,798,105,1563,False,req-off,2
+n100w4_h0_req-off3_s0,A-req-off,n100w4_h0,100,17,0,0,0,19-21,NU_16 NU_34 CT_50,3,1097,142,2129,False,req-off,3
+n100w4_h0_req-shift1_s0,A-req-shift,n100w4_h0,100,7,0,0,0,11-11,,0,2099,304,3858,False,req-shift,1
+n100w4_h0_req-shift2_s0,A-req-shift,n100w4_h0,100,8,0,0,0,18-24,,0,1998,285,3708,False,req-shift,2
+n100w4_h0_req-shift3_s0,A-req-shift,n100w4_h0,100,19,0,0,0,23-26,,0,897,109,1832,False,req-shift,3
+n100w4_h0_req-weekend1_s0,A-req-weekend,n100w4_h0,100,19,0,0,0,19-20,TR_96,2,898,109,1832,False,req-weekend,1
+n100w4_h0_req-weekend2_s0,A-req-weekend,n100w4_h0,100,16,0,0,0,19-20,HN_9 TR_76,4,1196,163,2274,True,req-weekend,2
+n100w4_h0_req-weekend3_s0,A-req-weekend,n100w4_h0,100,9,0,0,0,12-13,NU_28 CT_39 CT_44,6,1894,268,3552,False,req-weekend,3
+n100w4_h1_cap-cons1_s0,A-cap-cons,n100w4_h1,100,14,0,0,0,14-27,,0,1400,188,2578,False,cap-cons,1
+n100w4_h1_cap-cons2_s0,A-cap-cons,n100w4_h1,100,17,0,0,0,17-27,,0,1100,137,2134,False,cap-cons,2
+n100w4_h1_cap-cons3_s0,A-cap-cons,n100w4_h1,100,9,0,0,0,9-27,,0,1900,257,3570,False,cap-cons,3
+n100w4_h1_cap-night2_s0,A-cap-night,n100w4_h1,100,7,0,0,0,7-27,,0,2100,282,3866,False,cap-night,2
+n100w4_h1_cap-night3_s0,A-cap-night,n100w4_h1,100,12,0,0,0,12-27,,0,1600,200,3121,False,cap-night,3
+n100w4_h1_cap-night4_s0,A-cap-night,n100w4_h1,100,12,0,0,0,12-27,,0,1600,200,3121,False,cap-night,4
+n100w4_h1_demand10_s0,A-demand,n100w4_h1,100,7,0,0,0,7-9,,0,2100,256,3866,False,demand,10
+n100w4_h1_demand20_s0,A-demand,n100w4_h1,100,11,0,0,0,11-13,,0,1700,199,3273,False,demand,20
+n100w4_h1_demand5_s0,A-demand,n100w4_h1,100,19,0,0,0,19-21,,0,900,90,1833,False,demand,5
+n100w4_h1_k1_L1_s0,A-inrc2-w4,n100w4_h1,100,7,1,1,0,7-7,CT_66,1,2099,282,3865,False,absence,
+n100w4_h1_k1_L1_s1,A-inrc2-w4,n100w4_h1,100,14,1,1,1,14-14,TR_96,1,1399,188,2577,False,absence,
+n100w4_h1_k1_L1_s2,A-inrc2-w4,n100w4_h1,100,7,1,1,2,7-7,NU_28,1,2099,282,3865,False,absence,
+n100w4_h1_k1_L3_s0,A-inrc2-w4,n100w4_h1,100,7,1,3,0,7-9,CT_59,1,2097,282,3861,False,absence,
+n100w4_h1_k1_L3_s1,A-inrc2-w4,n100w4_h1,100,13,1,3,1,13-15,NU_32,2,1497,195,2844,False,absence,
+n100w4_h1_k1_L3_s2,A-inrc2-w4,n100w4_h1,100,17,1,3,2,17-19,NU_26,2,1097,137,2129,False,absence,
+n100w4_h1_k1_L5_s0,A-inrc2-w4,n100w4_h1,100,7,1,5,0,7-11,CT_72,4,2095,282,3860,False,absence,
+n100w4_h1_k1_L5_s1,A-inrc2-w4,n100w4_h1,100,14,1,5,1,14-18,CT_68,1,1395,188,2569,False,absence,
+n100w4_h1_k1_L5_s2,A-inrc2-w4,n100w4_h1,100,9,1,5,2,9-13,HN_13,2,1895,257,3560,True,absence,
+n100w4_h1_k1_L7_s0,A-inrc2-w4,n100w4_h1,100,13,1,7,0,13-19,NU_32,3,1493,195,2836,False,absence,
+n100w4_h1_k1_L7_s1,A-inrc2-w4,n100w4_h1,100,11,1,7,1,11-17,HN_2,7,1693,217,3264,True,absence,
+n100w4_h1_k1_L7_s2,A-inrc2-w4,n100w4_h1,100,9,1,7,2,9-15,TR_78,2,1893,257,3556,False,absence,
+n100w4_h1_k2_L1_s0,A-inrc2-w4,n100w4_h1,100,18,2,1,0,18-18,CT_58 TR_96,2,998,123,1984,False,absence,
+n100w4_h1_k2_L1_s1,A-inrc2-w4,n100w4_h1,100,9,2,1,1,9-9,HN_15 CT_59,2,1898,257,3568,True,absence,
+n100w4_h1_k2_L1_s2,A-inrc2-w4,n100w4_h1,100,18,2,1,2,18-18,CT_46 CT_72,2,998,123,1984,False,absence,
+n100w4_h1_k2_L3_s0,A-inrc2-w4,n100w4_h1,100,16,2,3,0,16-18,NU_31 CT_69,2,1194,158,2268,False,absence,
+n100w4_h1_k2_L3_s1,A-inrc2-w4,n100w4_h1,100,15,2,3,1,15-17,HN_0 CT_55,3,1294,176,2417,True,absence,
+n100w4_h1_k2_L3_s2,A-inrc2-w4,n100w4_h1,100,19,2,3,2,19-21,CT_46 TR_88,2,894,107,1819,False,absence,
+n100w4_h1_k2_L5_s0,A-inrc2-w4,n100w4_h1,100,7,2,5,0,7-11,NU_34 TR_91,7,2090,282,3853,False,absence,
+n100w4_h1_k2_L5_s1,A-inrc2-w4,n100w4_h1,100,20,2,5,1,20-24,HN_12 CT_49,2,790,100,1543,True,absence,
+n100w4_h1_k2_L5_s2,A-inrc2-w4,n100w4_h1,100,10,2,5,2,10-14,HN_2 CT_73,6,1790,236,3402,True,absence,
+n100w4_h1_k2_L7_s0,A-inrc2-w4,n100w4_h1,100,18,2,7,0,18-24,CT_65 TR_99,5,986,123,1959,False,absence,
+n100w4_h1_k2_L7_s1,A-inrc2-w4,n100w4_h1,100,20,2,7,1,20-26,CT_52 TR_86,6,786,100,1537,False,absence,
+n100w4_h1_k2_L7_s2,A-inrc2-w4,n100w4_h1,100,17,2,7,2,17-23,CT_62 CT_67,7,1086,137,2109,False,absence,
+n100w4_h1_k3_L1_s0,A-inrc2-w4,n100w4_h1,100,17,3,1,0,17-17,TR_75 TR_79 TR_88,3,1097,137,2131,False,absence,
+n100w4_h1_k3_L1_s1,A-inrc2-w4,n100w4_h1,100,16,3,1,1,16-16,CT_41 CT_63 TR_81,3,1197,158,2275,False,absence,
+n100w4_h1_k3_L1_s2,A-inrc2-w4,n100w4_h1,100,18,3,1,2,18-18,HN_4 NU_30 CT_62,3,997,123,1983,True,absence,
+n100w4_h1_k3_L3_s0,A-inrc2-w4,n100w4_h1,100,17,3,3,0,17-19,HN_1 HN_3 CT_60,6,1091,137,2119,True,absence,
+n100w4_h1_k3_L3_s1,A-inrc2-w4,n100w4_h1,100,7,3,3,1,7-9,HN_11 HN_15 CT_51,7,2091,282,3855,True,absence,
+n100w4_h1_k3_L3_s2,A-inrc2-w4,n100w4_h1,100,14,3,3,2,14-16,CT_58 CT_63 CT_74,6,1391,188,2566,False,absence,
+n100w4_h1_k3_L5_s0,A-inrc2-w4,n100w4_h1,100,18,3,5,0,18-22,HN_11 CT_51 TR_88,7,985,123,1957,True,absence,
+n100w4_h1_k3_L5_s1,A-inrc2-w4,n100w4_h1,100,14,3,5,1,14-18,HN_14 CT_64 TR_84,10,1385,188,2558,True,absence,
+n100w4_h1_k3_L5_s2,A-inrc2-w4,n100w4_h1,100,20,3,5,2,20-24,NU_29 TR_80 TR_96,7,785,100,1537,False,absence,
+n100w4_h1_k3_L7_s0,A-inrc2-w4,n100w4_h1,100,8,3,7,0,8-14,HN_0 NU_32 CT_44,13,1979,272,3681,True,absence,
+n100w4_h1_k3_L7_s1,A-inrc2-w4,n100w4_h1,100,11,3,7,1,11-17,HN_1 HN_3 TR_75,6,1679,217,3231,True,absence,
+n100w4_h1_k3_L7_s2,A-inrc2-w4,n100w4_h1,100,17,3,7,2,17-23,NU_24 NU_30 CT_60,12,1079,137,2098,False,absence,
+n100w4_h1_req-off1_s0,A-req-off,n100w4_h1,100,13,0,0,0,23-23,CT_47,1,1499,195,2848,False,req-off,1
+n100w4_h1_req-off2_s0,A-req-off,n100w4_h1,100,8,0,0,0,16-21,CT_43 CT_46,2,1998,272,3714,False,req-off,2
+n100w4_h1_req-off3_s0,A-req-off,n100w4_h1,100,7,0,0,0,11-25,HN_4 TR_76 TR_90,3,2097,282,3863,True,req-off,3
+n100w4_h1_req-shift1_s0,A-req-shift,n100w4_h1,100,16,0,0,0,21-21,,0,1199,158,2277,False,req-shift,1
+n100w4_h1_req-shift2_s0,A-req-shift,n100w4_h1,100,9,0,0,0,14-26,,0,1898,257,3567,False,req-shift,2
+n100w4_h1_req-shift3_s0,A-req-shift,n100w4_h1,100,17,0,0,0,23-26,,0,1097,137,2130,False,req-shift,3
+n100w4_h1_req-weekend1_s0,A-req-weekend,n100w4_h1,100,13,0,0,0,26-27,CT_37,2,1498,195,2845,False,req-weekend,1
+n100w4_h1_req-weekend2_s0,A-req-weekend,n100w4_h1,100,10,0,0,0,19-20,HN_3 NU_31,4,1796,236,3412,True,req-weekend,2
+n100w4_h1_req-weekend3_s0,A-req-weekend,n100w4_h1,100,12,0,0,0,26-27,NU_17 CT_50 TR_83,6,1594,200,3109,False,req-weekend,3
+n110w4_h0_cap-cons1_s0,A-cap-cons,n110w4_h0,110,20,0,0,0,20-27,,0,880,110,1722,False,cap-cons,1
+n110w4_h0_cap-cons2_s0,A-cap-cons,n110w4_h0,110,17,0,0,0,17-27,,0,1210,158,2348,False,cap-cons,2
+n110w4_h0_cap-cons3_s0,A-cap-cons,n110w4_h0,110,14,0,0,0,14-27,,0,1540,217,2835,False,cap-cons,3
+n110w4_h0_cap-night2_s0,A-cap-night,n110w4_h0,110,14,0,0,0,14-27,,0,1540,217,2835,False,cap-night,2
+n110w4_h0_cap-night3_s0,A-cap-night,n110w4_h0,110,19,0,0,0,19-27,,0,990,119,2022,False,cap-night,3
+n110w4_h0_cap-night4_s0,A-cap-night,n110w4_h0,110,11,0,0,0,11-27,,0,1870,254,3598,False,cap-night,4
+n110w4_h0_demand10_s0,A-demand,n110w4_h0,110,12,0,0,0,12-14,,0,1760,214,3434,False,demand,10
+n110w4_h0_demand20_s0,A-demand,n110w4_h0,110,20,0,0,0,20-22,,0,880,82,1722,False,demand,20
+n110w4_h0_demand5_s0,A-demand,n110w4_h0,110,8,0,0,0,8-10,,0,2200,278,4084,False,demand,5
+n110w4_h0_k1_L1_s0,A-inrc2-w4,n110w4_h0,110,11,1,1,0,11-11,HN_3,1,1869,254,3597,True,absence,
+n110w4_h0_k1_L1_s1,A-inrc2-w4,n110w4_h0,110,19,1,1,1,19-19,HN_0,1,989,119,2020,True,absence,
+n110w4_h0_k1_L1_s2,A-inrc2-w4,n110w4_h0,110,13,1,1,2,13-13,CT_69,1,1649,227,3133,False,absence,
+n110w4_h0_k1_L3_s0,A-inrc2-w4,n110w4_h0,110,13,1,3,0,13-15,CT_62,2,1647,227,3130,False,absence,
+n110w4_h0_k1_L3_s1,A-inrc2-w4,n110w4_h0,110,11,1,3,1,11-13,TR_101,3,1867,254,3593,False,absence,
+n110w4_h0_k1_L3_s2,A-inrc2-w4,n110w4_h0,110,8,1,3,2,8-10,NU_29,3,2197,310,4081,False,absence,
+n110w4_h0_k1_L5_s0,A-inrc2-w4,n110w4_h0,110,19,1,5,0,19-23,TR_94,4,985,119,2014,False,absence,
+n110w4_h0_k1_L5_s1,A-inrc2-w4,n110w4_h0,110,7,1,5,1,7-11,CT_57,3,2305,329,4238,False,absence,
+n110w4_h0_k1_L5_s2,A-inrc2-w4,n110w4_h0,110,14,1,5,2,14-18,TR_90,1,1535,217,2826,False,absence,
+n110w4_h0_k1_L7_s0,A-inrc2-w4,n110w4_h0,110,20,1,7,0,20-26,HN_17,3,873,110,1709,True,absence,
+n110w4_h0_k1_L7_s1,A-inrc2-w4,n110w4_h0,110,9,1,7,1,9-15,HN_4,1,2083,292,3907,True,absence,
+n110w4_h0_k1_L7_s2,A-inrc2-w4,n110w4_h0,110,13,1,7,2,13-19,CT_40,1,1643,227,3120,False,absence,
+n110w4_h0_k2_L1_s0,A-inrc2-w4,n110w4_h0,110,20,2,1,0,20-20,HN_1 NU_33,2,878,110,1718,True,absence,
+n110w4_h0_k2_L1_s1,A-inrc2-w4,n110w4_h0,110,11,2,1,1,11-11,TR_99 TR_107,2,1868,254,3596,False,absence,
+n110w4_h0_k2_L1_s2,A-inrc2-w4,n110w4_h0,110,7,2,1,2,7-7,CT_69 TR_101,2,2308,329,4243,False,absence,
+n110w4_h0_k2_L3_s0,A-inrc2-w4,n110w4_h0,110,19,2,3,0,19-21,CT_40 TR_96,2,984,119,2008,False,absence,
+n110w4_h0_k2_L3_s1,A-inrc2-w4,n110w4_h0,110,7,2,3,1,7-9,CT_75 TR_99,5,2304,329,4238,False,absence,
+n110w4_h0_k2_L3_s2,A-inrc2-w4,n110w4_h0,110,10,2,3,2,10-12,CT_78 TR_106,5,1974,270,3753,False,absence,
+n110w4_h0_k2_L5_s0,A-inrc2-w4,n110w4_h0,110,7,2,5,0,7-11,NU_27 CT_56,4,2300,329,4229,False,absence,
+n110w4_h0_k2_L5_s1,A-inrc2-w4,n110w4_h0,110,12,2,5,1,12-16,CT_76 TR_104,9,1750,240,3419,False,absence,
+n110w4_h0_k2_L5_s2,A-inrc2-w4,n110w4_h0,110,20,2,5,2,20-24,CT_45 CT_74,5,870,110,1705,False,absence,
+n110w4_h0_k2_L7_s0,A-inrc2-w4,n110w4_h0,110,8,2,7,0,8-14,HN_14 CT_70,7,2186,310,4059,True,absence,
+n110w4_h0_k2_L7_s1,A-inrc2-w4,n110w4_h0,110,12,2,7,1,12-18,HN_13 TR_82,8,1746,240,3410,True,absence,
+n110w4_h0_k2_L7_s2,A-inrc2-w4,n110w4_h0,110,11,2,7,2,11-17,CT_63 TR_101,8,1856,254,3574,False,absence,
+n110w4_h0_k3_L1_s0,A-inrc2-w4,n110w4_h0,110,7,3,1,0,7-7,HN_0 CT_68 TR_104,3,2307,329,4242,True,absence,
+n110w4_h0_k3_L1_s1,A-inrc2-w4,n110w4_h0,110,20,3,1,1,20-20,NU_36 CT_65 CT_78,3,877,110,1716,False,absence,
+n110w4_h0_k3_L1_s2,A-inrc2-w4,n110w4_h0,110,15,3,1,2,15-15,HN_10 NU_24 CT_41,3,1427,200,2665,True,absence,
+n110w4_h0_k3_L3_s0,A-inrc2-w4,n110w4_h0,110,13,3,3,0,13-15,HN_3 NU_35 CT_66,5,1641,227,3119,True,absence,
+n110w4_h0_k3_L3_s1,A-inrc2-w4,n110w4_h0,110,16,3,3,1,16-18,NU_22 NU_32 TR_109,8,1311,181,2495,False,absence,
+n110w4_h0_k3_L3_s2,A-inrc2-w4,n110w4_h0,110,13,3,3,2,13-15,HN_14 NU_22 CT_50,4,1641,227,3118,True,absence,
+n110w4_h0_k3_L5_s0,A-inrc2-w4,n110w4_h0,110,17,3,5,0,17-21,HN_13 TR_94 TR_104,12,1195,158,2324,True,absence,
+n110w4_h0_k3_L5_s1,A-inrc2-w4,n110w4_h0,110,16,3,5,1,16-20,CT_51 TR_93 TR_100,5,1305,181,2474,False,absence,
+n110w4_h0_k3_L5_s2,A-inrc2-w4,n110w4_h0,110,13,3,5,2,13-17,CT_41 CT_49 TR_101,8,1635,227,3110,False,absence,
+n110w4_h0_k3_L7_s0,A-inrc2-w4,n110w4_h0,110,12,3,7,0,12-18,HN_15 CT_42 TR_85,11,1739,240,3397,True,absence,
+n110w4_h0_k3_L7_s1,A-inrc2-w4,n110w4_h0,110,18,3,7,1,18-24,CT_67 TR_82 TR_89,7,1079,136,2147,False,absence,
+n110w4_h0_k3_L7_s2,A-inrc2-w4,n110w4_h0,110,11,3,7,2,11-17,NU_32 CT_48 CT_61,9,1849,254,3559,False,absence,
+n110w4_h0_req-off1_s0,A-req-off,n110w4_h0,110,16,0,0,0,26-26,CT_62,1,1319,181,2503,False,req-off,1
+n110w4_h0_req-off2_s0,A-req-off,n110w4_h0,110,10,0,0,0,21-21,CT_67 TR_83,2,1978,270,3760,False,req-off,2
+n110w4_h0_req-off3_s0,A-req-off,n110w4_h0,110,18,0,0,0,20-23,HN_13 CT_47 TR_83,3,1097,136,2184,True,req-off,3
+n110w4_h0_req-shift1_s0,A-req-shift,n110w4_h0,110,17,0,0,0,20-20,,0,1209,158,2346,False,req-shift,1
+n110w4_h0_req-shift2_s0,A-req-shift,n110w4_h0,110,7,0,0,0,9-15,,0,2308,329,4243,False,req-shift,2
+n110w4_h0_req-shift3_s0,A-req-shift,n110w4_h0,110,9,0,0,0,12-21,,0,2087,292,3917,False,req-shift,3
+n110w4_h0_req-weekend1_s0,A-req-weekend,n110w4_h0,110,12,0,0,0,12-13,CT_69,2,1758,240,3430,False,req-weekend,1
+n110w4_h0_req-weekend2_s0,A-req-weekend,n110w4_h0,110,10,0,0,0,12-13,HN_13 TR_100,4,1976,270,3754,True,req-weekend,2
+n110w4_h0_req-weekend3_s0,A-req-weekend,n110w4_h0,110,11,0,0,0,12-13,HN_15 NU_32 CT_76,6,1864,254,3586,True,req-weekend,3
+n110w4_h1_cap-cons1_s0,A-cap-cons,n110w4_h1,110,15,0,0,0,15-27,,0,1430,201,2666,False,cap-cons,1
+n110w4_h1_cap-cons2_s0,A-cap-cons,n110w4_h1,110,14,0,0,0,14-27,,0,1540,218,2831,False,cap-cons,2
+n110w4_h1_cap-cons3_s0,A-cap-cons,n110w4_h1,110,18,0,0,0,18-27,,0,1100,142,2182,False,cap-cons,3
+n110w4_h1_cap-night2_s0,A-cap-night,n110w4_h1,110,19,0,0,0,19-27,,0,990,119,2022,False,cap-night,2
+n110w4_h1_cap-night3_s0,A-cap-night,n110w4_h1,110,18,0,0,0,18-27,,0,1100,142,2182,False,cap-night,3
+n110w4_h1_cap-night4_s0,A-cap-night,n110w4_h1,110,7,0,0,0,7-27,,0,2310,322,4245,False,cap-night,4
+n110w4_h1_demand10_s0,A-demand,n110w4_h1,110,10,0,0,0,10-12,,0,1980,246,3765,False,demand,10
+n110w4_h1_demand20_s0,A-demand,n110w4_h1,110,15,0,0,0,15-17,,0,1430,165,2666,False,demand,20
+n110w4_h1_demand5_s0,A-demand,n110w4_h1,110,13,0,0,0,13-15,,0,1650,201,3133,False,demand,5
+n110w4_h1_k1_L1_s0,A-inrc2-w4,n110w4_h1,110,18,1,1,0,18-18,HN_7,1,1099,142,2181,True,absence,
+n110w4_h1_k1_L1_s1,A-inrc2-w4,n110w4_h1,110,15,1,1,1,15-15,TR_106,1,1429,201,2665,False,absence,
+n110w4_h1_k1_L1_s2,A-inrc2-w4,n110w4_h1,110,14,1,1,2,14-14,CT_65,1,1539,218,2830,False,absence,
+n110w4_h1_k1_L3_s0,A-inrc2-w4,n110w4_h1,110,7,1,3,0,7-9,CT_65,3,2307,322,4242,False,absence,
+n110w4_h1_k1_L3_s1,A-inrc2-w4,n110w4_h1,110,8,1,3,1,8-10,TR_94,2,2197,307,4074,False,absence,
+n110w4_h1_k1_L3_s2,A-inrc2-w4,n110w4_h1,110,12,1,3,2,12-14,HN_16,1,1757,232,3429,True,absence,
+n110w4_h1_k1_L5_s0,A-inrc2-w4,n110w4_h1,110,12,1,5,0,12-16,CT_59,2,1755,232,3426,False,absence,
+n110w4_h1_k1_L5_s1,A-inrc2-w4,n110w4_h1,110,10,1,5,1,10-14,TR_82,3,1975,271,3756,False,absence,
+n110w4_h1_k1_L5_s2,A-inrc2-w4,n110w4_h1,110,12,1,5,2,12-16,HN_5,3,1755,232,3427,True,absence,
+n110w4_h1_k1_L7_s0,A-inrc2-w4,n110w4_h1,110,8,1,7,0,8-14,NU_39,2,2193,307,4064,False,absence,
+n110w4_h1_k1_L7_s1,A-inrc2-w4,n110w4_h1,110,11,1,7,1,11-17,TR_92,2,1863,249,3590,False,absence,
+n110w4_h1_k1_L7_s2,A-inrc2-w4,n110w4_h1,110,19,1,7,2,19-25,TR_95,1,983,119,2007,False,absence,
+n110w4_h1_k2_L1_s0,A-inrc2-w4,n110w4_h1,110,7,2,1,0,7-7,NU_22 NU_35,2,2308,322,4243,False,absence,
+n110w4_h1_k2_L1_s1,A-inrc2-w4,n110w4_h1,110,15,2,1,1,15-15,CT_54 TR_100,2,1428,201,2664,False,absence,
+n110w4_h1_k2_L1_s2,A-inrc2-w4,n110w4_h1,110,10,2,1,2,10-10,HN_2 TR_100,2,1978,271,3763,True,absence,
+n110w4_h1_k2_L3_s0,A-inrc2-w4,n110w4_h1,110,12,2,3,0,12-14,HN_1 HN_7,3,1754,232,3423,True,absence,
+n110w4_h1_k2_L3_s1,A-inrc2-w4,n110w4_h1,110,17,2,3,1,17-19,CT_48 CT_65,3,1204,163,2334,False,absence,
+n110w4_h1_k2_L3_s2,A-inrc2-w4,n110w4_h1,110,11,2,3,2,11-13,NU_23 CT_46,4,1864,249,3592,False,absence,
+n110w4_h1_k2_L5_s0,A-inrc2-w4,n110w4_h1,110,8,2,5,0,8-12,CT_70 TR_87,8,2190,307,4064,False,absence,
+n110w4_h1_k2_L5_s1,A-inrc2-w4,n110w4_h1,110,9,2,5,1,9-13,CT_62 TR_101,6,2080,291,3904,False,absence,
+n110w4_h1_k2_L5_s2,A-inrc2-w4,n110w4_h1,110,19,2,5,2,19-23,TR_86 TR_91,5,980,119,2003,False,absence,
+n110w4_h1_k2_L7_s0,A-inrc2-w4,n110w4_h1,110,16,2,7,0,16-22,HN_13 NU_30,6,1306,182,2481,True,absence,
+n110w4_h1_k2_L7_s1,A-inrc2-w4,n110w4_h1,110,9,2,7,1,9-15,CT_68 CT_73,5,2076,291,3895,False,absence,
+n110w4_h1_k2_L7_s2,A-inrc2-w4,n110w4_h1,110,17,2,7,2,17-23,HN_5 TR_80,6,1196,163,2319,True,absence,
+n110w4_h1_k3_L1_s0,A-inrc2-w4,n110w4_h1,110,7,3,1,0,7-7,NU_38 CT_49 TR_94,3,2307,322,4242,False,absence,
+n110w4_h1_k3_L1_s1,A-inrc2-w4,n110w4_h1,110,13,3,1,1,13-13,HN_12 NU_28 TR_107,3,1647,225,3127,True,absence,
+n110w4_h1_k3_L1_s2,A-inrc2-w4,n110w4_h1,110,18,3,1,2,18-18,HN_6 CT_52 CT_72,3,1097,142,2179,True,absence,
+n110w4_h1_k3_L3_s0,A-inrc2-w4,n110w4_h1,110,18,3,3,0,18-20,HN_8 CT_69 TR_98,8,1091,142,2166,True,absence,
+n110w4_h1_k3_L3_s1,A-inrc2-w4,n110w4_h1,110,14,3,3,1,14-16,CT_59 TR_96 TR_100,7,1531,218,2820,False,absence,
+n110w4_h1_k3_L3_s2,A-inrc2-w4,n110w4_h1,110,7,3,3,2,7-9,NU_22 CT_59 TR_85,6,2301,322,4233,False,absence,
+n110w4_h1_k3_L5_s0,A-inrc2-w4,n110w4_h1,110,12,3,5,0,12-16,NU_27 CT_64 CT_68,6,1745,232,3406,False,absence,
+n110w4_h1_k3_L5_s1,A-inrc2-w4,n110w4_h1,110,15,3,5,1,15-19,CT_51 TR_89 TR_106,12,1415,201,2645,False,absence,
+n110w4_h1_k3_L5_s2,A-inrc2-w4,n110w4_h1,110,7,3,5,2,7-11,CT_41 TR_80 TR_94,9,2295,322,4224,False,absence,
+n110w4_h1_k3_L7_s0,A-inrc2-w4,n110w4_h1,110,14,3,7,0,14-20,HN_15 CT_68 CT_78,10,1519,218,2793,True,absence,
+n110w4_h1_k3_L7_s1,A-inrc2-w4,n110w4_h1,110,11,3,7,1,11-17,HN_3 NU_28 TR_97,13,1849,249,3569,True,absence,
+n110w4_h1_k3_L7_s2,A-inrc2-w4,n110w4_h1,110,12,3,7,2,12-18,HN_12 TR_80 TR_107,11,1739,232,3399,True,absence,
+n110w4_h1_req-off1_s0,A-req-off,n110w4_h1,110,9,0,0,0,24-24,HN_3,1,2089,291,3921,True,req-off,1
+n110w4_h1_req-off2_s0,A-req-off,n110w4_h1,110,15,0,0,0,17-18,CT_60 TR_87,2,1428,201,2664,False,req-off,2
+n110w4_h1_req-off3_s0,A-req-off,n110w4_h1,110,7,0,0,0,9-22,HN_17 CT_51 TR_95,3,2307,322,4242,True,req-off,3
+n110w4_h1_req-shift1_s0,A-req-shift,n110w4_h1,110,18,0,0,0,23-23,,0,1099,142,2181,False,req-shift,1
+n110w4_h1_req-shift2_s0,A-req-shift,n110w4_h1,110,19,0,0,0,22-22,,0,988,119,2020,False,req-shift,2
+n110w4_h1_req-shift3_s0,A-req-shift,n110w4_h1,110,11,0,0,0,20-27,,0,1867,249,3599,False,req-shift,3
+n110w4_h1_req-weekend1_s0,A-req-weekend,n110w4_h1,110,18,0,0,0,26-27,HN_6,2,1098,142,2178,True,req-weekend,1
+n110w4_h1_req-weekend2_s0,A-req-weekend,n110w4_h1,110,17,0,0,0,19-20,HN_8 TR_109,4,1206,163,2337,True,req-weekend,2
+n110w4_h1_req-weekend3_s0,A-req-weekend,n110w4_h1,110,14,0,0,0,26-27,HN_8 CT_59 TR_104,6,1534,218,2819,True,req-weekend,3
+n120w4_h0_cap-cons1_s0,A-cap-cons,n120w4_h0,120,9,0,0,0,9-27,,0,2280,260,4049,False,cap-cons,1
+n120w4_h0_cap-cons2_s0,A-cap-cons,n120w4_h0,120,7,0,0,0,7-27,,0,2520,302,4371,False,cap-cons,2
+n120w4_h0_cap-cons3_s0,A-cap-cons,n120w4_h0,120,9,0,0,0,9-27,,0,2280,260,4049,False,cap-cons,3
+n120w4_h0_cap-night2_s0,A-cap-night,n120w4_h0,120,16,0,0,0,16-27,,0,1440,154,2598,False,cap-night,2
+n120w4_h0_cap-night3_s0,A-cap-night,n120w4_h0,120,15,0,0,0,15-27,,0,1560,178,2756,False,cap-night,3
+n120w4_h0_cap-night4_s0,A-cap-night,n120w4_h0,120,7,0,0,0,7-27,,0,2520,302,4371,False,cap-night,4
+n120w4_h0_demand10_s0,A-demand,n120w4_h0,120,16,0,0,0,16-18,,0,1440,121,2598,False,demand,10
+n120w4_h0_demand20_s0,A-demand,n120w4_h0,120,15,0,0,0,15-17,,0,1560,133,2756,False,demand,20
+n120w4_h0_demand5_s0,A-demand,n120w4_h0,120,7,0,0,0,7-9,,0,2520,271,4371,False,demand,5
+n120w4_h0_k1_L1_s0,A-inrc2-w4,n120w4_h0,120,9,1,1,0,9-9,CT_61,1,2279,260,4048,False,absence,
+n120w4_h0_k1_L1_s1,A-inrc2-w4,n120w4_h0,120,11,1,1,1,11-11,TR_116,1,2039,234,3718,False,absence,
+n120w4_h0_k1_L1_s2,A-inrc2-w4,n120w4_h0,120,13,1,1,2,13-13,TR_115,1,1799,202,3237,False,absence,
+n120w4_h0_k1_L3_s0,A-inrc2-w4,n120w4_h0,120,12,1,3,0,12-14,NU_24,1,1917,216,3549,False,absence,
+n120w4_h0_k1_L3_s1,A-inrc2-w4,n120w4_h0,120,17,1,3,1,17-19,TR_110,1,1317,132,2435,False,absence,
+n120w4_h0_k1_L3_s2,A-inrc2-w4,n120w4_h0,120,11,1,3,2,11-13,TR_109,1,2037,234,3712,False,absence,
+n120w4_h0_k1_L5_s0,A-inrc2-w4,n120w4_h0,120,9,1,5,0,9-13,NU_47,3,2275,260,4040,False,absence,
+n120w4_h0_k1_L5_s1,A-inrc2-w4,n120w4_h0,120,8,1,5,1,8-12,HN_12,1,2395,280,4201,True,absence,
+n120w4_h0_k1_L5_s2,A-inrc2-w4,n120w4_h0,120,16,1,5,2,16-20,NU_37,2,1435,154,2588,False,absence,
+n120w4_h0_k1_L7_s0,A-inrc2-w4,n120w4_h0,120,18,1,7,0,18-24,HN_1,4,1193,117,2267,True,absence,
+n120w4_h0_k1_L7_s1,A-inrc2-w4,n120w4_h0,120,11,1,7,1,11-17,NU_47,2,2033,234,3705,False,absence,
+n120w4_h0_k1_L7_s2,A-inrc2-w4,n120w4_h0,120,10,1,7,2,10-16,CT_70,3,2153,246,3871,False,absence,
+n120w4_h0_k2_L1_s0,A-inrc2-w4,n120w4_h0,120,18,2,1,0,18-18,CT_51 TR_95,2,1198,117,2277,False,absence,
+n120w4_h0_k2_L1_s1,A-inrc2-w4,n120w4_h0,120,7,2,1,1,7-7,CT_56 TR_119,2,2518,302,4369,False,absence,
+n120w4_h0_k2_L1_s2,A-inrc2-w4,n120w4_h0,120,15,2,1,2,15-15,NU_21 TR_118,2,1558,178,2754,False,absence,
+n120w4_h0_k2_L3_s0,A-inrc2-w4,n120w4_h0,120,10,2,3,0,10-12,NU_44 TR_103,4,2154,246,3874,False,absence,
+n120w4_h0_k2_L3_s1,A-inrc2-w4,n120w4_h0,120,14,2,3,1,14-16,NU_29 TR_110,5,1674,193,2914,False,absence,
+n120w4_h0_k2_L3_s2,A-inrc2-w4,n120w4_h0,120,16,2,3,2,16-18,NU_33 TR_104,3,1434,154,2589,False,absence,
+n120w4_h0_k2_L5_s0,A-inrc2-w4,n120w4_h0,120,13,2,5,0,13-17,NU_27 TR_95,7,1790,202,3224,False,absence,
+n120w4_h0_k2_L5_s1,A-inrc2-w4,n120w4_h0,120,19,2,5,1,19-23,NU_30 CT_76,4,1070,100,2097,False,absence,
+n120w4_h0_k2_L5_s2,A-inrc2-w4,n120w4_h0,120,17,2,5,2,17-21,NU_47 TR_104,5,1310,132,2422,False,absence,
+n120w4_h0_k2_L7_s0,A-inrc2-w4,n120w4_h0,120,20,2,7,0,20-26,CT_68 TR_92,8,946,95,1774,False,absence,
+n120w4_h0_k2_L7_s1,A-inrc2-w4,n120w4_h0,120,15,2,7,1,15-21,NU_34 CT_64,6,1546,178,2730,False,absence,
+n120w4_h0_k2_L7_s2,A-inrc2-w4,n120w4_h0,120,11,2,7,2,11-17,TR_115 TR_117,7,2026,234,3694,False,absence,
+n120w4_h0_k3_L1_s0,A-inrc2-w4,n120w4_h0,120,9,3,1,0,9-9,NU_44 CT_61 CT_65,3,2277,260,4046,False,absence,
+n120w4_h0_k3_L1_s1,A-inrc2-w4,n120w4_h0,120,16,3,1,1,16-16,CT_69 CT_72 TR_103,3,1437,154,2595,False,absence,
+n120w4_h0_k3_L1_s2,A-inrc2-w4,n120w4_h0,120,11,3,1,2,11-11,NU_47 TR_102 TR_116,3,2037,234,3716,False,absence,
+n120w4_h0_k3_L3_s0,A-inrc2-w4,n120w4_h0,120,19,3,3,0,19-21,CT_69 CT_88 CT_89,4,1071,100,2097,False,absence,
+n120w4_h0_k3_L3_s1,A-inrc2-w4,n120w4_h0,120,9,3,3,1,9-11,HN_9 NU_49 CT_51,8,2271,260,4039,True,absence,
+n120w4_h0_k3_L3_s2,A-inrc2-w4,n120w4_h0,120,8,3,3,2,8-10,HN_2 NU_42 CT_57,7,2391,280,4200,True,absence,
+n120w4_h0_k3_L5_s0,A-inrc2-w4,n120w4_h0,120,10,3,5,0,10-14,NU_29 NU_37 TR_113,7,2145,246,3855,False,absence,
+n120w4_h0_k3_L5_s1,A-inrc2-w4,n120w4_h0,120,14,3,5,1,14-18,CT_77 CT_87 TR_118,6,1665,193,2897,False,absence,
+n120w4_h0_k3_L5_s2,A-inrc2-w4,n120w4_h0,120,8,3,5,2,8-12,NU_20 TR_105 TR_114,10,2385,280,4188,False,absence,
+n120w4_h0_k3_L7_s0,A-inrc2-w4,n120w4_h0,120,9,3,7,0,9-15,NU_48 CT_64 TR_93,10,2259,260,4011,False,absence,
+n120w4_h0_k3_L7_s1,A-inrc2-w4,n120w4_h0,120,20,3,7,1,20-26,HN_11 CT_60 CT_68,14,939,95,1764,True,absence,
+n120w4_h0_k3_L7_s2,A-inrc2-w4,n120w4_h0,120,9,3,7,2,9-15,HN_0 CT_74 CT_85,9,2259,260,4010,True,absence,
+n120w4_h0_req-off1_s0,A-req-off,n120w4_h0,120,12,0,0,0,17-17,CT_70,1,1919,216,3555,False,req-off,1
+n120w4_h0_req-off2_s0,A-req-off,n120w4_h0,120,8,0,0,0,18-21,HN_3 TR_119,2,2398,280,4209,True,req-off,2
+n120w4_h0_req-off3_s0,A-req-off,n120w4_h0,120,17,0,0,0,17-18,HN_3 CT_70 CT_82,3,1317,132,2438,True,req-off,3
+n120w4_h0_req-shift1_s0,A-req-shift,n120w4_h0,120,11,0,0,0,15-15,,0,2039,234,3718,False,req-shift,1
+n120w4_h0_req-shift2_s0,A-req-shift,n120w4_h0,120,16,0,0,0,24-26,,0,1438,154,2595,False,req-shift,2
+n120w4_h0_req-shift3_s0,A-req-shift,n120w4_h0,120,12,0,0,0,14-26,,0,1917,216,3552,False,req-shift,3
+n120w4_h0_req-weekend1_s0,A-req-weekend,n120w4_h0,120,12,0,0,0,26-27,HN_13,1,1918,216,3551,True,req-weekend,1
+n120w4_h0_req-weekend2_s0,A-req-weekend,n120w4_h0,120,7,0,0,0,26-27,NU_25 CT_86,4,2516,302,4363,False,req-weekend,2
+n120w4_h0_req-weekend3_s0,A-req-weekend,n120w4_h0,120,17,0,0,0,19-20,HN_7 HN_14 NU_22,6,1314,132,2429,True,req-weekend,3
+n120w4_h1_cap-cons1_s0,A-cap-cons,n120w4_h1,120,17,0,0,0,17-27,,0,1320,154,2427,False,cap-cons,1
+n120w4_h1_cap-cons2_s0,A-cap-cons,n120w4_h1,120,18,0,0,0,18-27,,0,1200,135,2263,False,cap-cons,2
+n120w4_h1_cap-cons3_s0,A-cap-cons,n120w4_h1,120,12,0,0,0,12-27,,0,1920,227,3555,False,cap-cons,3
+n120w4_h1_cap-night2_s0,A-cap-night,n120w4_h1,120,20,0,0,0,20-27,,0,960,115,1775,False,cap-night,2
+n120w4_h1_cap-night3_s0,A-cap-night,n120w4_h1,120,20,0,0,0,20-27,,0,960,115,1775,False,cap-night,3
+n120w4_h1_cap-night4_s0,A-cap-night,n120w4_h1,120,10,0,0,0,10-27,,0,2160,257,3885,False,cap-night,4
+n120w4_h1_demand10_s0,A-demand,n120w4_h1,120,8,0,0,0,8-10,,0,2400,263,4198,False,demand,10
+n120w4_h1_demand20_s0,A-demand,n120w4_h1,120,10,0,0,0,10-12,,0,2160,226,3885,False,demand,20
+n120w4_h1_demand5_s0,A-demand,n120w4_h1,120,11,0,0,0,11-13,,0,2040,220,3720,False,demand,5
+n120w4_h1_k1_L1_s0,A-inrc2-w4,n120w4_h1,120,17,1,1,0,17-17,HN_16,1,1319,154,2426,True,absence,
+n120w4_h1_k1_L1_s1,A-inrc2-w4,n120w4_h1,120,7,1,1,1,7-7,NU_30,1,2519,310,4360,False,absence,
+n120w4_h1_k1_L1_s2,A-inrc2-w4,n120w4_h1,120,19,1,1,2,19-19,TR_108,1,1079,119,2094,False,absence,
+n120w4_h1_k1_L3_s0,A-inrc2-w4,n120w4_h1,120,8,1,3,0,8-10,NU_28,2,2397,297,4194,False,absence,
+n120w4_h1_k1_L3_s1,A-inrc2-w4,n120w4_h1,120,15,1,3,1,15-17,TR_112,2,1557,186,2742,False,absence,
+n120w4_h1_k1_L3_s2,A-inrc2-w4,n120w4_h1,120,12,1,3,2,12-14,CT_52,3,1917,227,3550,False,absence,
+n120w4_h1_k1_L5_s0,A-inrc2-w4,n120w4_h1,120,8,1,5,0,8-12,TR_99,3,2395,297,4190,False,absence,
+n120w4_h1_k1_L5_s1,A-inrc2-w4,n120w4_h1,120,16,1,5,1,16-20,CT_68,3,1435,170,2576,False,absence,
+n120w4_h1_k1_L5_s2,A-inrc2-w4,n120w4_h1,120,15,1,5,2,15-19,NU_43,4,1555,186,2739,False,absence,
+n120w4_h1_k1_L7_s0,A-inrc2-w4,n120w4_h1,120,18,1,7,0,18-24,NU_43,1,1193,135,2248,False,absence,
+n120w4_h1_k1_L7_s1,A-inrc2-w4,n120w4_h1,120,17,1,7,1,17-23,HN_8,4,1313,154,2415,True,absence,
+n120w4_h1_k1_L7_s2,A-inrc2-w4,n120w4_h1,120,7,1,7,2,7-13,HN_12,3,2513,310,4348,True,absence,
+n120w4_h1_k2_L1_s0,A-inrc2-w4,n120w4_h1,120,11,2,1,0,11-11,NU_21 TR_105,2,2038,243,3718,False,absence,
+n120w4_h1_k2_L1_s1,A-inrc2-w4,n120w4_h1,120,17,2,1,1,17-17,NU_38 CT_67,2,1318,154,2425,False,absence,
+n120w4_h1_k2_L1_s2,A-inrc2-w4,n120w4_h1,120,11,2,1,2,11-11,NU_49 TR_105,2,2038,243,3718,False,absence,
+n120w4_h1_k2_L3_s0,A-inrc2-w4,n120w4_h1,120,14,2,3,0,14-16,NU_31 NU_40,5,1674,204,2901,False,absence,
+n120w4_h1_k2_L3_s1,A-inrc2-w4,n120w4_h1,120,17,2,3,1,17-19,CT_77 TR_115,4,1314,154,2417,False,absence,
+n120w4_h1_k2_L3_s2,A-inrc2-w4,n120w4_h1,120,12,2,3,2,12-14,NU_37 CT_52,6,1914,227,3545,False,absence,
+n120w4_h1_k2_L5_s0,A-inrc2-w4,n120w4_h1,120,16,2,5,0,16-20,NU_29 CT_66,6,1430,170,2567,False,absence,
+n120w4_h1_k2_L5_s1,A-inrc2-w4,n120w4_h1,120,20,2,5,1,20-24,CT_54 CT_80,6,950,115,1759,False,absence,
+n120w4_h1_k2_L5_s2,A-inrc2-w4,n120w4_h1,120,18,2,5,2,18-22,CT_68 CT_81,7,1190,135,2246,False,absence,
+n120w4_h1_k2_L7_s0,A-inrc2-w4,n120w4_h1,120,16,2,7,0,16-22,CT_84 TR_107,11,1426,170,2564,False,absence,
+n120w4_h1_k2_L7_s1,A-inrc2-w4,n120w4_h1,120,8,2,7,1,8-14,NU_20 CT_65,8,2386,297,4174,False,absence,
+n120w4_h1_k2_L7_s2,A-inrc2-w4,n120w4_h1,120,14,2,7,2,14-20,HN_6 CT_55,7,1666,204,2883,True,absence,
+n120w4_h1_k3_L1_s0,A-inrc2-w4,n120w4_h1,120,17,3,1,0,17-17,CT_74 CT_80 TR_106,3,1317,154,2424,False,absence,
+n120w4_h1_k3_L1_s1,A-inrc2-w4,n120w4_h1,120,10,3,1,1,10-10,NU_38 NU_43 TR_96,3,2157,257,3882,False,absence,
+n120w4_h1_k3_L1_s2,A-inrc2-w4,n120w4_h1,120,20,3,1,2,20-20,NU_25 NU_29 TR_93,3,957,115,1769,False,absence,
+n120w4_h1_k3_L3_s0,A-inrc2-w4,n120w4_h1,120,17,3,3,0,17-19,HN_0 HN_10 NU_49,7,1311,154,2413,True,absence,
+n120w4_h1_k3_L3_s1,A-inrc2-w4,n120w4_h1,120,15,3,3,1,15-17,TR_100 TR_107 TR_112,5,1551,186,2733,False,absence,
+n120w4_h1_k3_L3_s2,A-inrc2-w4,n120w4_h1,120,15,3,3,2,15-17,TR_96 TR_99 TR_102,4,1551,186,2732,False,absence,
+n120w4_h1_k3_L5_s0,A-inrc2-w4,n120w4_h1,120,13,3,5,0,13-17,HN_13 CT_73 TR_91,10,1785,218,3209,True,absence,
+n120w4_h1_k3_L5_s1,A-inrc2-w4,n120w4_h1,120,7,3,5,1,7-11,NU_32 TR_95 TR_105,12,2505,310,4343,False,absence,
+n120w4_h1_k3_L5_s2,A-inrc2-w4,n120w4_h1,120,14,3,5,2,14-18,CT_75 CT_78 TR_101,11,1665,204,2889,False,absence,
+n120w4_h1_k3_L7_s0,A-inrc2-w4,n120w4_h1,120,7,3,7,0,7-13,NU_38 CT_56 TR_94,14,2499,310,4327,False,absence,
+n120w4_h1_k3_L7_s1,A-inrc2-w4,n120w4_h1,120,16,3,7,1,16-22,HN_0 NU_46 TR_102,12,1419,170,2549,True,absence,
+n120w4_h1_k3_L7_s2,A-inrc2-w4,n120w4_h1,120,10,3,7,2,10-16,CT_87 TR_102 TR_105,12,2139,257,3849,False,absence,
+n120w4_h1_req-off1_s0,A-req-off,n120w4_h1,120,13,0,0,0,17-17,CT_58,1,1799,218,3231,False,req-off,1
+n120w4_h1_req-off2_s0,A-req-off,n120w4_h1,120,20,0,0,0,21-25,HN_9 NU_28,2,958,115,1773,True,req-off,2
+n120w4_h1_req-off3_s0,A-req-off,n120w4_h1,120,7,0,0,0,10-23,HN_15 TR_104 TR_111,3,2517,310,4357,True,req-off,3
+n120w4_h1_req-shift1_s0,A-req-shift,n120w4_h1,120,9,0,0,0,10-10,,0,2279,279,4035,False,req-shift,1
+n120w4_h1_req-shift2_s0,A-req-shift,n120w4_h1,120,9,0,0,0,15-18,,0,2278,279,4034,False,req-shift,2
+n120w4_h1_req-shift3_s0,A-req-shift,n120w4_h1,120,17,0,0,0,21-23,,0,1317,154,2424,False,req-shift,3
+n120w4_h1_req-weekend1_s0,A-req-weekend,n120w4_h1,120,16,0,0,0,19-20,TR_94,2,1438,170,2581,False,req-weekend,1
+n120w4_h1_req-weekend2_s0,A-req-weekend,n120w4_h1,120,19,0,0,0,19-20,HN_10 CT_81,4,1076,119,2088,True,req-weekend,2
+n120w4_h1_req-weekend3_s0,A-req-weekend,n120w4_h1,120,11,0,0,0,19-20,HN_17 CT_68 TR_91,6,2034,243,3708,True,req-weekend,3
+wk-c-n035w4_0_1-7-1-8_k0_L0_s0,B-wickert-cont,wk-c-n035w4_0_1-7-1-8,35,4,0,0,0,4-27,NU_9 NU_16 CT_18 TR_32,16,824,131,1496,True,absence,
+wk-c-n035w4_0_4-2-1-6_k0_L0_s0,B-wickert-cont,wk-c-n035w4_0_4-2-1-6,35,6,0,0,0,6-25,NU_6 NU_16 CT_19 CT_24,9,761,125,1365,False,absence,
+wk-c-n035w4_0_5-9-5-6_k0_L0_s0,B-wickert-cont,wk-c-n035w4_0_5-9-5-6,35,3,0,0,0,3-24,NU_12 NU_15 CT_18 TR_30,8,867,128,1562,True,absence,
+wk-c-n035w4_0_9-8-7-7_k0_L0_s0,B-wickert-cont,wk-c-n035w4_0_9-8-7-7,35,3,0,0,0,3-25,HN_5 NU_10 CT_20 TR_31,7,868,139,1557,True,absence,
+wk-c-n035w4_1_0-6-9-2_k0_L0_s0,B-wickert-cont,wk-c-n035w4_1_0-6-9-2,35,3,0,0,0,3-23,HN_1 NU_9 NU_14,10,865,140,1553,True,absence,
+wk-c-n035w4_2_8-6-7-1_k0_L0_s0,B-wickert-cont,wk-c-n035w4_2_8-6-7-1,35,3,0,0,0,3-25,HN_0 HN_1 NU_14 CT_28,12,863,139,1555,True,absence,
+wk-c-n035w4_2_8-8-7-5_k0_L0_s0,B-wickert-cont,wk-c-n035w4_2_8-8-7-5,35,3,0,0,0,3-25,HN_2 HN_4 HN_5 NU_9,11,864,140,1562,True,absence,
+wk-c-n035w4_2_9-2-2-6_k0_L0_s0,B-wickert-cont,wk-c-n035w4_2_9-2-2-6,35,5,0,0,0,5-25,NU_7 NU_9 CT_19 CT_20,13,792,133,1448,False,absence,
+wk-c-n035w4_2_9-7-2-2_k0_L0_s0,B-wickert-cont,wk-c-n035w4_2_9-7-2-2,35,5,0,0,0,5-24,CT_20 CT_21 CT_25 CT_27,14,791,131,1447,False,absence,
+wk-c-n035w4_2_9-9-2-1_k0_L0_s0,B-wickert-cont,wk-c-n035w4_2_9-9-2-1,35,3,0,0,0,3-27,HN_5 CT_17 CT_18 TR_31,14,861,138,1537,True,absence,
+wk-c-n035w8_0_6-2-9-8-7-7-9-8_k0_L0_s0,B-wickert-cont,wk-c-n035w8_0_6-2-9-8-7-7-9-8,35,6,0,0,0,6-53,HN_0 NU_10 CT_22 CT_27 CT_28 TR_30 TR_31,22,1728,222,3008,True,absence,
+wk-c-n035w8_1_0-8-1-6-1-7-2-0_k0_L0_s0,B-wickert-cont,wk-c-n035w8_1_0-8-1-6-1-7-2-0,35,5,0,0,0,5-53,HN_2 HN_5 NU_10 NU_12 NU_15 CT_23 TR_32,26,1759,240,3105,True,absence,
+wk-c-n035w8_1_0-8-4-0-9-1-3-2_k0_L0_s0,B-wickert-cont,wk-c-n035w8_1_0-8-4-0-9-1-3-2,35,5,0,0,0,5-53,HN_2 NU_7 CT_17 CT_24 CT_26 TR_30 TR_31,21,1764,239,3114,True,absence,
+wk-c-n035w8_1_1-4-4-9-3-5-3-2_k0_L0_s0,B-wickert-cont,wk-c-n035w8_1_1-4-4-9-3-5-3-2,35,6,0,0,0,6-55,HN_0 HN_2 HN_3 NU_6 NU_7 NU_16 TR_29 TR_32,15,1735,227,3027,True,absence,
+wk-c-n035w8_1_7-0-6-2-1-1-1-6_k0_L0_s0,B-wickert-cont,wk-c-n035w8_1_7-0-6-2-1-1-1-6,35,4,0,0,0,4-53,HN_2 HN_4 NU_6 NU_8 NU_15 CT_25 TR_31 TR_32,21,1799,257,3159,True,absence,
+wk-c-n035w8_2_2-1-7-1-8-7-4-2_k0_L0_s0,B-wickert-cont,wk-c-n035w8_2_2-1-7-1-8-7-4-2,35,6,0,0,0,6-53,HN_0 HN_4 NU_7 NU_13 NU_15 CT_19 CT_20 CT_25,17,1733,229,3024,True,absence,
+wk-c-n035w8_2_7-1-4-9-2-2-6-7_k0_L0_s0,B-wickert-cont,wk-c-n035w8_2_7-1-4-9-2-2-6-7,35,4,0,0,0,4-55,HN_1 HN_3 NU_7 NU_12 CT_23 CT_28 TR_32,20,1800,242,3155,True,absence,
+wk-c-n035w8_2_8-8-7-5-0-0-6-9_k0_L0_s0,B-wickert-cont,wk-c-n035w8_2_8-8-7-5-0-0-6-9,35,4,0,0,0,4-54,HN_1 HN_4 HN_5 NU_14 CT_19 CT_20 TR_29 TR_33,24,1796,245,3151,True,absence,
+wk-c-n035w8_2_9-5-6-3-9-9-2-1_k0_L0_s0,B-wickert-cont,wk-c-n035w8_2_9-5-6-3-9-9-2-1,35,5,0,0,0,5-55,HN_0 HN_4 HN_5 NU_7 NU_9 NU_10 CT_27 CT_28,18,1767,236,3106,True,absence,
+wk-c-n035w8_2_9-7-2-2-5-7-4-3_k0_L0_s0,B-wickert-cont,wk-c-n035w8_2_9-7-2-2-5-7-4-3,35,6,0,0,0,6-53,HN_3 HN_5 CT_20 CT_24 CT_28 TR_30,19,1731,225,3023,True,absence,
+wk-c-n070w4_0_3-6-5-1_k0_L0_s0,B-wickert-cont,wk-c-n070w4_0_3-6-5-1,70,3,0,0,0,3-27,HN_0 NU_17 NU_18 NU_39 CT_44 CT_54 TR_60,19,1731,327,3064,True,absence,
+wk-c-n070w4_0_4-9-6-7_k0_L0_s0,B-wickert-cont,wk-c-n070w4_0_4-9-6-7,70,3,0,0,0,3-27,NU_19 NU_26 CT_52 CT_53 CT_54 CT_55 CT_59 TR_64,23,1727,326,3056,True,absence,
+wk-c-n070w4_0_4-9-7-6_k0_L0_s0,B-wickert-cont,wk-c-n070w4_0_4-9-7-6,70,6,0,0,0,6-27,HN_0 NU_9 NU_11 NU_12 NU_17 CT_42 CT_59 TR_65,19,1521,280,2683,True,absence,
+wk-c-n070w4_0_8-6-0-8_k0_L0_s0,B-wickert-cont,wk-c-n070w4_0_8-6-0-8,70,3,0,0,0,3-24,NU_21 NU_27 NU_35 CT_44 CT_47 CT_51 TR_63,20,1730,327,3057,True,absence,
+wk-c-n070w4_0_9-1-7-5_k0_L0_s0,B-wickert-cont,wk-c-n070w4_0_9-1-7-5,70,3,0,0,0,3-25,HN_1 NU_9 NU_30 CT_44 CT_50 CT_56 TR_68,17,1733,321,3080,True,absence,
+wk-c-n070w4_1_1-3-8-8_k0_L0_s0,B-wickert-cont,wk-c-n070w4_1_1-3-8-8,70,4,0,0,0,4-27,NU_20 NU_21 NU_33 NU_38 NU_39 CT_56 TR_68 TR_69,22,1658,328,2952,True,absence,
+wk-c-n070w4_2_0-5-6-8_k0_L0_s0,B-wickert-cont,wk-c-n070w4_2_0-5-6-8,70,5,0,0,0,5-27,NU_14 NU_19 NU_30 CT_55 CT_56 TR_62 TR_68,25,1585,305,2853,True,absence,
+wk-c-n070w4_2_3-5-8-2_k0_L0_s0,B-wickert-cont,wk-c-n070w4_2_3-5-8-2,70,3,0,0,0,3-22,NU_12 NU_13 NU_15 NU_19 NU_23 NU_31 CT_57 TR_68,16,1734,338,3070,True,absence,
+wk-c-n070w4_2_5-8-2-5_k0_L0_s0,B-wickert-cont,wk-c-n070w4_2_5-8-2-5,70,3,0,0,0,3-25,HN_0 HN_4 NU_19 NU_20 NU_31 NU_33 NU_35 TR_63,16,1734,349,3058,True,absence,
+wk-c-n070w4_2_9-5-6-5_k0_L0_s0,B-wickert-cont,wk-c-n070w4_2_9-5-6-5,70,3,0,0,0,3-25,NU_10 NU_13 NU_28 CT_45 CT_49 CT_54 TR_63,21,1729,329,3056,True,absence,
+wk-c-n070w8_0_3-3-9-2-3-7-5-2_k0_L0_s0,B-wickert-cont,wk-c-n070w8_0_3-3-9-2-3-7-5-2,70,3,0,0,0,3-52,HN_3 HN_7 NU_8 NU_15 NU_23 NU_24 NU_30 NU_32 NU_33 NU_38 NU_39 CT_40 CT_43 CT_44 CT_53 TR_69,36,3674,670,6585,True,absence,
+wk-c-n070w8_0_9-3-0-7-2-1-1-0_k0_L0_s0,B-wickert-cont,wk-c-n070w8_0_9-3-0-7-2-1-1-0,70,4,0,0,0,4-55,HN_2 HN_4 HN_5 HN_6 NU_19 NU_27 NU_30 NU_36 CT_43 CT_46 CT_47 CT_49 TR_64 TR_65 TR_66,41,3599,675,6467,True,absence,
+wk-c-n070w8_1_5-6-8-5-7-8-5-6_k0_L0_s0,B-wickert-cont,wk-c-n070w8_1_5-6-8-5-7-8-5-6,70,3,0,0,0,3-55,HN_1 HN_7 NU_10 NU_11 NU_21 NU_24 NU_27 NU_34 NU_37 NU_39 CT_45 CT_46 CT_54 CT_56 TR_63,38,3672,645,6573,True,absence,
+wk-c-n070w8_1_9-8-9-9-2-8-1-4_k0_L0_s0,B-wickert-cont,wk-c-n070w8_1_9-8-9-9-2-8-1-4,70,5,0,0,0,5-55,HN_0 HN_5 NU_9 NU_13 NU_18 NU_25 NU_26 NU_30 NU_33 NU_34 CT_46 CT_54 CT_57 TR_61 TR_69,34,3536,629,6380,True,absence,
+wk-c-n070w8_2_4-9-2-0-2-7-0-6_k0_L0_s0,B-wickert-cont,wk-c-n070w8_2_4-9-2-0-2-7-0-6,70,3,0,0,0,3-55,HN_3 HN_5 NU_13 NU_16 NU_21 NU_22 NU_25 NU_32 NU_37 CT_40 CT_43 CT_45 CT_46 CT_49 CT_56,37,3673,654,6596,True,absence,
+wk-c-n070w8_2_5-1-3-0-8-0-5-8_k0_L0_s0,B-wickert-cont,wk-c-n070w8_2_5-1-3-0-8-0-5-8,70,4,0,0,0,4-53,HN_5 NU_10 NU_12 NU_14 NU_27 NU_31 NU_32 NU_37 NU_39 CT_41 CT_45 CT_50 CT_51 CT_56 TR_64,41,3599,642,6484,True,absence,
+wk-c-n070w8_2_5-7-4-8-7-2-9-9_k0_L0_s0,B-wickert-cont,wk-c-n070w8_2_5-7-4-8-7-2-9-9,70,4,0,0,0,4-53,HN_1 HN_2 NU_16 NU_20 NU_22 NU_31 NU_32 CT_42 CT_43 CT_56 CT_57 TR_63 TR_64 TR_65,46,3594,657,6466,True,absence,
+wk-c-n070w8_2_6-3-0-1-8-1-5-9_k0_L0_s0,B-wickert-cont,wk-c-n070w8_2_6-3-0-1-8-1-5-9,70,4,0,0,0,4-53,HN_1 HN_6 NU_9 NU_12 NU_13 NU_28 NU_32 NU_39 CT_45 CT_50 CT_52 CT_53 CT_57 TR_60 TR_62 TR_63,41,3599,661,6474,True,absence,
+wk-c-n070w8_2_8-6-0-1-6-4-7-8_k0_L0_s0,B-wickert-cont,wk-c-n070w8_2_8-6-0-1-6-4-7-8,70,4,0,0,0,4-53,HN_0 HN_1 NU_12 NU_13 NU_25 NU_28 NU_32 NU_37 NU_38 CT_41 CT_42 CT_44 CT_49 CT_50 TR_62,31,3609,638,6506,True,absence,
+wk-c-n070w8_2_9-3-5-2-2-9-2-0_k0_L0_s0,B-wickert-cont,wk-c-n070w8_2_9-3-5-2-2-9-2-0,70,4,0,0,0,4-53,HN_1 HN_7 NU_8 NU_11 NU_13 NU_15 NU_30 NU_37 NU_38 CT_41 CT_45 CT_49 CT_51 CT_55 CT_56,50,3590,650,6466,True,absence,
+wk-c-n110w4_0_1-4-2-8_k0_L0_s0,B-wickert-cont,wk-c-n110w4_0_1-4-2-8,110,4,0,0,0,4-27,HN_8 HN_17 NU_21 NU_29 NU_39 CT_46 CT_50 CT_66 TR_90 TR_96 TR_97 TR_101,40,2600,464,4864,True,absence,
+wk-c-n110w4_0_1-9-3-5_k0_L0_s0,B-wickert-cont,wk-c-n110w4_0_1-9-3-5,110,3,0,0,0,3-27,HN_0 HN_2 HN_6 HN_12 NU_35 NU_37 CT_47 CT_51 CT_53 CT_74 TR_99 TR_102,31,2719,467,5036,True,absence,
+wk-c-n110w4_1_0-1-6-4_k0_L0_s0,B-wickert-cont,wk-c-n110w4_1_0-1-6-4,110,4,0,0,0,4-27,HN_0 HN_2 NU_20 NU_22 CT_40 CT_42 CT_53 CT_74 CT_75 TR_85 TR_88,31,2609,458,4867,True,absence,
+wk-c-n110w4_1_0-5-8-8_k0_L0_s0,B-wickert-cont,wk-c-n110w4_1_0-5-8-8,110,3,0,0,0,3-27,HN_2 HN_4 HN_9 HN_11 HN_19 CT_40 CT_44 CT_45 CT_56 CT_68 CT_77 CT_78,30,2720,493,5030,True,absence,
+wk-c-n110w4_1_2-9-2-0_k0_L0_s0,B-wickert-cont,wk-c-n110w4_1_2-9-2-0,110,4,0,0,0,4-27,HN_3 NU_21 NU_25 NU_35 NU_37 CT_40 CT_49 CT_72 CT_73 CT_78 CT_79 TR_98,29,2611,465,4871,True,absence,
+wk-c-n110w4_1_4-8-7-2_k0_L0_s0,B-wickert-cont,wk-c-n110w4_1_4-8-7-2,110,4,0,0,0,4-27,HN_3 HN_14 HN_16 HN_19 NU_22 NU_28 CT_41 CT_57 CT_75 TR_89 TR_97 TR_101,29,2611,456,4886,True,absence,
+wk-c-n110w4_2_0-2-7-0_k0_L0_s0,B-wickert-cont,wk-c-n110w4_2_0-2-7-0,110,3,0,0,0,3-27,HN_14 HN_19 NU_27 CT_48 CT_68 CT_70 CT_78 TR_89 TR_93 TR_104 TR_107,35,2715,491,5025,True,absence,
+wk-c-n110w4_2_5-1-3-0_k0_L0_s0,B-wickert-cont,wk-c-n110w4_2_5-1-3-0,110,3,0,0,0,3-27,HN_7 HN_18 NU_25 CT_41 CT_42 CT_44 CT_56 CT_65 CT_67 TR_89 TR_90 TR_96,26,2724,484,5044,True,absence,
+wk-c-n110w4_2_8-9-9-2_k0_L0_s0,B-wickert-cont,wk-c-n110w4_2_8-9-9-2,110,3,0,0,0,3-25,HN_7 NU_23 CT_44 CT_49 CT_50 CT_58 CT_60 CT_76 TR_89 TR_93 TR_102 TR_103,32,2718,491,5017,True,absence,
+wk-c-n110w4_2_9-8-4-9_k0_L0_s0,B-wickert-cont,wk-c-n110w4_2_9-8-4-9,110,3,0,0,0,3-27,NU_20 NU_32 CT_40 CT_42 CT_54 CT_65 CT_66 CT_71 TR_96 TR_102 TR_107,31,2719,483,5025,False,absence,
+wk-c-n110w8_0_2-1-1-7-2-6-4-7_k0_L0_s0,B-wickert-cont,wk-c-n110w8_0_2-1-1-7-2-6-4-7,110,4,0,0,0,4-55,HN_3 HN_8 HN_11 NU_21 NU_25 NU_28 NU_30 CT_50 CT_56 CT_58 CT_65 CT_66 CT_68 CT_74 TR_81 TR_83 TR_88 TR_91 TR_99 TR_107 TR_108,67,5653,621,10352,True,absence,
+wk-c-n110w8_0_3-2-4-9-4-1-3-7_k0_L0_s0,B-wickert-cont,wk-c-n110w8_0_3-2-4-9-4-1-3-7,110,3,0,0,0,3-55,HN_2 HN_5 HN_6 HN_9 HN_10 HN_12 NU_22 NU_26 NU_33 NU_34 NU_39 CT_40 CT_44 CT_47 CT_55 CT_67 CT_78 TR_81 TR_92 TR_94 TR_108,46,5784,614,10559,True,absence,
+wk-c-n110w8_0_5-5-2-2-5-3-4-7_k0_L0_s0,B-wickert-cont,wk-c-n110w8_0_5-5-2-2-5-3-4-7,110,3,0,0,0,3-53,HN_0 HN_2 HN_3 HN_14 HN_17 HN_19 NU_26 NU_37 CT_49 CT_52 CT_54 CT_59 CT_74 CT_76 CT_78 TR_82 TR_94 TR_102 TR_103 TR_106 TR_107,62,5768,633,10538,True,absence,
+wk-c-n110w8_0_7-8-7-5-9-7-8-1_k0_L0_s0,B-wickert-cont,wk-c-n110w8_0_7-8-7-5-9-7-8-1,110,3,0,0,0,3-55,HN_0 HN_4 HN_11 HN_12 NU_23 NU_27 NU_29 NU_32 CT_50 CT_51 CT_52 CT_59 CT_62 CT_64 CT_72 CT_78 TR_81 TR_87 TR_95 TR_97 TR_109,61,5769,635,10515,True,absence,
+wk-c-n110w8_0_8-8-0-2-3-4-6-3_k0_L0_s0,B-wickert-cont,wk-c-n110w8_0_8-8-0-2-3-4-6-3,110,3,0,0,0,3-52,HN_2 HN_7 HN_10 HN_11 NU_30 NU_31 CT_40 CT_44 CT_45 CT_49 CT_57 CT_58 CT_74 CT_75 CT_79 TR_83 TR_88 TR_99 TR_104 TR_109,68,5762,631,10463,True,absence,
+wk-c-n110w8_0_8-8-2-2-3-2-0-8_k0_L0_s0,B-wickert-cont,wk-c-n110w8_0_8-8-2-2-3-2-0-8,110,4,0,0,0,4-55,HN_0 HN_1 HN_15 HN_16 NU_29 NU_34 CT_43 CT_44 CT_50 CT_51 CT_52 CT_55 CT_62 CT_68 CT_73 CT_78 TR_87 TR_91 TR_96 TR_97 TR_109,61,5659,656,10364,True,absence,
+wk-c-n110w8_1_0-6-1-0-3-2-9-1_k0_L0_s0,B-wickert-cont,wk-c-n110w8_1_0-6-1-0-3-2-9-1,110,3,0,0,0,3-53,HN_0 HN_3 HN_8 HN_17 NU_21 NU_25 NU_28 NU_34 NU_35 NU_39 CT_44 CT_55 CT_59 CT_65 CT_70 CT_73 CT_74 CT_78 CT_79 TR_93 TR_102 TR_107,65,5765,619,10521,True,absence,
+wk-c-n110w8_1_4-1-3-6-8-8-1-3_k0_L0_s0,B-wickert-cont,wk-c-n110w8_1_4-1-3-6-8-8-1-3,110,3,0,0,0,3-53,HN_7 HN_16 NU_23 NU_26 NU_29 NU_30 NU_36 NU_37 NU_39 CT_41 CT_43 CT_44 CT_45 CT_53 CT_54 CT_58 CT_61 CT_68 CT_70 CT_78 TR_82 TR_97,63,5767,636,10474,True,absence,
+wk-c-n110w8_2_2-9-5-5-1-8-4-0_k0_L0_s0,B-wickert-cont,wk-c-n110w8_2_2-9-5-5-1-8-4-0,110,3,0,0,0,3-55,HN_1 HN_5 HN_10 HN_13 NU_27 NU_28 NU_33 NU_39 CT_41 CT_49 CT_51 CT_54 CT_56 CT_62 CT_65 CT_70 CT_72 CT_78 TR_85 TR_86 TR_87 TR_100 TR_109,64,5766,615,10522,True,absence,
+wk-c-n110w8_2_8-5-7-3-9-8-8-5_k0_L0_s0,B-wickert-cont,wk-c-n110w8_2_8-5-7-3-9-8-8-5,110,3,0,0,0,3-53,HN_0 HN_4 HN_9 HN_16 HN_18 NU_27 NU_29 CT_48 CT_49 CT_52 CT_56 CT_58 CT_59 CT_67 CT_78 CT_79 TR_85 TR_100 TR_103,53,5777,638,10545,True,absence,
+wk-r-n035w4_0_1-7-1-8_k0_L0_s0,B-wickert-rand,wk-r-n035w4_0_1-7-1-8,35,4,0,0,0,4-24,HN_2 HN_3 HN_5 NU_9 NU_16 CT_23 CT_28 TR_29,8,832,131,1510,True,absence,
+wk-r-n035w4_0_4-2-1-6_k0_L0_s0,B-wickert-rand,wk-r-n035w4_0_4-2-1-6,35,3,0,0,0,3-22,NU_8 NU_9 NU_11 NU_14 CT_20 CT_21 CT_24 TR_30,8,867,144,1550,True,absence,
+wk-r-n035w4_0_5-9-5-6_k0_L0_s0,B-wickert-rand,wk-r-n035w4_0_5-9-5-6,35,6,0,0,0,6-24,HN_3 NU_11 CT_19 CT_21 CT_25 CT_27 TR_30 TR_31,8,762,113,1366,True,absence,
+wk-r-n035w4_0_9-8-7-7_k0_L0_s0,B-wickert-rand,wk-r-n035w4_0_9-8-7-7,35,3,0,0,0,3-22,HN_0 HN_3 HN_5 NU_14 CT_18 CT_26 TR_29 TR_31,8,867,139,1556,True,absence,
+wk-r-n035w4_1_0-6-9-2_k0_L0_s0,B-wickert-rand,wk-r-n035w4_1_0-6-9-2,35,5,0,0,0,5-22,HN_2 HN_3 NU_9 CT_20 TR_29 TR_34,8,797,124,1456,True,absence,
+wk-r-n035w4_2_8-6-7-1_k0_L0_s0,B-wickert-rand,wk-r-n035w4_2_8-6-7-1,35,4,0,0,0,4-22,HN_1 HN_3 NU_6 NU_9 CT_23 TR_30,8,832,133,1509,True,absence,
+wk-r-n035w4_2_8-8-7-5_k0_L0_s0,B-wickert-rand,wk-r-n035w4_2_8-8-7-5,35,3,0,0,0,3-22,NU_6 NU_8 NU_15 CT_24 CT_25 CT_28 TR_31,8,867,140,1566,True,absence,
+wk-r-n035w4_2_9-2-2-6_k0_L0_s0,B-wickert-rand,wk-r-n035w4_2_9-2-2-6,35,4,0,0,0,4-24,HN_0 HN_5 NU_6 NU_8 CT_24 TR_29 TR_34,8,832,142,1498,True,absence,
+wk-r-n035w4_2_9-7-2-2_k0_L0_s0,B-wickert-rand,wk-r-n035w4_2_9-7-2-2,35,4,0,0,0,4-23,HN_3 NU_6 NU_15 CT_24 CT_26 TR_29 TR_32 TR_34,8,832,140,1502,True,absence,
+wk-r-n035w4_2_9-9-2-1_k0_L0_s0,B-wickert-rand,wk-r-n035w4_2_9-9-2-1,35,4,0,0,0,4-22,HN_1 NU_10 NU_16 CT_24 CT_25 CT_26 CT_27,8,832,130,1501,True,absence,
+wk-r-n035w8_0_6-2-9-8-7-7-9-8_k0_L0_s0,B-wickert-rand,wk-r-n035w8_0_6-2-9-8-7-7-9-8,35,3,0,0,0,3-51,HN_2 HN_3 NU_6 NU_12 CT_17 CT_19 CT_22 CT_26 CT_27 CT_28 TR_29 TR_30 TR_32,16,1839,236,3208,True,absence,
+wk-r-n035w8_1_0-8-1-6-1-7-2-0_k0_L0_s0,B-wickert-rand,wk-r-n035w8_1_0-8-1-6-1-7-2-0,35,4,0,0,0,4-51,HN_2 HN_4 HN_5 NU_8 NU_11 NU_13 CT_17 CT_22 CT_23 CT_24 CT_26 TR_29 TR_31 TR_33,16,1804,245,3171,True,absence,
+wk-r-n035w8_1_0-8-4-0-9-1-3-2_k0_L0_s0,B-wickert-rand,wk-r-n035w8_1_0-8-4-0-9-1-3-2,35,3,0,0,0,3-49,HN_2 HN_4 NU_6 NU_10 NU_14 CT_17 CT_21 CT_26 TR_29 TR_30 TR_31,16,1839,250,3220,True,absence,
+wk-r-n035w8_1_1-4-4-9-3-5-3-2_k0_L0_s0,B-wickert-rand,wk-r-n035w8_1_1-4-4-9-3-5-3-2,35,4,0,0,0,4-51,HN_1 HN_3 HN_4 NU_7 NU_8 NU_10 CT_17 CT_22 CT_25 CT_28 TR_29 TR_31,16,1804,234,3171,True,absence,
+wk-r-n035w8_1_7-0-6-2-1-1-1-6_k0_L0_s0,B-wickert-rand,wk-r-n035w8_1_7-0-6-2-1-1-1-6,35,3,0,0,0,3-51,HN_1 HN_4 NU_6 NU_8 NU_9 NU_10 NU_11 NU_12 NU_13 NU_14 CT_21 CT_26 CT_28 TR_32,16,1839,263,3214,True,absence,
+wk-r-n035w8_2_2-1-7-1-8-7-4-2_k0_L0_s0,B-wickert-rand,wk-r-n035w8_2_2-1-7-1-8-7-4-2,35,4,0,0,0,4-52,HN_2 HN_4 NU_7 NU_9 NU_10 NU_12 NU_14 NU_16 CT_21 CT_28 TR_30 TR_32,16,1804,237,3165,True,absence,
+wk-r-n035w8_2_7-1-4-9-2-2-6-7_k0_L0_s0,B-wickert-rand,wk-r-n035w8_2_7-1-4-9-2-2-6-7,35,3,0,0,0,3-52,HN_1 HN_2 HN_3 HN_5 NU_6 NU_7 NU_11 CT_20 CT_21 CT_22 CT_23 CT_26 TR_29 TR_31 TR_32 TR_34,16,1839,248,3214,True,absence,
+wk-r-n035w8_2_8-8-7-5-0-0-6-9_k0_L0_s0,B-wickert-rand,wk-r-n035w8_2_8-8-7-5-0-0-6-9,35,6,0,0,0,6-52,HN_1 HN_3 NU_7 NU_8 NU_10 NU_15 NU_16 CT_20 CT_22 CT_26 CT_28 TR_30 TR_32,16,1734,237,3025,True,absence,
+wk-r-n035w8_2_9-5-6-3-9-9-2-1_k0_L0_s0,B-wickert-rand,wk-r-n035w8_2_9-5-6-3-9-9-2-1,35,3,0,0,0,3-51,HN_0 HN_1 HN_2 HN_4 NU_6 NU_8 NU_9 NU_10 NU_15 CT_18 CT_22 CT_28 TR_29 TR_30 TR_32 TR_33,16,1839,245,3216,True,absence,
+wk-r-n035w8_2_9-7-2-2-5-7-4-3_k0_L0_s0,B-wickert-rand,wk-r-n035w8_2_9-7-2-2-5-7-4-3,35,4,0,0,0,4-52,HN_2 HN_3 HN_4 HN_5 NU_6 NU_10 NU_14 CT_20 CT_22 CT_24 CT_27 CT_28 TR_30,16,1804,233,3165,True,absence,
+wk-r-n070w4_0_3-6-5-1_k0_L0_s0,B-wickert-rand,wk-r-n070w4_0_3-6-5-1,70,3,0,0,0,3-24,NU_16 NU_18 NU_21 NU_26 NU_30 NU_31 CT_41 CT_45 CT_46 CT_53 CT_55 CT_56 TR_61 TR_65 TR_66,16,1734,327,3073,True,absence,
+wk-r-n070w4_0_4-9-6-7_k0_L0_s0,B-wickert-rand,wk-r-n070w4_0_4-9-6-7,70,3,0,0,0,3-23,HN_2 NU_14 NU_22 NU_26 NU_28 NU_33 NU_37 NU_39 CT_53 CT_54 CT_58 TR_64 TR_66 TR_69,16,1734,326,3064,True,absence,
+wk-r-n070w4_0_4-9-7-6_k0_L0_s0,B-wickert-rand,wk-r-n070w4_0_4-9-7-6,70,3,0,0,0,3-23,HN_5 NU_10 NU_19 NU_21 NU_25 NU_28 NU_32 NU_35 CT_41 CT_48 CT_50 CT_55 CT_56 TR_61,16,1734,326,3060,True,absence,
+wk-r-n070w4_0_8-6-0-8_k0_L0_s0,B-wickert-rand,wk-r-n070w4_0_8-6-0-8,70,3,0,0,0,3-23,HN_2 HN_4 NU_18 NU_29 NU_31 NU_37 CT_42 CT_44 CT_46 CT_53 TR_60 TR_62 TR_65 TR_69,16,1734,327,3058,True,absence,
+wk-r-n070w4_0_9-1-7-5_k0_L0_s0,B-wickert-rand,wk-r-n070w4_0_9-1-7-5,70,3,0,0,0,3-24,HN_1 HN_2 HN_4 NU_9 NU_17 NU_20 NU_26 NU_30 NU_33 CT_41 CT_47 CT_48 CT_51 CT_54 CT_56 TR_66,16,1734,321,3080,True,absence,
+wk-r-n070w4_1_1-3-8-8_k0_L0_s0,B-wickert-rand,wk-r-n070w4_1_1-3-8-8,70,4,0,0,0,4-24,HN_4 HN_5 HN_7 NU_8 NU_14 NU_21 NU_23 NU_25 NU_30 NU_31 NU_32 CT_40 CT_45 CT_58,16,1664,328,2964,True,absence,
+wk-r-n070w4_2_0-5-6-8_k0_L0_s0,B-wickert-rand,wk-r-n070w4_2_0-5-6-8,70,3,0,0,0,3-24,HN_6 HN_7 NU_11 NU_20 NU_21 NU_26 NU_35 NU_37 CT_44 CT_55 CT_56 CT_57 TR_60 TR_64 TR_65,16,1734,337,3055,True,absence,
+wk-r-n070w4_2_3-5-8-2_k0_L0_s0,B-wickert-rand,wk-r-n070w4_2_3-5-8-2,70,3,0,0,0,3-23,HN_2 HN_6 HN_7 NU_14 NU_20 NU_31 NU_33 CT_45 CT_49 CT_53 TR_65 TR_66,16,1734,338,3073,True,absence,
+wk-r-n070w4_2_5-8-2-5_k0_L0_s0,B-wickert-rand,wk-r-n070w4_2_5-8-2-5,70,3,0,0,0,3-23,HN_0 HN_6 NU_12 NU_13 NU_15 NU_17 NU_22 NU_25 NU_28 NU_29 CT_43 CT_50 CT_55 TR_60 TR_66,16,1734,349,3058,True,absence,
+wk-r-n070w4_2_9-5-6-5_k0_L0_s0,B-wickert-rand,wk-r-n070w4_2_9-5-6-5,70,3,0,0,0,3-23,HN_1 HN_2 HN_5 NU_11 NU_12 NU_13 NU_14 NU_28 NU_32 CT_42 CT_49 CT_53 CT_59 TR_65,16,1734,329,3063,True,absence,
+wk-r-n070w8_0_3-3-9-2-3-7-5-2_k0_L0_s0,B-wickert-rand,wk-r-n070w8_0_3-3-9-2-3-7-5-2,70,3,0,0,0,3-52,HN_1 HN_7 NU_10 NU_12 NU_13 NU_14 NU_17 NU_19 NU_21 NU_26 NU_28 NU_32 NU_33 NU_37 NU_39 CT_40 CT_41 CT_46 CT_48 CT_50 CT_53 CT_54 CT_56 CT_59 TR_60 TR_63 TR_64 TR_65 TR_66 TR_68,32,3678,670,6589,True,absence,
+wk-r-n070w8_0_9-3-0-7-2-1-1-0_k0_L0_s0,B-wickert-rand,wk-r-n070w8_0_9-3-0-7-2-1-1-0,70,4,0,0,0,4-52,HN_0 HN_1 HN_3 HN_5 HN_7 NU_8 NU_9 NU_13 NU_14 NU_19 NU_22 NU_33 NU_36 CT_41 CT_43 CT_46 CT_49 CT_52 TR_61 TR_62 TR_63 TR_66,32,3608,675,6481,True,absence,
+wk-r-n070w8_1_5-6-8-5-7-8-5-6_k0_L0_s0,B-wickert-rand,wk-r-n070w8_1_5-6-8-5-7-8-5-6,70,3,0,0,0,3-52,HN_5 HN_7 NU_9 NU_10 NU_24 NU_25 NU_32 NU_33 NU_34 NU_35 CT_40 CT_43 CT_45 CT_47 CT_49 CT_50 CT_54 CT_55 CT_58 TR_60 TR_61 TR_62 TR_64 TR_66,32,3678,645,6590,True,absence,
+wk-r-n070w8_1_9-8-9-9-2-8-1-4_k0_L0_s0,B-wickert-rand,wk-r-n070w8_1_9-8-9-9-2-8-1-4,70,3,0,0,0,3-52,HN_3 NU_10 NU_12 NU_13 NU_15 NU_19 NU_26 NU_28 NU_30 NU_34 NU_36 CT_40 CT_41 CT_43 CT_44 CT_45 CT_46 CT_47 CT_49 CT_51 CT_52 CT_56 TR_62 TR_64 TR_65,32,3678,664,6588,True,absence,
+wk-r-n070w8_2_4-9-2-0-2-7-0-6_k0_L0_s0,B-wickert-rand,wk-r-n070w8_2_4-9-2-0-2-7-0-6,70,3,0,0,0,3-50,HN_0 HN_1 HN_2 HN_3 HN_4 NU_8 NU_11 NU_12 NU_14 NU_17 NU_21 NU_22 NU_25 NU_29 NU_30 NU_33 NU_37 CT_45 CT_46 CT_50 CT_53 CT_55 TR_61 TR_62 TR_63 TR_64 TR_69,32,3678,654,6606,True,absence,
+wk-r-n070w8_2_5-1-3-0-8-0-5-8_k0_L0_s0,B-wickert-rand,wk-r-n070w8_2_5-1-3-0-8-0-5-8,70,3,0,0,0,3-51,HN_0 HN_1 NU_10 NU_15 NU_17 NU_19 NU_20 NU_27 NU_32 NU_34 NU_36 NU_37 NU_38 NU_39 CT_41 CT_44 CT_45 CT_48 CT_50 CT_51 CT_52 CT_53 CT_54 CT_56 CT_57 TR_62 TR_64 TR_66,32,3678,659,6597,True,absence,
+wk-r-n070w8_2_5-7-4-8-7-2-9-9_k0_L0_s0,B-wickert-rand,wk-r-n070w8_2_5-7-4-8-7-2-9-9,70,3,0,0,0,3-52,HN_0 HN_4 NU_8 NU_11 NU_18 NU_19 NU_21 NU_25 NU_26 NU_28 NU_31 NU_34 NU_39 CT_42 CT_45 CT_46 CT_47 CT_52 CT_56 CT_59 TR_60 TR_61 TR_63 TR_64 TR_68,32,3678,674,6583,True,absence,
+wk-r-n070w8_2_6-3-0-1-8-1-5-9_k0_L0_s0,B-wickert-rand,wk-r-n070w8_2_6-3-0-1-8-1-5-9,70,4,0,0,0,4-52,HN_0 HN_2 HN_3 HN_5 HN_7 NU_10 NU_13 NU_16 NU_23 NU_25 NU_37 CT_41 CT_42 CT_44 CT_46 CT_48 CT_49 CT_52 CT_55 CT_57 CT_59 TR_60 TR_63 TR_64 TR_69,32,3608,661,6490,True,absence,
+wk-r-n070w8_2_8-6-0-1-6-4-7-8_k0_L0_s0,B-wickert-rand,wk-r-n070w8_2_8-6-0-1-6-4-7-8,70,4,0,0,0,4-52,HN_0 HN_1 HN_5 HN_7 NU_8 NU_11 NU_16 NU_18 NU_19 NU_25 NU_31 NU_32 NU_37 CT_44 CT_45 CT_47 CT_50 CT_53 CT_56 CT_58 TR_60 TR_62 TR_63 TR_64 TR_65,32,3608,638,6505,True,absence,
+wk-r-n070w8_2_9-3-5-2-2-9-2-0_k0_L0_s0,B-wickert-rand,wk-r-n070w8_2_9-3-5-2-2-9-2-0,70,3,0,0,0,3-52,HN_4 NU_8 NU_11 NU_12 NU_13 NU_15 NU_16 NU_18 NU_20 NU_24 NU_31 NU_34 NU_36 NU_37 NU_38 CT_40 CT_43 CT_51 CT_53 CT_57 TR_62 TR_63 TR_65 TR_69,32,3678,670,6595,True,absence,
+wk-r-n110w4_0_1-4-2-8_k0_L0_s0,B-wickert-rand,wk-r-n110w4_0_1-4-2-8,110,3,0,0,0,3-24,HN_3 HN_4 HN_16 NU_22 NU_23 NU_30 NU_36 CT_45 CT_51 CT_53 CT_54 CT_70 CT_71 CT_78 TR_82 TR_84 TR_89 TR_96,24,2726,483,5046,True,absence,
+wk-r-n110w4_0_1-9-3-5_k0_L0_s0,B-wickert-rand,wk-r-n110w4_0_1-9-3-5,110,4,0,0,0,4-24,HN_2 HN_4 HN_7 HN_8 HN_15 HN_16 HN_18 NU_20 NU_22 NU_24 NU_35 CT_42 CT_48 CT_54 TR_83 TR_85 TR_89 TR_91 TR_95 TR_99 TR_101 TR_104,24,2616,448,4886,True,absence,
+wk-r-n110w4_1_0-1-6-4_k0_L0_s0,B-wickert-rand,wk-r-n110w4_1_0-1-6-4,110,4,0,0,0,4-23,HN_1 HN_6 HN_15 NU_25 NU_29 NU_34 NU_35 NU_39 CT_42 CT_44 CT_52 CT_54 CT_56 CT_60 CT_69 CT_74 CT_76 CT_77 CT_78 TR_82 TR_96 TR_99 TR_100,24,2616,458,4883,True,absence,
+wk-r-n110w4_1_0-5-8-8_k0_L0_s0,B-wickert-rand,wk-r-n110w4_1_0-5-8-8,110,3,0,0,0,3-24,HN_6 HN_7 HN_13 HN_15 HN_16 HN_19 NU_22 NU_28 NU_29 NU_37 CT_40 CT_43 CT_53 CT_62 CT_63 CT_68 TR_94 TR_95 TR_100 TR_106 TR_107,24,2726,493,5044,True,absence,
+wk-r-n110w4_1_2-9-2-0_k0_L0_s0,B-wickert-rand,wk-r-n110w4_1_2-9-2-0,110,3,0,0,0,3-24,HN_0 HN_2 HN_3 HN_4 HN_8 HN_19 NU_30 NU_36 CT_50 CT_60 CT_65 CT_68 CT_75 CT_76 CT_77 CT_79 TR_84 TR_85 TR_91 TR_97 TR_98 TR_103,24,2726,490,5034,True,absence,
+wk-r-n110w4_1_4-8-7-2_k0_L0_s0,B-wickert-rand,wk-r-n110w4_1_4-8-7-2,110,3,0,0,0,3-24,HN_17 HN_18 NU_20 NU_21 NU_27 NU_32 NU_38 CT_42 CT_47 CT_62 CT_64 CT_67 TR_82 TR_83 TR_87 TR_93 TR_97 TR_99 TR_100 TR_101 TR_109,24,2726,479,5057,True,absence,
+wk-r-n110w4_2_0-2-7-0_k0_L0_s0,B-wickert-rand,wk-r-n110w4_2_0-2-7-0,110,3,0,0,0,3-24,HN_4 HN_6 NU_20 NU_23 NU_35 CT_46 CT_52 CT_53 CT_57 CT_58 CT_59 CT_62 CT_68 CT_72 CT_76 TR_80 TR_84 TR_86 TR_95 TR_97 TR_99 TR_102 TR_104,24,2726,491,5039,True,absence,
+wk-r-n110w4_2_5-1-3-0_k0_L0_s0,B-wickert-rand,wk-r-n110w4_2_5-1-3-0,110,3,0,0,0,3-24,HN_6 HN_16 HN_17 HN_18 NU_20 NU_22 NU_33 NU_38 NU_39 CT_41 CT_42 CT_50 CT_51 CT_73 CT_78 CT_79 TR_80 TR_84 TR_97 TR_98 TR_100 TR_103 TR_104,24,2726,484,5052,True,absence,
+wk-r-n110w4_2_8-9-9-2_k0_L0_s0,B-wickert-rand,wk-r-n110w4_2_8-9-9-2,110,3,0,0,0,3-24,HN_2 HN_5 HN_9 HN_10 HN_11 HN_15 NU_37 NU_38 CT_42 CT_45 CT_49 CT_56 CT_59 CT_62 CT_69 CT_70 TR_81 TR_84 TR_85 TR_102 TR_107,24,2726,491,5027,True,absence,
+wk-r-n110w4_2_9-8-4-9_k0_L0_s0,B-wickert-rand,wk-r-n110w4_2_9-8-4-9,110,3,0,0,0,3-24,HN_3 HN_4 HN_6 HN_9 HN_12 HN_16 NU_22 NU_25 NU_33 CT_40 CT_43 CT_45 CT_54 CT_57 CT_70 TR_89 TR_92 TR_98 TR_100 TR_101 TR_103,24,2726,483,5038,True,absence,
+wk-r-n110w8_0_2-1-1-7-2-6-4-7_k0_L0_s0,B-wickert-rand,wk-r-n110w8_0_2-1-1-7-2-6-4-7,110,5,0,0,0,5-52,HN_0 HN_5 HN_6 HN_12 NU_21 NU_24 NU_27 NU_29 NU_30 NU_33 CT_40 CT_41 CT_43 CT_46 CT_47 CT_49 CT_50 CT_51 CT_52 CT_54 CT_56 CT_60 CT_61 CT_62 CT_63 CT_64 CT_66 CT_69 CT_71 TR_84 TR_85 TR_87 TR_88 TR_91 TR_96 TR_100 TR_101 TR_109,48,5562,603,10225,True,absence,
+wk-r-n110w8_0_3-2-4-9-4-1-3-7_k0_L0_s0,B-wickert-rand,wk-r-n110w8_0_3-2-4-9-4-1-3-7,110,4,0,0,0,4-52,HN_1 HN_2 HN_3 HN_4 HN_5 HN_6 HN_7 HN_19 NU_20 NU_21 NU_22 NU_23 NU_25 NU_26 NU_27 NU_28 NU_34 NU_35 NU_36 NU_37 NU_38 NU_39 CT_43 CT_45 CT_47 CT_50 CT_55 CT_64 CT_70 CT_75 TR_84 TR_86 TR_89 TR_90 TR_93 TR_96 TR_97 TR_98 TR_107 TR_108 TR_109,48,5672,603,10392,True,absence,
+wk-r-n110w8_0_5-5-2-2-5-3-4-7_k0_L0_s0,B-wickert-rand,wk-r-n110w8_0_5-5-2-2-5-3-4-7,110,3,0,0,0,3-52,HN_4 HN_5 HN_10 HN_12 HN_13 HN_14 HN_19 NU_27 NU_28 NU_29 NU_30 NU_36 CT_42 CT_45 CT_50 CT_52 CT_54 CT_56 CT_57 CT_58 CT_60 CT_62 CT_64 CT_66 CT_71 CT_73 CT_76 TR_82 TR_83 TR_86 TR_87 TR_91 TR_96 TR_100 TR_103 TR_106 TR_108,48,5782,633,10561,True,absence,
+wk-r-n110w8_0_7-8-7-5-9-7-8-1_k0_L0_s0,B-wickert-rand,wk-r-n110w8_0_7-8-7-5-9-7-8-1,110,3,0,0,0,3-52,HN_1 HN_2 HN_3 HN_6 HN_12 HN_13 HN_18 HN_19 NU_20 NU_21 NU_22 NU_25 NU_27 NU_29 NU_34 NU_37 NU_39 CT_50 CT_52 CT_56 CT_59 CT_60 CT_62 CT_66 CT_67 CT_68 CT_73 TR_84 TR_85 TR_86 TR_90 TR_91 TR_95 TR_96 TR_97 TR_98 TR_99 TR_100 TR_101 TR_107,48,5782,635,10531,True,absence,
+wk-r-n110w8_0_8-8-0-2-3-4-6-3_k0_L0_s0,B-wickert-rand,wk-r-n110w8_0_8-8-0-2-3-4-6-3,110,3,0,0,0,3-52,HN_0 HN_1 HN_2 HN_5 HN_7 HN_10 HN_11 HN_19 NU_27 NU_30 NU_32 NU_33 NU_37 NU_39 CT_42 CT_46 CT_47 CT_50 CT_51 CT_54 CT_56 CT_58 CT_62 CT_63 CT_64 CT_65 CT_68 CT_70 CT_73 TR_87 TR_89 TR_92 TR_93 TR_94 TR_97 TR_98 TR_100 TR_101 TR_102,48,5782,631,10500,True,absence,
+wk-r-n110w8_0_8-8-2-2-3-2-0-8_k0_L0_s0,B-wickert-rand,wk-r-n110w8_0_8-8-2-2-3-2-0-8,110,3,0,0,0,3-52,HN_3 HN_12 HN_13 HN_16 NU_24 NU_25 NU_27 NU_28 NU_29 NU_30 NU_31 NU_39 CT_40 CT_47 CT_48 CT_49 CT_51 CT_53 CT_56 CT_57 CT_59 CT_60 CT_61 CT_66 CT_67 CT_68 CT_70 CT_71 CT_77 CT_78 CT_79 TR_80 TR_84 TR_87 TR_90 TR_92 TR_100 TR_101 TR_109,48,5782,668,10547,True,absence,
+wk-r-n110w8_1_0-6-1-0-3-2-9-1_k0_L0_s0,B-wickert-rand,wk-r-n110w8_1_0-6-1-0-3-2-9-1,110,3,0,0,0,3-51,HN_2 HN_3 HN_4 HN_11 HN_13 HN_18 HN_19 NU_21 NU_25 NU_26 NU_29 CT_40 CT_41 CT_43 CT_44 CT_45 CT_51 CT_52 CT_54 CT_64 CT_65 CT_68 CT_72 CT_73 CT_78 TR_80 TR_82 TR_86 TR_87 TR_92 TR_93 TR_96 TR_97 TR_99 TR_103 TR_107 TR_109,48,5782,619,10546,True,absence,
+wk-r-n110w8_1_4-1-3-6-8-8-1-3_k0_L0_s0,B-wickert-rand,wk-r-n110w8_1_4-1-3-6-8-8-1-3,110,3,0,0,0,3-52,HN_1 HN_4 HN_10 HN_12 HN_13 HN_15 HN_16 HN_19 NU_28 NU_29 NU_34 NU_36 NU_38 CT_41 CT_48 CT_49 CT_51 CT_52 CT_54 CT_56 CT_58 CT_60 CT_61 CT_64 CT_70 CT_72 CT_79 TR_80 TR_83 TR_85 TR_87 TR_90 TR_91 TR_92 TR_93 TR_97 TR_99 TR_101 TR_102 TR_107,48,5782,636,10499,True,absence,
+wk-r-n110w8_2_2-9-5-5-1-8-4-0_k0_L0_s0,B-wickert-rand,wk-r-n110w8_2_2-9-5-5-1-8-4-0,110,4,0,0,0,4-52,HN_0 HN_1 HN_5 HN_7 HN_9 HN_10 HN_14 HN_16 HN_17 NU_21 NU_22 NU_23 NU_29 NU_36 NU_38 CT_43 CT_47 CT_48 CT_56 CT_57 CT_60 CT_61 CT_65 CT_72 CT_73 CT_77 CT_78 TR_82 TR_84 TR_87 TR_90 TR_96 TR_98 TR_99 TR_106 TR_107 TR_108,48,5672,603,10392,True,absence,
+wk-r-n110w8_2_8-5-7-3-9-8-8-5_k0_L0_s0,B-wickert-rand,wk-r-n110w8_2_8-5-7-3-9-8-8-5,110,3,0,0,0,3-52,HN_2 HN_4 HN_16 HN_17 HN_18 NU_25 NU_29 NU_33 NU_38 CT_42 CT_43 CT_45 CT_50 CT_52 CT_54 CT_55 CT_56 CT_63 CT_64 CT_70 CT_72 CT_73 CT_74 CT_75 CT_77 CT_78 TR_83 TR_84 TR_91 TR_95 TR_96 TR_97 TR_98 TR_102 TR_103 TR_108 TR_109,48,5782,638,10556,True,absence,

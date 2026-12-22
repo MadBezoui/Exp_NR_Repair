@@ -1,0 +1,7 @@
+{
+ "base": "wk-r-n110w8_1_0-6-1-0-3-2-9-1",
+ "n_nurses": 110,
+ "n_days": 56,
+ "source": "https://github.com/toniwickert/thesis (download/2017/reroster/instances.zip); the repository states no licence",
+ "published_roster": "not redistributed; rebuilt by fetch_third_party.py"
+}

@@ -1,0 +1,21 @@
+{
+ "scenario": "lis32-III7_32_k0_L0_s0",
+ "family": "C-lisbon32",
+ "base": "lis32-III7_32",
+ "n_nurses": 32,
+ "t0": 8,
+ "k": 0,
+ "L": 0,
+ "seed": 0,
+ "block": "8-27",
+ "absent_nurses": "belmira teresareis ana_cristina vitoria antonieta otilia jose guadalupe",
+ "voided_worked": 16,
+ "P": 599,
+ "T": 0,
+ "WT": 1020,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": "the absences of the source files sol-week*_absent.txt",
+ "extra": null
+}

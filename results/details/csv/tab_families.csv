@@ -1,0 +1,5 @@
+Family,Source,Base inst.,Nurses,Weeks,Disruptions,Scenarios
+A,INRC-II,20,30 to 120,4,7 types,1080
+B,,120,35 to 110,"4, 8",absences,120
+C,,68,19 to 32,4,absences,68
+D,,23 of 24,8 to 120,2 to 52,absences,276 of 288

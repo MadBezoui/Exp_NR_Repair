@@ -1,0 +1,90 @@
+{
+ "scenario": "cur-Instance1_k3_L3_s0",
+ "family": "D-curtois",
+ "base": "cur-Instance1",
+ "n_nurses": 8,
+ "t0": 4,
+ "k": 3,
+ "L": 3,
+ "seed": 0,
+ "block": "4-6",
+ "absent_nurses": "C E G",
+ "voided_worked": 4,
+ "P": 66,
+ "T": 0,
+ "WT": 118,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": [
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   2,
+   8
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   4,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   5,
+   5
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   4
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   6,
+   6
+  ],
+  [
+   7,
+   7
+  ]
+ ],
+ "extra": null
+}

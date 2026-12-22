@@ -1,0 +1,459 @@
+{
+ "scenario": "n030w4_h0_k2_L1_s0",
+ "base": "n030w4_h0",
+ "t0": 8,
+ "t0_day": "Tue",
+ "absent": [
+  {
+   "nurse": "CT_21",
+   "skills": [
+    "Caretaker"
+   ],
+   "days": [
+    "Tue 8"
+   ],
+   "published": [
+    "Night/Caretaker"
+   ]
+  },
+  {
+   "nurse": "TR_27",
+   "skills": [
+    "Trainee"
+   ],
+   "days": [
+    "Tue 8"
+   ],
+   "published": [
+    "Early/Trainee"
+   ]
+  }
+ ],
+ "P": 598,
+ "T": 65,
+ "WT": 1042,
+ "published_excerpt": {
+  "NU_15": {
+   "Sun 6": {
+    "published": "Night/Caretaker",
+    "repaired": "Night/Caretaker",
+    "absent": false
+   },
+   "Mon 7": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   },
+   "Tue 8": {
+    "published": "off",
+    "repaired": "Late/Nurse",
+    "absent": false
+   },
+   "Wed 9": {
+    "published": "Late/Nurse",
+    "repaired": "Late/Nurse",
+    "absent": false
+   },
+   "Thu 10": {
+    "published": "Late/Nurse",
+    "repaired": "Late/Nurse",
+    "absent": false
+   },
+   "Fri 11": {
+    "published": "Late/Nurse",
+    "repaired": "Late/Nurse",
+    "absent": false
+   },
+   "Sat 12": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   }
+  },
+  "NU_16": {
+   "Sun 6": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   },
+   "Mon 7": {
+    "published": "Late/Nurse",
+    "repaired": "Late/Nurse",
+    "absent": false
+   },
+   "Tue 8": {
+    "published": "Late/Nurse",
+    "repaired": "Night/Caretaker",
+    "absent": false
+   },
+   "Wed 9": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   },
+   "Thu 10": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   },
+   "Fri 11": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   },
+   "Sat 12": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   }
+  },
+  "CT_21": {
+   "Sun 6": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   },
+   "Mon 7": {
+    "published": "Night/Caretaker",
+    "repaired": "Night/Caretaker",
+    "absent": false
+   },
+   "Tue 8": {
+    "published": "Night/Caretaker",
+    "repaired": "off",
+    "absent": true
+   },
+   "Wed 9": {
+    "published": "Night/Caretaker",
+    "repaired": "Night/Caretaker",
+    "absent": false
+   },
+   "Thu 10": {
+    "published": "Night/Caretaker",
+    "repaired": "Night/Caretaker",
+    "absent": false
+   },
+   "Fri 11": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   },
+   "Sat 12": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   }
+  },
+  "TR_27": {
+   "Sun 6": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   },
+   "Mon 7": {
+    "published": "Early/Trainee",
+    "repaired": "Early/Trainee",
+    "absent": false
+   },
+   "Tue 8": {
+    "published": "Early/Trainee",
+    "repaired": "off",
+    "absent": true
+   },
+   "Wed 9": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   },
+   "Thu 10": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   },
+   "Fri 11": {
+    "published": "off",
+    "repaired": "Day/Trainee",
+    "absent": false
+   },
+   "Sat 12": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   }
+  },
+  "TR_28": {
+   "Sun 6": {
+    "published": "Late/Trainee",
+    "repaired": "Late/Trainee",
+    "absent": false
+   },
+   "Mon 7": {
+    "published": "off",
+    "repaired": "off",
+    "absent": false
+   },
+   "Tue 8": {
+    "published": "off",
+    "repaired": "Early/Trainee",
+    "absent": false
+   },
+   "Wed 9": {
+    "published": "Day/Trainee",
+    "repaired": "Day/Trainee",
+    "absent": false
+   },
+   "Thu 10": {
+    "published": "Day/Trainee",
+    "repaired": "Day/Trainee",
+    "absent": false
+   },
+   "Fri 11": {
+    "published": "Day/Trainee",
+    "repaired": "off",
+    "absent": false
+   },
+   "Sat 12": {
+    "published": "Late/Trainee",
+    "repaired": "Late/Trainee",
+    "absent": false
+   }
+  }
+ },
+ "first_mus": [
+  {
+   "element": [
+    "c",
+    28,
+    8
+   ],
+   "nurse": "TR_28",
+   "day": 8,
+   "published": "off",
+   "why": "TR_28 keeps the published day off on day 8; this nurse is qualified for the uncovered Early/Trainee of the absent nurse(s), and without this nurse the minimum coverage of day 8 cannot be met by the other kept assignments"
+  }
+ ],
+ "first_mus_reason_groups": 1,
+ "explanation_card": [
+  "day 8: TR_28 keeps off [day off]"
+ ],
+ "repair": {
+  "cost": 8,
+  "lb_cp": 8,
+  "lb_cores": 8,
+  "cert": "cores",
+  "status": "optimal",
+  "changes": [
+   {
+    "nurse": "NU_15",
+    "day": 8,
+    "day_name": "Tue",
+    "old": "off",
+    "new": "Late/Nurse",
+    "weight": 2,
+    "forced_exact": true,
+    "forced_core_test": false,
+    "cost_if_kept": 10
+   },
+   {
+    "nurse": "NU_16",
+    "day": 8,
+    "day_name": "Tue",
+    "old": "Late/Nurse",
+    "new": "Night/Caretaker",
+    "weight": 1,
+    "forced_exact": false,
+    "forced_core_test": false,
+    "cost_if_kept": 8,
+    "equally_cheap_alternative": {
+     "cost": 8,
+     "changes": [
+      {
+       "nurse": "NU_7",
+       "day": 8,
+       "old": "Late/Caretaker",
+       "new": "Night/Caretaker"
+      },
+      {
+       "nurse": "NU_15",
+       "day": 8,
+       "old": "off",
+       "new": "Late/Caretaker"
+      },
+      {
+       "nurse": "TR_27",
+       "day": 10,
+       "old": "off",
+       "new": "Day/Trainee"
+      },
+      {
+       "nurse": "TR_28",
+       "day": 8,
+       "old": "off",
+       "new": "Early/Trainee"
+      },
+      {
+       "nurse": "TR_28",
+       "day": 10,
+       "old": "Day/Trainee",
+       "new": "off"
+      }
+     ]
+    }
+   },
+   {
+    "nurse": "TR_27",
+    "day": 11,
+    "day_name": "Fri",
+    "old": "off",
+    "new": "Day/Trainee",
+    "weight": 2,
+    "forced_exact": false,
+    "forced_core_test": false,
+    "cost_if_kept": 8,
+    "equally_cheap_alternative": {
+     "cost": 8,
+     "changes": [
+      {
+       "nurse": "NU_15",
+       "day": 8,
+       "old": "off",
+       "new": "Late/Nurse"
+      },
+      {
+       "nurse": "NU_16",
+       "day": 8,
+       "old": "Late/Nurse",
+       "new": "Night/Caretaker"
+      },
+      {
+       "nurse": "TR_27",
+       "day": 9,
+       "old": "off",
+       "new": "Day/Trainee"
+      },
+      {
+       "nurse": "TR_28",
+       "day": 8,
+       "old": "off",
+       "new": "Early/Trainee"
+      },
+      {
+       "nurse": "TR_28",
+       "day": 9,
+       "old": "Day/Trainee",
+       "new": "off"
+      }
+     ]
+    }
+   },
+   {
+    "nurse": "TR_28",
+    "day": 8,
+    "day_name": "Tue",
+    "old": "off",
+    "new": "Early/Trainee",
+    "weight": 2,
+    "forced_exact": true,
+    "forced_core_test": true,
+    "cost_if_kept": null
+   },
+   {
+    "nurse": "TR_28",
+    "day": 11,
+    "day_name": "Fri",
+    "old": "Day/Trainee",
+    "new": "off",
+    "weight": 1,
+    "forced_exact": false,
+    "forced_core_test": false,
+    "cost_if_kept": 8,
+    "equally_cheap_alternative": {
+     "cost": 8,
+     "changes": [
+      {
+       "nurse": "NU_9",
+       "day": 8,
+       "old": "Day/Caretaker",
+       "new": "Night/Caretaker"
+      },
+      {
+       "nurse": "NU_15",
+       "day": 8,
+       "old": "off",
+       "new": "Day/Caretaker"
+      },
+      {
+       "nurse": "TR_27",
+       "day": 10,
+       "old": "off",
+       "new": "Day/Trainee"
+      },
+      {
+       "nurse": "TR_28",
+       "day": 8,
+       "old": "off",
+       "new": "Early/Trainee"
+      },
+      {
+       "nurse": "TR_28",
+       "day": 10,
+       "old": "Day/Trainee",
+       "new": "off"
+      }
+     ]
+    }
+   }
+  ],
+  "targets_given_up": 0,
+  "check_violations": 0
+ },
+ "ranked_alternatives": [
+  {
+   "rank": 2,
+   "status": "optimal",
+   "cost": 8,
+   "size": 5,
+   "time": 2.072246789932251
+  },
+  {
+   "rank": 3,
+   "status": "optimal",
+   "cost": 8,
+   "size": 5,
+   "time": 1.7740719318389893
+  },
+  {
+   "rank": 4,
+   "status": "optimal",
+   "cost": 8,
+   "size": 5,
+   "time": 1.6814637184143066
+  }
+ ],
+ "whynot": [
+  {
+   "query": "whynot-1",
+   "alpha": "CT_18 d8 Night/Caretaker",
+   "status": "MUS",
+   "size": 1,
+   "locality_days": 1,
+   "oracle_calls": 2,
+   "cache_hit": false,
+   "mus": "18:9",
+   "time_mus": 0.30522990226745605,
+   "cost_alpha": 10,
+   "status_alpha": "optimal",
+   "time_cost": 1.559269666671753
+  }
+ ],
+ "times_s": {
+  "first_mus": 0.05199384689331055,
+  "first_repair": 1.4182772636413574,
+  "time_cert": 1.418281078338623,
+  "search_stop": 4.353515148162842,
+  "forced_split": 7.164001941680908,
+  "alternatives": 5.547611474990845,
+  "whynot": 1.8811116218566895,
+  "all_outputs": 23.62631916999817
+ }
+}

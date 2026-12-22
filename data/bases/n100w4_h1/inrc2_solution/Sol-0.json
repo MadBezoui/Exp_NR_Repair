@@ -1,0 +1,1896 @@
+{
+ "scenario": "n100w4",
+ "week": 0,
+ "assignments": [
+  {
+   "nurse": "HN_0",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_0",
+   "day": "Sat",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_0",
+   "day": "Sun",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_1",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_1",
+   "day": "Tue",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_2",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_2",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_2",
+   "day": "Sat",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_2",
+   "day": "Sun",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_3",
+   "day": "Mon",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_3",
+   "day": "Sat",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_3",
+   "day": "Sun",
+   "shiftType": "Early",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_4",
+   "day": "Mon",
+   "shiftType": "Night",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_4",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_4",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_4",
+   "day": "Sat",
+   "shiftType": "Day",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_4",
+   "day": "Sun",
+   "shiftType": "Day",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_5",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_5",
+   "day": "Wed",
+   "shiftType": "Night",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_5",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_5",
+   "day": "Fri",
+   "shiftType": "Night",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_6",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_6",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_6",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_7",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_8",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_8",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_8",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_9",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_9",
+   "day": "Wed",
+   "shiftType": "Night",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_9",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_9",
+   "day": "Fri",
+   "shiftType": "Night",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_10",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_11",
+   "day": "Mon",
+   "shiftType": "Early",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_11",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_12",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_12",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_13",
+   "day": "Sat",
+   "shiftType": "Night",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_13",
+   "day": "Sun",
+   "shiftType": "Night",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "HN_14",
+   "day": "Mon",
+   "shiftType": "Late",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_14",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_14",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_14",
+   "day": "Sat",
+   "shiftType": "Late",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_14",
+   "day": "Sun",
+   "shiftType": "Late",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_15",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_15",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_15",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "HeadNurse"
+  },
+  {
+   "nurse": "HN_15",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_16",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_16",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_16",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_16",
+   "day": "Sat",
+   "shiftType": "Night",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_16",
+   "day": "Sun",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_17",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_17",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_17",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_18",
+   "day": "Tue",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_18",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_18",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_18",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_19",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_20",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_20",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_20",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_20",
+   "day": "Sat",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_20",
+   "day": "Sun",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_21",
+   "day": "Mon",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_21",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_21",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_21",
+   "day": "Sat",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_21",
+   "day": "Sun",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_22",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_22",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_23",
+   "day": "Mon",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_23",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_24",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_25",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_25",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_25",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_25",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_26",
+   "day": "Mon",
+   "shiftType": "Night",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_26",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_26",
+   "day": "Wed",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_26",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_27",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_27",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_27",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_28",
+   "day": "Sat",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_28",
+   "day": "Sun",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_29",
+   "day": "Mon",
+   "shiftType": "Night",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_30",
+   "day": "Mon",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_30",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_30",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_30",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_31",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_31",
+   "day": "Tue",
+   "shiftType": "Day",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_31",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_31",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_31",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_32",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_32",
+   "day": "Wed",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_32",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_32",
+   "day": "Fri",
+   "shiftType": "Night",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_33",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_33",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_33",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_33",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "NU_34",
+   "day": "Mon",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "NU_34",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Nurse"
+  },
+  {
+   "nurse": "CT_35",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_35",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_35",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_35",
+   "day": "Sat",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_35",
+   "day": "Sun",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_36",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_37",
+   "day": "Mon",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_37",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_37",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_37",
+   "day": "Sat",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_37",
+   "day": "Sun",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_38",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_38",
+   "day": "Tue",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_38",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_38",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_38",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_39",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_39",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_39",
+   "day": "Fri",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_39",
+   "day": "Sat",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_39",
+   "day": "Sun",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_40",
+   "day": "Mon",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_40",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_40",
+   "day": "Sat",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_40",
+   "day": "Sun",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_41",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_41",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_42",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_42",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_42",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_42",
+   "day": "Sat",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_42",
+   "day": "Sun",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_43",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_43",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_44",
+   "day": "Mon",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_44",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_44",
+   "day": "Wed",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_44",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_44",
+   "day": "Fri",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_45",
+   "day": "Mon",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_45",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_46",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_46",
+   "day": "Tue",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_46",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_46",
+   "day": "Sat",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_46",
+   "day": "Sun",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_47",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_47",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_47",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_48",
+   "day": "Mon",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_48",
+   "day": "Sat",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_48",
+   "day": "Sun",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_49",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_50",
+   "day": "Mon",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_50",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_50",
+   "day": "Fri",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_50",
+   "day": "Sat",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_50",
+   "day": "Sun",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_51",
+   "day": "Mon",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_51",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_52",
+   "day": "Mon",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_52",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_52",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_52",
+   "day": "Sat",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_52",
+   "day": "Sun",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_53",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_53",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_54",
+   "day": "Mon",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_54",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_54",
+   "day": "Wed",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_54",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_55",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_55",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_56",
+   "day": "Mon",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_56",
+   "day": "Tue",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_56",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_57",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_57",
+   "day": "Wed",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_57",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_57",
+   "day": "Fri",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_58",
+   "day": "Mon",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_58",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_59",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_59",
+   "day": "Tue",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_60",
+   "day": "Mon",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_60",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_60",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_60",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_60",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_61",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_61",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_62",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_62",
+   "day": "Tue",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_62",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_62",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_62",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_63",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_63",
+   "day": "Sat",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_63",
+   "day": "Sun",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_64",
+   "day": "Mon",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_64",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_64",
+   "day": "Wed",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_64",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_65",
+   "day": "Mon",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_65",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_66",
+   "day": "Mon",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_66",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_67",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_67",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_68",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_68",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_69",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_69",
+   "day": "Wed",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_69",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_69",
+   "day": "Fri",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_70",
+   "day": "Tue",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_70",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_71",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_71",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_72",
+   "day": "Mon",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_72",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_72",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_72",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_73",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_73",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_73",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_73",
+   "day": "Sat",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_73",
+   "day": "Sun",
+   "shiftType": "Day",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_74",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_74",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_74",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_74",
+   "day": "Sat",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "CT_74",
+   "day": "Sun",
+   "shiftType": "Night",
+   "skill": "Caretaker"
+  },
+  {
+   "nurse": "TR_75",
+   "day": "Tue",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_75",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_75",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_76",
+   "day": "Mon",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_76",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_76",
+   "day": "Wed",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_76",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_77",
+   "day": "Mon",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_78",
+   "day": "Mon",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_79",
+   "day": "Mon",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_79",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_80",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_80",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_81",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_81",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_82",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_82",
+   "day": "Fri",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_82",
+   "day": "Sat",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_82",
+   "day": "Sun",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_83",
+   "day": "Mon",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_83",
+   "day": "Thu",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_83",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_83",
+   "day": "Sat",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_83",
+   "day": "Sun",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_84",
+   "day": "Mon",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_85",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_85",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_86",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_86",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_87",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_87",
+   "day": "Sat",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_87",
+   "day": "Sun",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_88",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_88",
+   "day": "Tue",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_88",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_88",
+   "day": "Sat",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_88",
+   "day": "Sun",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_89",
+   "day": "Mon",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_89",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_90",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_90",
+   "day": "Wed",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_90",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_90",
+   "day": "Fri",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_91",
+   "day": "Tue",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_91",
+   "day": "Wed",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_91",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_91",
+   "day": "Fri",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_92",
+   "day": "Tue",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_92",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_92",
+   "day": "Thu",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_92",
+   "day": "Fri",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_92",
+   "day": "Sat",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_92",
+   "day": "Sun",
+   "shiftType": "Night",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_93",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_93",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_93",
+   "day": "Fri",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_93",
+   "day": "Sat",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_93",
+   "day": "Sun",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_94",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_94",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_95",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_95",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_96",
+   "day": "Mon",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_96",
+   "day": "Wed",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_96",
+   "day": "Thu",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_96",
+   "day": "Fri",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_97",
+   "day": "Wed",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_97",
+   "day": "Thu",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_97",
+   "day": "Fri",
+   "shiftType": "Early",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_98",
+   "day": "Tue",
+   "shiftType": "Late",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_99",
+   "day": "Mon",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_99",
+   "day": "Tue",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  },
+  {
+   "nurse": "TR_99",
+   "day": "Wed",
+   "shiftType": "Day",
+   "skill": "Trainee"
+  }
+ ]
+}

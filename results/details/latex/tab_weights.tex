@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Sensitivity of the repair and of the forced changes to the weights, on the absence scenarios of Family A used for the ablations and on Family C. W0 is the weighting of the study, W1 unit weights, W2 a stronger protection of days off, W3 a stronger protection of weekends and W4 random per-nurse preferences. Exact is the share of scenarios solved to optimality. The next columns compare each weighting with W0 on the scenarios solved to optimality under both. W0 opt.\ is the share where the repair of W0 is still optimal, Same tgt the share with the same staffing targets given up, and Jac.\ chg the mean Jaccard similarity of the sets of changes. For W0 this column gives, in parentheses, the similarity between two optimal repairs of W0 found with two seeds. Forced is the share of the changes that are forced, Kept the share of the changes forced under W0 that remain forced, and Jac.\ forced the mean Jaccard similarity of the forced sets, on the scenarios whose exact test decided every change under both weightings.}
+\label{tab:weights}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llcccccccc@{}}
+\toprule
+ & Weights & Scenarios & Exact (\%) & W0 opt.\ (\%) & Same tgt (\%) & Forced (\%) & Kept (\%) & Jac.\ forced & Jac.\ chg \\
+\midrule
+Family A & W0 & 240 & 98.8 & n/a & n/a & 39.1 & n/a & n/a & (0.51) \\
+ & W1 & 240 & 99.2 & 92.4 & 100.0 & 33.3 & 78.7 & 0.82 & 0.43 \\
+ & W2 & 240 & 98.8 & 77.2 & 100.0 & 42.4 & 94.8 & 0.88 & 0.48 \\
+ & W3 & 240 & 99.2 & 70.3 & 100.0 & 36.3 & 90.2 & 0.90 & 0.45 \\
+ & W4 & 240 & 99.2 & 16.9 & 100.0 & 60.7 & 68.2 & 0.39 & 0.33 \\
+\midrule
+Family C & W0 & 68 & 100.0 & n/a & n/a & 11.4 & n/a & n/a & (0.41) \\
+ & W1 & 68 & 100.0 & 100.0 & 100.0 & 10.8 & 95.1 & 0.99 & 0.40 \\
+ & W2 & 68 & 100.0 & 100.0 & 100.0 & 11.4 & 100.0 & 1.00 & 0.48 \\
+ & W3 & 68 & 100.0 & 100.0 & 100.0 & 11.4 & 100.0 & 1.00 & 0.51 \\
+ & W4 & 68 & 100.0 & 13.2 & 100.0 & 44.7 & 82.0 & 0.34 & 0.31 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

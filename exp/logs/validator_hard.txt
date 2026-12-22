@@ -1,0 +1,60 @@
+== n030w4_h0
+Hard constraint violations
+Total cost: 2855
+== n030w4_h1
+Hard constraint violations
+Total cost: 2640
+== n035w4_h0
+Error reading scenario file: data/inrc2/datasets_json/n035w4/Sc-n035w4.json
+Error reading scenario file: data/inrc2/datasets_json/n035w4/Sc-n035w4.json
+== n035w4_h1
+Error reading scenario file: data/inrc2/datasets_json/n035w4/Sc-n035w4.json
+Error reading scenario file: data/inrc2/datasets_json/n035w4/Sc-n035w4.json
+== n040w4_h0
+Hard constraint violations
+Total cost: 3185
+== n040w4_h1
+Hard constraint violations
+Total cost: 3985
+== n050w4_h0
+Hard constraint violations
+Total cost: 2460
+== n050w4_h1
+Hard constraint violations
+Total cost: 3855
+== n060w4_h0
+Hard constraint violations
+Total cost: 6890
+== n060w4_h1
+Hard constraint violations
+Total cost: 7170
+== n070w4_h0
+Error reading scenario file: data/inrc2/datasets_json/n070w4/Sc-n070w4.json
+Error reading scenario file: data/inrc2/datasets_json/n070w4/Sc-n070w4.json
+== n070w4_h1
+Error reading scenario file: data/inrc2/datasets_json/n070w4/Sc-n070w4.json
+Error reading scenario file: data/inrc2/datasets_json/n070w4/Sc-n070w4.json
+== n080w4_h0
+Hard constraint violations
+Total cost: 8455
+== n080w4_h1
+Hard constraint violations
+Total cost: 7630
+== n100w4_h0
+Hard constraint violations
+Total cost: 6315
+== n100w4_h1
+Hard constraint violations
+Total cost: 7970
+== n110w4_h0
+Error reading scenario file: data/inrc2/datasets_json/n110w4/Sc-n110w4.json
+Error reading scenario file: data/inrc2/datasets_json/n110w4/Sc-n110w4.json
+== n110w4_h1
+Error reading scenario file: data/inrc2/datasets_json/n110w4/Sc-n110w4.json
+Error reading scenario file: data/inrc2/datasets_json/n110w4/Sc-n110w4.json
+== n120w4_h0
+Hard constraint violations
+Total cost: 8200
+== n120w4_h1
+Hard constraint violations
+Total cost: 7530

@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Repair quality on Family D (249 absence scenarios, without the 27 in which the hard rules alone cannot be satisfied). Opt.\ is the share of scenarios solved to proven optimality, Median cost the median weighted cost of the returned repairs under the model of Section~\ref{sec:model}, with its interquartile range, Tgt the share of the returned repairs that give up at least one staffing target (each such target costs $W$), Mean chg.\ the mean number of changed nurse-days, Median gap the median gap to the best known cost, $100\,(c-c^{\mathrm{best}})/\max(1,c^{\mathrm{best}})$, Median time the median time to the proven optimum for the exact methods (the time limit when no proof is found) and to the final repair for the heuristics, and Unres.\ the share of scenarios without a repair within the limit. The means and medians are computed on the scenarios where the method returned a repair, so gaps and times are put in bold only among the methods within five points of the lowest Unres.\ value. Every time, and every share or ratio computed from times, comes from the timing run on its 142 scenarios (Section~\ref{sec:exp-setup}).}
+\label{tab:rq1-d}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Method & Opt.\ (\%) & Median cost & Tgt (\%) & Mean chg. & Median gap (\%) & Median time (s) & Unres.\ (\%) \\
+\midrule
+CG & 77.5 & 9 [5, 16] & 0.0 & 5.7 & 0.00 & 0.73 & 22.5 \\
+CG-raw & 88.4 & 9 [5, 16] & 0.0 & 13.6 & 0.00 & 0.55 & 10.8 \\
+RC2 & 26.9 & 6 [4, 10] & 0.0 & 3.7 & 0.00 & 1.90 & 73.1 \\
+CPD & \textbf{92.4} & 9 [5, 15] & 0.0 & 5.5 & \textbf{0.00} & 0.47 & 7.6 \\
+\midrule
+LNS & n/a & 9 [5, 16] & 0.0 & 5.7 & \textbf{0.00} & \textbf{0.39} & \textbf{4.8} \\
+GRD & n/a & 6 [4, 11] & 0.0 & 3.7 & 0.00 & $<$0.01 & 38.6 \\
+REOPT & n/a & 603 [166, 1\,130] & 0.0 & 648.8 & 5\,575.00 & 17.7 & 20.1 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

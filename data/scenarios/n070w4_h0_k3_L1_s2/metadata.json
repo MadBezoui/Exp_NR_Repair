@@ -1,0 +1,34 @@
+{
+ "scenario": "n070w4_h0_k3_L1_s2",
+ "family": "A-inrc2-w4",
+ "base": "n070w4_h0",
+ "n_nurses": 70,
+ "t0": 13,
+ "k": 3,
+ "L": 1,
+ "seed": 2,
+ "block": "13-13",
+ "absent_nurses": "NU_16 NU_34 CT_54",
+ "voided_worked": 3,
+ "P": 1047,
+ "T": 175,
+ "WT": 1887,
+ "scarce_flag": false,
+ "disruption": "absence",
+ "severity": "",
+ "absent_cells": [
+  [
+   16,
+   13
+  ],
+  [
+   34,
+   13
+  ],
+  [
+   54,
+   13
+  ]
+ ],
+ "extra": null
+}
