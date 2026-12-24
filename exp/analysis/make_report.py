@@ -130,7 +130,7 @@ LIT_MODELS = ["IP-W-full", "IP-W-abs", "IP-W-f2l", "IP-W-f2e", "IP-MP", "FAIR"]
 PRACTICE = [("GRD", "Greedy heuristic (GRD)"), ("VND-G", "VND without solver"),
             ("MIP-G", "Integer program, Gurobi"), ("MIP-H", "Integer program, HiGHS"),
             ("MIP-S", "Integer program, SCIP"), ("IP-W", "IP-W"), ("IP-MP", "IP-MP"), ("FAIR", "FAIR"),
-            ("CG", "CG (proposed)")]
+            ("CG", "CG")]
 QCOLS = ["q1_s", "q2_s", "q3_s", "q4_s"]
 BOOT = 5000  # bootstrap resamples, as stated in Section 6
 
@@ -614,7 +614,7 @@ def write_table(path: Path, caption: str, label: str, colspec: str, header: list
 PURE = {"red": "#ff0000", "blue": "#0000ff", "green": "#00ff00", "magenta": "#ff00ff", "cyan": "#00ffff",
         "yellow": "#ffff00", "black": "#000000", "white": "#ffffff"}
 INK = INK2 = GRID = AXIS = PURE["black"]
-PROPOSED = "CG (proposed)"
+PROPOSED = "CG"
 # method -> (colour, marker, linestyle)
 STYLE = {
     "CG": ("red", "o", "-"), "CG-raw": ("red", "P", "--"), "CG-W": ("red", "X", "-."), "CG-pure": ("red", "d", ":"),
@@ -770,7 +770,7 @@ def fig_mus_size(expl: pd.DataFrame | None, df: pd.DataFrame, out: Path, label: 
     fig, axes = plt.subplots(1, len(fams), figsize=(FIG_W, 2.5), sharey=True, constrained_layout=True,
                              squeeze=False)
     algos = [a for a in ["CG-MUS1", "OPTUX"] if a in set(e["algo"])]
-    names = {"CG-MUS1": "CG (proposed), first MUS", "OPTUX": "smallest MUS"}
+    names = {"CG-MUS1": "CG, first MUS", "OPTUX": "smallest MUS"}
     for ax, fam in zip(axes[0], fams):
         sub = e[e["family"] == fam]
         Ls = sorted(sub["L"].dropna().unique())
@@ -1332,7 +1332,7 @@ def tab_rq6(df: pd.DataFrame, out: Path, M: dict, forced_tab: pd.DataFrame | Non
                  "Time core test (s)"], rows)
 
 
-RQ7_ROWS = [("CG", "CG (proposed)"), ("IP-W-full", "IP-W, complete horizon"),
+RQ7_ROWS = [("CG", "CG"), ("IP-W-full", "IP-W, complete horizon"),
             ("IP-W-abs", "IP-W, absent days only"), ("IP-W-f2l", "IP-W, first to last absence"),
             ("IP-W-f2e", "IP-W, first absence to the end"), ("IP-MP", "IP-MP"), ("FAIR", "FAIR"),
             ("VND", "VND"), ("LNS", "LNS")]

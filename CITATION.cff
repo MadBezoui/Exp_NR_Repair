@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite the associated article."
-title: "NR-Repair: code, benchmark scenarios and results for explainable repair of nurse rosters"
+title: "Exp_NR_Repair: code, scenarios, results and checker for the explainable repair of nurse rosters"
 authors:
   - family-names: Ouali
     given-names: Lillia

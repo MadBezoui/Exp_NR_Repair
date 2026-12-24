@@ -175,6 +175,8 @@ def load(name):
             for n, dd, s, k in read_assign(inst, fa, w):
                 absent.add((n, dd))
     inst = copy.copy(inst)
+    if name.startswith("lis"):         # the source files name the nurses of the hospital, numbers replace these names
+        inst.nurses = [f"nurse{n}" for n in range(inst.N)]
     inst.contract = [dict(c) for c in inst.contract]
     for n in range(inst.N):            # accept the published roster: raise the two caps if it exceeds them
         c, h = inst.contract[n], inst.hist[n]

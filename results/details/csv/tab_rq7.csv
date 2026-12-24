@@ -1,6 +1,6 @@
 ,"Family B, 120 instances","Family C (Lisbon), 68 instances"
 Method,Opt. (%),Best (%),Time (s),Opt. (%),Best (%),Time (s)
-CG (proposed),75.0,75.0,5.95,100.0,100.0,0.19
+CG,75.0,75.0,5.95,100.0,100.0,0.19
 "IP-W, complete horizon (HiGHS)",100.0,100.0,1.04,100.0,100.0,0.09
 "IP-W, absent days only (HiGHS)",n/a,71.7,0.72,n/a,100.0,0.06
 "IP-W, first to last absence (HiGHS)",n/a,98.3,0.97,n/a,100.0,0.07

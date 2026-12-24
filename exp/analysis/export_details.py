@@ -1,21 +1,17 @@
-"""Export the detailed result tables of the article to results/details/ as CSV and LaTeX.
+"""Export the detailed tables of the earlier campaign to results/details/ as CSV and LaTeX.
 
 The tables are those written by make_report.py (report/tables and report/supp).
-Every LaTeX table becomes a CSV with one row per table row, the caption goes to
-results/details/captions.csv, and the plotted values of the figures (values.csv of
-short_figures.py) are copied as they are. Only the variants reported in the
-article are kept.
+Every LaTeX table becomes a CSV with one row per table row, and the caption goes to
+results/details/captions.csv.
 
-    python exp/analysis/export_details.py --tables report/tables report/supp \
-        --figures report/short/values.csv --out results/details
+    python exp/analysis/export_details.py --tables report/tables report/supp --out results/details
 """
 import argparse
 import csv
 import pathlib
 import re
-import shutil
 
-from style_tables import restyle      # same house style as the tables of the article
+from style_tables import restyle
 
 DROP_METHODS = {"CG-W"}
 
@@ -87,7 +83,6 @@ def drop_tex_rows(tex: str) -> str:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tables", nargs="+", required=True)
-    ap.add_argument("--figures", required=True)
     ap.add_argument("--extra-csv", nargs="*", default=[])
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
@@ -113,7 +108,6 @@ def main():
             rows = [r for r in csv.reader(h) if not dropped(r)]
         with open(out / "csv" / p.name, "w", newline="", encoding="utf-8") as h:
             csv.writer(h).writerows(rows)
-    shutil.copy(a.figures, out / "csv" / "figure_values.csv")
     with open(out / "captions.csv", "w", newline="", encoding="utf-8") as h:
         w = csv.writer(h)
         w.writerow(["table", "rows", "caption"])

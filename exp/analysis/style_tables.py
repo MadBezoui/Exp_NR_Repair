@@ -1,4 +1,4 @@
-"""House style of the short article for the generated tables: no semicolon and no double dash.
+"""House style of the generated tables: no semicolon and no double dash.
 
 Usage: python3 -I style_tables.py --report REPORT --paper PAPER
 Copies tables/, supp/, figures/ and macros.tex of a make_report.py output into PAPER/results.

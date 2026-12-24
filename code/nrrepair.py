@@ -23,7 +23,8 @@ Base references
   (INRC-II files: https://mobiz.vives.be/inrc2/ , hidden datasets included).
 * Families B (`wk-c-*`, `wk-r-*`) and C (`lis32-*`, `lis19-*`): rerostering instances of Wickert, Smet and
   Vanden Berghe (2019), https://github.com/toniwickert/thesis (download/2017/reroster/instances.zip);
-  family C are the Lisbon hospital instances of Moz and Pato in the INRC-II text format.
+  family C are the Lisbon hospital instances of Moz and Pato in the INRC-II text format. The source files use first
+  names. Here `nurse<i>` is the nurse of index i in the order of the source file.
 
 Model: rules R hard (one assignment per nurse-day, skills, minimum coverage, forbidden successions with history,
 max consecutive working days and max total assignments with history); commitments = published nurse-days from

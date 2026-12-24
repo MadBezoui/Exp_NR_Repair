@@ -1,0 +1,264 @@
+figure,panel,series,x,value
+quality,no repair,linear program (proposed),240,0.0
+quality,staffing given up,linear program (proposed),240,1.25
+quality,"changes, first quartile",linear program (proposed),240,4.0
+quality,"changes, median",linear program (proposed),240,6.0
+quality,"changes, third quartile",linear program (proposed),240,11.0
+quality,no repair,integer program,240,0.0
+quality,staffing given up,integer program,240,1.25
+quality,"changes, first quartile",integer program,240,4.0
+quality,"changes, median",integer program,240,6.0
+quality,"changes, third quartile",integer program,240,11.0
+quality,no repair,neighbourhood search,240,0.0
+quality,staffing given up,neighbourhood search,240,15.833333333333332
+quality,"changes, first quartile",neighbourhood search,240,4.0
+quality,"changes, median",neighbourhood search,240,6.0
+quality,"changes, third quartile",neighbourhood search,240,11.0
+quality,no repair,local search,240,26.249999999999996
+quality,staffing given up,local search,240,83.05084745762711
+quality,"changes, first quartile",local search,240,1.0
+quality,"changes, median",local search,240,2.0
+quality,"changes, third quartile",local search,240,4.0
+quality,no repair,greedy heuristic,240,61.66666666666667
+quality,staffing given up,greedy heuristic,240,72.82608695652173
+quality,"changes, first quartile",greedy heuristic,240,1.0
+quality,"changes, median",greedy heuristic,240,1.0
+quality,"changes, third quartile",greedy heuristic,240,2.0
+quality,no repair,full reoptimisation,240,0.8333333333333304
+quality,staffing given up,full reoptimisation,240,5.88235294117647
+quality,"changes, first quartile",full reoptimisation,240,319.25
+quality,"changes, median",full reoptimisation,240,473.5
+quality,"changes, third quartile",full reoptimisation,240,773.0
+times,Family A,linear program (proposed),quantile 0.5,0.06018483638763425
+times,Family A,linear program (proposed),quantile 0.95,1.9632899284362768
+times,Family A,"same rows, integer program",quantile 0.5,0.6416622400283813
+times,Family A,"same rows, integer program",quantile 0.95,2.2927917599678014
+times,Family B,linear program (proposed),quantile 0.5,0.1236366033554077
+times,Family B,linear program (proposed),quantile 0.95,0.30309342145919793
+times,Family B,"same rows, integer program",quantile 0.5,1.782447338104248
+times,Family B,"same rows, integer program",quantile 0.95,5.282224917411804
+times,Family C,linear program (proposed),quantile 0.5,0.012396216392517
+times,Family C,linear program (proposed),quantile 0.95,0.024439835548400804
+times,Family C,"same rows, integer program",quantile 0.5,0.0368789434432983
+times,Family C,"same rows, integer program",quantile 0.95,0.07855268716812133
+times,Family D,linear program (proposed),quantile 0.5,0.0314376354217529
+times,Family D,linear program (proposed),quantile 0.95,1.5484139919281006
+times,Family D,"same rows, integer program",quantile 0.5,0.1911103725433349
+times,Family D,"same rows, integer program",quantile 0.95,
+times,Family E,linear program (proposed),quantile 0.5,0.2440259456634521
+times,Family E,linear program (proposed),quantile 0.95,2.4623965501785277
+times,Family E,"same rows, integer program",quantile 0.5,0.7128615379333496
+times,Family E,"same rows, integer program",quantile 0.95,2.366668105125427
+times,timed scenarios,MaxSAT,median,inf
+times,timed scenarios,MaxSAT,proved within 60 s,31.53153153153153
+times,timed scenarios,implicit hitting sets,median,1.4090637643821537
+times,timed scenarios,implicit hitting sets,proved within 60 s,95.4954954954955
+times,timed scenarios,"CP-SAT, eight threads",median,0.8734403435373679
+times,timed scenarios,"CP-SAT, eight threads",proved within 60 s,99.09909909909909
+times,timed scenarios,integer program,median,0.4495091438293457
+times,timed scenarios,integer program,proved within 60 s,97.2972972972973
+times,timed scenarios,linear program (proposed),median,0.0469899177551269
+times,timed scenarios,linear program (proposed),proved within 60 s,100.0
+effort,exponents,pivots,shifts to replace,0.8598318395491129
+effort,exponents,pivots,variables,0.18842450851810547
+effort,exponents,default_lp_pivots,shifts to replace,0.27523392890232823
+effort,exponents,default_lp_pivots,variables,0.7467746330469267
+effort,variables of the linear program,default start,168.0,42.0
+effort,variables of the linear program,default start,624.0,202.5
+effort,variables of the linear program,default start,1800.0,425.5
+effort,variables of the linear program,default start,5764.0,892.0
+effort,variables of the linear program,default start,15480.0,2513.0
+effort,variables of the linear program,default start,43320.0,2405.0
+effort,variables of the linear program,default start,193325.0,18400.0
+effort,variables of the linear program,default start,1720125.0,44664.0
+effort,variables of the linear program,published roster as a start,168.0,19.0
+effort,variables of the linear program,published roster as a start,624.0,100.0
+effort,variables of the linear program,published roster as a start,1800.0,156.0
+effort,variables of the linear program,published roster as a start,5764.0,91.0
+effort,variables of the linear program,published roster as a start,15480.0,116.0
+effort,variables of the linear program,published roster as a start,43320.0,160.0
+effort,variables of the linear program,published roster as a start,193325.0,151.0
+effort,variables of the linear program,published roster as a start,1720125.0,230.5
+effort,shifts of the absent nurses,default start,1.0,764.0
+effort,shifts of the absent nurses,default start,2.0,909.0
+effort,shifts of the absent nurses,default start,3.0,948.0
+effort,shifts of the absent nurses,default start,6.0,1147.0
+effort,shifts of the absent nurses,default start,11.0,1579.5
+effort,shifts of the absent nurses,default start,25.0,2840.5
+effort,shifts of the absent nurses,default start,48.0,3837.0
+effort,shifts of the absent nurses,default start,84.5,4263.0
+effort,shifts of the absent nurses,default start,171.0,6949.0
+effort,shifts of the absent nurses,published roster as a start,1.0,49.0
+effort,shifts of the absent nurses,published roster as a start,2.0,118.5
+effort,shifts of the absent nurses,published roster as a start,3.0,224.0
+effort,shifts of the absent nurses,published roster as a start,6.0,408.0
+effort,shifts of the absent nurses,published roster as a start,11.0,638.5
+effort,shifts of the absent nurses,published roster as a start,25.0,1271.0
+effort,shifts of the absent nurses,published roster as a start,48.0,2095.5
+effort,shifts of the absent nurses,published roster as a start,84.5,4126.0
+effort,shifts of the absent nurses,published roster as a start,171.0,8379.0
+compare,answered (%),linear program (proposed),1598,100.0
+compare,median time (s),linear program (proposed),1598,0.0468214750289916
+compare,answered (%),"SAT solver, deletion",1598,88.23529411764706
+compare,median time (s),"SAT solver, deletion",1598,0.3201378583908081
+compare,answered (%),"integer program, QuickXplain",1598,91.11389236545682
+compare,median time (s),"integer program, QuickXplain",1598,8.391390800476074
+compare,answered (%),smallest conflict,1598,32.540675844806
+compare,median time (s),smallest conflict,1598,inf
+compare,longer than the smallest (%),linear program (proposed),equal,100.0
+compare,longer than the smallest (%),linear program (proposed),+1,0.0
+compare,longer than the smallest (%),linear program (proposed),+2 to 4,0.0
+compare,longer than the smallest (%),linear program (proposed),+5 or more,0.0
+compare,longer than the smallest (%),"SAT solver, deletion",equal,43.992248062015506
+compare,longer than the smallest (%),"SAT solver, deletion",+1,8.914728682170542
+compare,longer than the smallest (%),"SAT solver, deletion",+2 to 4,12.4031007751938
+compare,longer than the smallest (%),"SAT solver, deletion",+5 or more,34.689922480620154
+compare,longer than the smallest (%),"integer program, QuickXplain",equal,54.84496124031008
+compare,longer than the smallest (%),"integer program, QuickXplain",+1,13.75968992248062
+compare,longer than the smallest (%),"integer program, QuickXplain",+2 to 4,12.4031007751938
+compare,longer than the smallest (%),"integer program, QuickXplain",+5 or more,18.992248062015506
+sizes,commitments in the reason,A,quantile 0.05,2.0
+sizes,commitments in the reason,A,quantile 0.25,4.0
+sizes,commitments in the reason,A,quantile 0.5,16.0
+sizes,commitments in the reason,A,quantile 0.75,32.0
+sizes,commitments in the reason,A,quantile 0.95,65.0
+sizes,commitments in the reason,B,quantile 0.05,5.0
+sizes,commitments in the reason,B,quantile 0.25,16.0
+sizes,commitments in the reason,B,quantile 0.5,28.0
+sizes,commitments in the reason,B,quantile 0.75,34.0
+sizes,commitments in the reason,B,quantile 0.95,47.0
+sizes,commitments in the reason,C,quantile 0.05,4.0
+sizes,commitments in the reason,C,quantile 0.25,6.0
+sizes,commitments in the reason,C,quantile 0.5,9.0
+sizes,commitments in the reason,C,quantile 0.75,11.0
+sizes,commitments in the reason,C,quantile 0.95,15.0
+sizes,commitments in the reason,D,quantile 0.05,2.0
+sizes,commitments in the reason,D,quantile 0.25,6.0
+sizes,commitments in the reason,D,quantile 0.5,10.0
+sizes,commitments in the reason,D,quantile 0.75,18.0
+sizes,commitments in the reason,D,quantile 0.95,57.0
+sizes,commitments in the reason,E,quantile 0.05,5.0
+sizes,commitments in the reason,E,quantile 0.25,13.0
+sizes,commitments in the reason,E,quantile 0.5,23.0
+sizes,commitments in the reason,E,quantile 0.75,43.0
+sizes,commitments in the reason,E,quantile 0.95,97.0
+sizes,"other commitments, by day and duty",A,quantile 0.05,1.0
+sizes,"other commitments, by day and duty",A,quantile 0.25,3.0
+sizes,"other commitments, by day and duty",A,quantile 0.5,6.0
+sizes,"other commitments, by day and duty",A,quantile 0.75,12.0
+sizes,"other commitments, by day and duty",A,quantile 0.95,31.0
+sizes,"other commitments, by day and duty",B,quantile 0.05,2.0
+sizes,"other commitments, by day and duty",B,quantile 0.25,5.0
+sizes,"other commitments, by day and duty",B,quantile 0.5,7.0
+sizes,"other commitments, by day and duty",B,quantile 0.75,9.0
+sizes,"other commitments, by day and duty",B,quantile 0.95,15.0
+sizes,"other commitments, by day and duty",C,quantile 0.05,1.0
+sizes,"other commitments, by day and duty",C,quantile 0.25,1.0
+sizes,"other commitments, by day and duty",C,quantile 0.5,1.0
+sizes,"other commitments, by day and duty",C,quantile 0.75,1.0
+sizes,"other commitments, by day and duty",C,quantile 0.95,2.0
+sizes,"other commitments, by day and duty",D,quantile 0.05,1.0
+sizes,"other commitments, by day and duty",D,quantile 0.25,1.0
+sizes,"other commitments, by day and duty",D,quantile 0.5,1.0
+sizes,"other commitments, by day and duty",D,quantile 0.75,3.0
+sizes,"other commitments, by day and duty",D,quantile 0.95,8.0
+sizes,"other commitments, by day and duty",E,quantile 0.05,1.0
+sizes,"other commitments, by day and duty",E,quantile 0.25,4.0
+sizes,"other commitments, by day and duty",E,quantile 0.5,9.0
+sizes,"other commitments, by day and duty",E,quantile 0.75,30.0
+sizes,"other commitments, by day and duty",E,quantile 0.95,84.0
+answers,changes,choice,A,56.0056684910086
+answers,changes,forced,A,40.72028928850664
+answers,changes,no roster without it,A,3.274042220484754
+answers,changes,choice,B,76.69565217391305
+answers,changes,forced,B,23.246376811594203
+answers,changes,no roster without it,B,0.057971014492753624
+answers,changes,choice,C,87.97996661101837
+answers,changes,forced,C,12.020033388981636
+answers,changes,no roster without it,C,0.0
+answers,changes,choice,D,76.05337078651685
+answers,changes,forced,D,22.40168539325843
+answers,changes,no roster without it,D,1.544943820224719
+answers,changes,choice,E,51.640250645042386
+answers,changes,forced,E,48.145963877626244
+answers,changes,no roster without it,E,0.2137854773313675
+answers,dialogue,same cost,announced,100.0
+answers,dialogue,higher cost,announced,0.0
+answers,dialogue,no roster,announced,0.0
+answers,dialogue,same cost,1 refused,66.08260325406758
+answers,dialogue,higher cost,1 refused,33.22903629536921
+answers,dialogue,no roster,1 refused,0.6883604505632093
+answers,dialogue,same cost,2 refused,45.18147684605757
+answers,dialogue,higher cost,2 refused,53.19148936170213
+answers,dialogue,no roster,2 refused,1.6270337922402973
+answers,dialogue,same cost,3 refused,33.166458072590736
+answers,dialogue,higher cost,3 refused,64.01752190237798
+answers,dialogue,no roster,3 refused,2.8160200250312926
+answers,dialogue,same cost,4 refused,24.28035043804756
+answers,dialogue,higher cost,4 refused,72.40300375469336
+answers,dialogue,no roster,4 refused,3.3166458072590785
+answers,dialogue,same cost,5 refused,18.585732165206508
+answers,dialogue,higher cost,5 refused,77.15894868585733
+answers,dialogue,no roster,5 refused,4.255319148936167
+answers,nurses,changed,A,15.670258884241937
+answers,nurses,same cost,A,6.440036971816633
+answers,nurses,undecided,A,8.49079984673206
+answers,nurses,proved dearer,A,69.39890429720937
+answers,nurses,changed,B,28.416666666666668
+answers,nurses,same cost,B,15.193722943722943
+answers,nurses,undecided,B,4.622294372294363
+answers,nurses,proved dearer,B,51.76731601731602
+answers,nurses,changed,C,26.678574558055374
+answers,nurses,same cost,C,35.12489802016273
+answers,nurses,undecided,C,0.30959752321981426
+answers,nurses,proved dearer,C,37.88692989856208
+answers,nurses,changed,D,15.629696998672902
+answers,nurses,same cost,D,18.004397097770592
+answers,nurses,undecided,D,2.1417850333513115
+answers,nurses,proved dearer,D,64.2241208702052
+answers,nurses,changed,E,61.74556703554341
+answers,nurses,same cost,E,5.856844866844053
+answers,nurses,undecided,E,11.048690552987562
+answers,nurses,proved dearer,E,21.34889754462498
+waves,wards,planned staffing kept,"10%, 7 days",90.0
+waves,wards,legal minimum kept,"10%, 7 days",10.0
+waves,wards,no roster,"10%, 7 days",0.0
+waves,wards,planned staffing kept,"10%, 14 days",5.0
+waves,wards,legal minimum kept,"10%, 14 days",90.0
+waves,wards,no roster,"10%, 14 days",5.0
+waves,wards,planned staffing kept,"20%, 7 days",40.0
+waves,wards,legal minimum kept,"20%, 7 days",45.0
+waves,wards,no roster,"20%, 7 days",15.0
+waves,wards,planned staffing kept,"20%, 14 days",0.0
+waves,wards,legal minimum kept,"20%, 14 days",85.0
+waves,wards,no roster,"20%, 14 days",15.0
+waves,wards,planned staffing kept,"30%, 7 days",20.0
+waves,wards,legal minimum kept,"30%, 7 days",65.0
+waves,wards,no roster,"30%, 7 days",15.0
+waves,wards,planned staffing kept,"30%, 14 days",0.0
+waves,wards,legal minimum kept,"30%, 14 days",45.0
+waves,wards,no roster,"30%, 14 days",55.0
+waves,changed commitments,"10%, 7 days",median,55.5
+waves,changed commitments,"10%, 7 days",maximum,95.0
+waves,changed commitments,"10%, 14 days",median,72.0
+waves,changed commitments,"10%, 14 days",maximum,175.0
+waves,changed commitments,"20%, 7 days",median,122.0
+waves,changed commitments,"20%, 7 days",maximum,219.0
+waves,changed commitments,"20%, 14 days",median,176.0
+waves,changed commitments,"20%, 14 days",maximum,334.0
+waves,changed commitments,"30%, 7 days",median,160.0
+waves,changed commitments,"30%, 7 days",maximum,379.0
+waves,changed commitments,"30%, 14 days",median,257.0
+waves,changed commitments,"30%, 14 days",maximum,502.0
+waves,time to the proved repair (s),"10%, 7 days",median,0.16977488994598383
+waves,time to the proved repair (s),"10%, 7 days",maximum,1.329198122024536
+waves,time to the proved repair (s),"10%, 14 days",median,0.1633050441741943
+waves,time to the proved repair (s),"10%, 14 days",maximum,1.0714666843414309
+waves,time to the proved repair (s),"20%, 7 days",median,0.2440259456634521
+waves,time to the proved repair (s),"20%, 7 days",maximum,2.4595727920532227
+waves,time to the proved repair (s),"20%, 14 days",median,0.301161527633667
+waves,time to the proved repair (s),"20%, 14 days",maximum,2.6251723766326904
+waves,time to the proved repair (s),"30%, 7 days",median,0.4162969589233398
+waves,time to the proved repair (s),"30%, 7 days",maximum,4.020596981048584
+waves,time to the proved repair (s),"30%, 14 days",median,0.5275115966796875
+waves,time to the proved repair (s),"30%, 14 days",maximum,2.583990812301636

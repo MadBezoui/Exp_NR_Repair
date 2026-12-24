@@ -6,4 +6,4 @@ VND without solver,45.0,n/a,25226.00,60.5,n/a,n/a,n/a,n/a,n/a
 "IP-W, complete horizon (HiGHS)",0.0,100.0,0.00,1.04,n/a,n/a,n/a,n/a,n/a
 IP-MP (HiGHS),0.0,100.0,4.35,0.95,n/a,n/a,n/a,n/a,n/a
 FAIR (HiGHS),45.8,54.2,2.94,9.73,n/a,n/a,n/a,n/a,n/a
-CG (proposed),0.0,75.0,0.00,5.95,0.55,12.5,115,0.55,70.0
+CG,0.0,75.0,0.00,5.95,0.55,12.5,115,0.55,70.0
