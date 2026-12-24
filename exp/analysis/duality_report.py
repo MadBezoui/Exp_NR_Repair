@@ -572,7 +572,7 @@ def fig_quality(full):
             v = (u, g, me)[j]
             ax.barh(yi, v, color=c, height=0.66, hatch="////" if "reopt" in lab else None, **EDGE)
             if j == 2:
-                ax.errorbar(
+                bars = ax.errorbar(
                     me,
                     yi,
                     xerr=[[me - max(lo, 0.6)], [hi - me]],
@@ -582,6 +582,8 @@ def fig_quality(full):
                     capsize=2.2,
                     zorder=4,
                 )
+                for cap in bars[1]:
+                    cap.set_markerfacecolor("black")
             ax.text(
                 hi * 1.4 if j == 2 else v + 2.5,
                 yi,
@@ -891,6 +893,7 @@ def fig_sizes():
                 (np.quantile(v, 0.95), yi),
                 xytext=(5, 0),
                 textcoords="offset points",
+                bbox=dict(facecolor="white", edgecolor="none", pad=0.6),
                 va="center",
                 fontsize=7,
             )
@@ -898,7 +901,7 @@ def fig_sizes():
                 rec("sizes", t, F, f"quantile {q}", float(np.quantile(v, q)))
         ax.set_title(t)
         ax.grid(axis="x")
-        ax.set_xlim(0, None)
+        ax.set_xlim(0, ax.get_xlim()[1] * 1.06)
     axes[0].set_yticks(y)
     axes[0].set_yticklabels([f"Family {F}" for F in fams])
     axes[0].tick_params(axis="y", length=0)
